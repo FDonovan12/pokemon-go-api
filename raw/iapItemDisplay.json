@@ -6519,16 +6519,6 @@
     }
   },
   {
-    "templateId": "bundle.blackfridaystickers26.1",
-    "data": {
-      "sku": "bundle.blackfridaystickers26.1",
-      "category": "IAP_CATEGORY_BUNDLE",
-      "sortOrder": 9,
-      "spriteId": "bundle.general.adventure.1",
-      "title": "sticker_box"
-    }
-  },
-  {
     "templateId": "bundle.boost2023.1",
     "data": {
       "sku": "bundle.boost2023.1",
