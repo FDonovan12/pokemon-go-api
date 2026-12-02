@@ -90,7 +90,7 @@
       "type": "POKEMON_TYPE_GROUND",
       "power": 70,
       "vfxName": "dig",
-      "energyDelta": -50
+      "energyDelta": -45
     }
   },
   {
@@ -98,7 +98,7 @@
     "data": {
       "uniqueId": "CROSS_CHOP",
       "type": "POKEMON_TYPE_FIGHTING",
-      "power": 55,
+      "power": 60,
       "vfxName": "cross_chop",
       "energyDelta": -35
     }
@@ -208,7 +208,7 @@
     "data": {
       "uniqueId": "HEAT_WAVE",
       "type": "POKEMON_TYPE_FIRE",
-      "power": 75,
+      "power": 85,
       "vfxName": "heat_wave",
       "energyDelta": -45
     }
@@ -403,9 +403,9 @@
     "data": {
       "uniqueId": "ROCK_SLIDE",
       "type": "POKEMON_TYPE_ROCK",
-      "power": 75,
+      "power": 70,
       "vfxName": "rock_slide",
-      "energyDelta": -45
+      "energyDelta": -40
     }
   },
   {
@@ -688,9 +688,9 @@
     "data": {
       "uniqueId": "MUD_BOMB",
       "type": "POKEMON_TYPE_GROUND",
-      "power": 65,
+      "power": 75,
       "vfxName": "mud_bomb",
-      "energyDelta": -45
+      "energyDelta": -50
     }
   },
   {
@@ -817,7 +817,7 @@
       "type": "POKEMON_TYPE_PSYCHIC",
       "power": 90,
       "vfxName": "psystrike",
-      "energyDelta": -45
+      "energyDelta": -50
     }
   },
   {
@@ -1329,7 +1329,7 @@
       "power": 8,
       "vfxName": "rock_throw_fast",
       "durationTurns": 1,
-      "energyDelta": 5
+      "energyDelta": 4
     }
   },
   {
@@ -2415,9 +2415,9 @@
     "data": {
       "uniqueId": "SYNCHRONOISE",
       "type": "POKEMON_TYPE_PSYCHIC",
-      "power": 80,
+      "power": 65,
       "vfxName": "synchronoise",
-      "energyDelta": -50
+      "energyDelta": -35
     }
   },
   {
@@ -2835,7 +2835,7 @@
     "data": {
       "uniqueId": "BRUTAL_SWING",
       "type": "POKEMON_TYPE_DARK",
-      "power": 55,
+      "power": 60,
       "vfxName": "brutal_swing",
       "energyDelta": -35
     }
@@ -3122,7 +3122,7 @@
       "type": "POKEMON_TYPE_ICE",
       "power": 60,
       "vfxName": "triple_axel",
-      "energyDelta": -45,
+      "energyDelta": -40,
       "buffs": {
         "attackerAttackStatStageChange": 1,
         "buffActivationChance": 1
@@ -3172,7 +3172,7 @@
     "data": {
       "uniqueId": "BLEAKWIND_STORM",
       "type": "POKEMON_TYPE_FLYING",
-      "power": 60,
+      "power": 70,
       "vfxName": "bleakwind_storm",
       "energyDelta": -45,
       "buffs": {
@@ -3186,7 +3186,7 @@
     "data": {
       "uniqueId": "SANDSEAR_STORM",
       "type": "POKEMON_TYPE_GROUND",
-      "power": 60,
+      "power": 70,
       "vfxName": "sandsear_storm",
       "energyDelta": -45,
       "buffs": {
@@ -3200,7 +3200,7 @@
     "data": {
       "uniqueId": "WILDBOLT_STORM",
       "type": "POKEMON_TYPE_ELECTRIC",
-      "power": 60,
+      "power": 70,
       "vfxName": "wildbolt_storm",
       "energyDelta": -45,
       "buffs": {
@@ -3755,6 +3755,20 @@
       "energyDelta": -40,
       "buffs": {
         "targetDefenseStatStageChange": -2,
+        "buffActivationChance": 1
+      }
+    }
+  },
+  {
+    "templateId": "COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO",
+    "data": {
+      "uniqueId": "TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO",
+      "type": "POKEMON_TYPE_WATER",
+      "power": 45,
+      "vfxName": "chilling_water",
+      "energyDelta": -40,
+      "buffs": {
+        "targetAttackStatStageChange": -1,
         "buffActivationChance": 1
       }
     }

@@ -2991,7 +2991,7 @@
     "id": "VM_MOVE_TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE",
     "movementId": "TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE",
     "pokemonType": "Fée",
-    "power": 160,
+    "power": 192,
     "durationMs": 4000,
     "energyDelta": -100,
     "vfxName": "moonblast",
@@ -3009,6 +3009,18 @@
     "vfxName": "acid_spray",
     "names": {
       "fr": "Bombe Acide+"
+    }
+  },
+  "TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO": {
+    "id": "VM_MOVE_TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO",
+    "movementId": "TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO",
+    "pokemonType": "Eau",
+    "power": 160,
+    "durationMs": 3500,
+    "energyDelta": -100,
+    "vfxName": "chilling_water",
+    "names": {
+      "fr": "Douche Froide+"
     }
   },
   "TEMP_EVOLUTION_MEGA_V0121_POKEMON_STARMIE": {

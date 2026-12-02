@@ -6,12 +6,12 @@
         {
           "guaranteedLimitedPokemonReward": {
             "pokemon": {
-              "pokemonId": "TOXTRICITY",
+              "pokemonId": "ALTARIA",
               "pokemonDisplay": {
-                "form": "TOXTRICITY_LOW_KEY"
+                "form": "ALTARIA_NORMAL"
               }
             },
-            "identifier": "season30_toxtricity",
+            "identifier": "season31_altaria",
             "lifetimeMaxCount": 1
           },
           "unlockedAtRank": 1,
@@ -63,9 +63,9 @@
         },
         {
           "pokemon": {
-            "pokemonId": "BELLSPROUT",
+            "pokemonId": "MAREEP",
             "pokemonDisplay": {
-              "form": "BELLSPROUT_NORMAL"
+              "form": "MAREEP_NORMAL"
             }
           },
           "unlockedAtRank": 1,
@@ -90,9 +90,9 @@
         },
         {
           "pokemon": {
-            "pokemonId": "VULPIX",
+            "pokemonId": "WOOPER",
             "pokemonDisplay": {
-              "form": "VULPIX_NORMAL"
+              "form": "WOOPER_NORMAL"
             }
           },
           "unlockedAtRank": 1,
@@ -117,9 +117,9 @@
         },
         {
           "pokemon": {
-            "pokemonId": "INKAY",
+            "pokemonId": "ROOKIDEE",
             "pokemonDisplay": {
-              "form": "INKAY_NORMAL"
+              "form": "ROOKIDEE_NORMAL"
             }
           },
           "unlockedAtRank": 1,
@@ -171,9 +171,9 @@
         },
         {
           "pokemon": {
-            "pokemonId": "AUDINO",
+            "pokemonId": "NACLI",
             "pokemonDisplay": {
-              "form": "AUDINO_NORMAL"
+              "form": "NACLI_NORMAL"
             }
           },
           "unlockedAtRank": 6,
@@ -198,9 +198,9 @@
         },
         {
           "pokemon": {
-            "pokemonId": "VOLTORB",
+            "pokemonId": "TYNAMO",
             "pokemonDisplay": {
-              "form": "VOLTORB_HISUIAN"
+              "form": "TYNAMO_NORMAL"
             }
           },
           "unlockedAtRank": 6,
@@ -420,6 +420,130 @@
             }
           },
           "unlockedAtRank": 16,
+          "attackIvOverride": {
+            "range": {
+              "min": 10,
+              "max": 15
+            }
+          },
+          "defenseIvOverride": {
+            "range": {
+              "min": 10,
+              "max": 15
+            }
+          },
+          "staminaIvOverride": {
+            "range": {
+              "min": 10,
+              "max": 15
+            }
+          }
+        },
+        {
+          "guaranteedLimitedPokemonReward": {
+            "pokemon": {
+              "pokemonId": "GOLEM",
+              "pokemonDisplay": {
+                "form": "GOLEM_ALOLA"
+              }
+            },
+            "identifier": "season31_alolan_golem",
+            "lifetimeMaxCount": 1
+          },
+          "unlockedAtRank": 21,
+          "attackIvOverride": {
+            "range": {
+              "min": 10,
+              "max": 15
+            }
+          },
+          "defenseIvOverride": {
+            "range": {
+              "min": 10,
+              "max": 15
+            }
+          },
+          "staminaIvOverride": {
+            "range": {
+              "min": 10,
+              "max": 15
+            }
+          }
+        },
+        {
+          "guaranteedLimitedPokemonReward": {
+            "pokemon": {
+              "pokemonId": "DRAMPA",
+              "pokemonDisplay": {
+                "form": "DRAMPA_NORMAL"
+              }
+            },
+            "identifier": "season31_drampa",
+            "lifetimeMaxCount": 1
+          },
+          "unlockedAtRank": 22,
+          "attackIvOverride": {
+            "range": {
+              "min": 10,
+              "max": 15
+            }
+          },
+          "defenseIvOverride": {
+            "range": {
+              "min": 10,
+              "max": 15
+            }
+          },
+          "staminaIvOverride": {
+            "range": {
+              "min": 10,
+              "max": 15
+            }
+          }
+        },
+        {
+          "guaranteedLimitedPokemonReward": {
+            "pokemon": {
+              "pokemonId": "DURALUDON",
+              "pokemonDisplay": {
+                "form": "DURALUDON_NORMAL"
+              }
+            },
+            "identifier": "season31_duraludon",
+            "lifetimeMaxCount": 1
+          },
+          "unlockedAtRank": 23,
+          "attackIvOverride": {
+            "range": {
+              "min": 10,
+              "max": 15
+            }
+          },
+          "defenseIvOverride": {
+            "range": {
+              "min": 10,
+              "max": 15
+            }
+          },
+          "staminaIvOverride": {
+            "range": {
+              "min": 10,
+              "max": 15
+            }
+          }
+        },
+        {
+          "guaranteedLimitedPokemonReward": {
+            "pokemon": {
+              "pokemonId": "PIKACHU",
+              "pokemonDisplay": {
+                "form": "PIKACHU_VS_2019"
+              }
+            },
+            "identifier": "seasonalLibre",
+            "perCompetitiveCombatSeasonMaxCount": 1
+          },
+          "unlockedAtRank": 24,
           "attackIvOverride": {
             "range": {
               "min": 10,
@@ -1652,130 +1776,6 @@
             "shinyProbability": 0.05
           },
           "unlockedAtRank": 20,
-          "attackIvOverride": {
-            "range": {
-              "min": 10,
-              "max": 15
-            }
-          },
-          "defenseIvOverride": {
-            "range": {
-              "min": 10,
-              "max": 15
-            }
-          },
-          "staminaIvOverride": {
-            "range": {
-              "min": 10,
-              "max": 15
-            }
-          }
-        },
-        {
-          "guaranteedLimitedPokemonReward": {
-            "pokemon": {
-              "pokemonId": "DONDOZO",
-              "pokemonDisplay": {
-                "form": "DONDOZO_NORMAL"
-              }
-            },
-            "identifier": "season30_dondozo",
-            "lifetimeMaxCount": 1
-          },
-          "unlockedAtRank": 21,
-          "attackIvOverride": {
-            "range": {
-              "min": 10,
-              "max": 15
-            }
-          },
-          "defenseIvOverride": {
-            "range": {
-              "min": 10,
-              "max": 15
-            }
-          },
-          "staminaIvOverride": {
-            "range": {
-              "min": 10,
-              "max": 15
-            }
-          }
-        },
-        {
-          "guaranteedLimitedPokemonReward": {
-            "pokemon": {
-              "pokemonId": "KINGDRA",
-              "pokemonDisplay": {
-                "form": "KINGDRA_NORMAL"
-              }
-            },
-            "identifier": "season30_kingdra",
-            "lifetimeMaxCount": 1
-          },
-          "unlockedAtRank": 22,
-          "attackIvOverride": {
-            "range": {
-              "min": 10,
-              "max": 15
-            }
-          },
-          "defenseIvOverride": {
-            "range": {
-              "min": 10,
-              "max": 15
-            }
-          },
-          "staminaIvOverride": {
-            "range": {
-              "min": 10,
-              "max": 15
-            }
-          }
-        },
-        {
-          "guaranteedLimitedPokemonReward": {
-            "pokemon": {
-              "pokemonId": "DURALUDON",
-              "pokemonDisplay": {
-                "form": "DURALUDON_NORMAL"
-              }
-            },
-            "identifier": "season30_duraludon",
-            "lifetimeMaxCount": 1
-          },
-          "unlockedAtRank": 23,
-          "attackIvOverride": {
-            "range": {
-              "min": 10,
-              "max": 15
-            }
-          },
-          "defenseIvOverride": {
-            "range": {
-              "min": 10,
-              "max": 15
-            }
-          },
-          "staminaIvOverride": {
-            "range": {
-              "min": 10,
-              "max": 15
-            }
-          }
-        },
-        {
-          "guaranteedLimitedPokemonReward": {
-            "pokemon": {
-              "pokemonId": "PIKACHU",
-              "pokemonDisplay": {
-                "form": "PIKACHU_VS_2019"
-              }
-            },
-            "identifier": "seasonalLibre",
-            "perCompetitiveCombatSeasonMaxCount": 1
-          },
-          "unlockedAtRank": 24,
           "attackIvOverride": {
             "range": {
               "min": 10,
@@ -1805,12 +1805,12 @@
         {
           "guaranteedLimitedPokemonReward": {
             "pokemon": {
-              "pokemonId": "TOXTRICITY",
+              "pokemonId": "ALTARIA",
               "pokemonDisplay": {
-                "form": "TOXTRICITY_LOW_KEY"
+                "form": "ALTARIA_NORMAL"
               }
             },
-            "identifier": "season30_toxtricity",
+            "identifier": "season31_altaria",
             "lifetimeMaxCount": 1
           },
           "unlockedAtRank": 1,
@@ -1862,9 +1862,9 @@
         },
         {
           "pokemon": {
-            "pokemonId": "BELLSPROUT",
+            "pokemonId": "MAREEP",
             "pokemonDisplay": {
-              "form": "BELLSPROUT_NORMAL"
+              "form": "MAREEP_NORMAL"
             }
           },
           "unlockedAtRank": 1,
@@ -1889,9 +1889,9 @@
         },
         {
           "pokemon": {
-            "pokemonId": "VULPIX",
+            "pokemonId": "WOOPER",
             "pokemonDisplay": {
-              "form": "VULPIX_NORMAL"
+              "form": "WOOPER_NORMAL"
             }
           },
           "unlockedAtRank": 1,
@@ -1916,9 +1916,9 @@
         },
         {
           "pokemon": {
-            "pokemonId": "INKAY",
+            "pokemonId": "ROOKIDEE",
             "pokemonDisplay": {
-              "form": "INKAY_NORMAL"
+              "form": "ROOKIDEE_NORMAL"
             }
           },
           "unlockedAtRank": 1,
@@ -1970,9 +1970,9 @@
         },
         {
           "pokemon": {
-            "pokemonId": "AUDINO",
+            "pokemonId": "NACLI",
             "pokemonDisplay": {
-              "form": "AUDINO_NORMAL"
+              "form": "NACLI_NORMAL"
             }
           },
           "unlockedAtRank": 6,
@@ -1997,9 +1997,9 @@
         },
         {
           "pokemon": {
-            "pokemonId": "VOLTORB",
+            "pokemonId": "TYNAMO",
             "pokemonDisplay": {
-              "form": "VOLTORB_HISUIAN"
+              "form": "TYNAMO_NORMAL"
             }
           },
           "unlockedAtRank": 6,
@@ -2219,6 +2219,130 @@
             }
           },
           "unlockedAtRank": 16,
+          "attackIvOverride": {
+            "range": {
+              "min": 10,
+              "max": 15
+            }
+          },
+          "defenseIvOverride": {
+            "range": {
+              "min": 10,
+              "max": 15
+            }
+          },
+          "staminaIvOverride": {
+            "range": {
+              "min": 10,
+              "max": 15
+            }
+          }
+        },
+        {
+          "guaranteedLimitedPokemonReward": {
+            "pokemon": {
+              "pokemonId": "GOLEM",
+              "pokemonDisplay": {
+                "form": "GOLEM_ALOLA"
+              }
+            },
+            "identifier": "season31_alolan_golem",
+            "lifetimeMaxCount": 1
+          },
+          "unlockedAtRank": 21,
+          "attackIvOverride": {
+            "range": {
+              "min": 10,
+              "max": 15
+            }
+          },
+          "defenseIvOverride": {
+            "range": {
+              "min": 10,
+              "max": 15
+            }
+          },
+          "staminaIvOverride": {
+            "range": {
+              "min": 10,
+              "max": 15
+            }
+          }
+        },
+        {
+          "guaranteedLimitedPokemonReward": {
+            "pokemon": {
+              "pokemonId": "DRAMPA",
+              "pokemonDisplay": {
+                "form": "DRAMPA_NORMAL"
+              }
+            },
+            "identifier": "season31_drampa",
+            "lifetimeMaxCount": 1
+          },
+          "unlockedAtRank": 22,
+          "attackIvOverride": {
+            "range": {
+              "min": 10,
+              "max": 15
+            }
+          },
+          "defenseIvOverride": {
+            "range": {
+              "min": 10,
+              "max": 15
+            }
+          },
+          "staminaIvOverride": {
+            "range": {
+              "min": 10,
+              "max": 15
+            }
+          }
+        },
+        {
+          "guaranteedLimitedPokemonReward": {
+            "pokemon": {
+              "pokemonId": "DURALUDON",
+              "pokemonDisplay": {
+                "form": "DURALUDON_NORMAL"
+              }
+            },
+            "identifier": "season31_duraludon",
+            "lifetimeMaxCount": 1
+          },
+          "unlockedAtRank": 23,
+          "attackIvOverride": {
+            "range": {
+              "min": 10,
+              "max": 15
+            }
+          },
+          "defenseIvOverride": {
+            "range": {
+              "min": 10,
+              "max": 15
+            }
+          },
+          "staminaIvOverride": {
+            "range": {
+              "min": 10,
+              "max": 15
+            }
+          }
+        },
+        {
+          "guaranteedLimitedPokemonReward": {
+            "pokemon": {
+              "pokemonId": "PIKACHU",
+              "pokemonDisplay": {
+                "form": "PIKACHU_VS_2019"
+              }
+            },
+            "identifier": "seasonalLibre",
+            "perCompetitiveCombatSeasonMaxCount": 1
+          },
+          "unlockedAtRank": 24,
           "attackIvOverride": {
             "range": {
               "min": 10,
@@ -3451,130 +3575,6 @@
             "shinyProbability": 0.05
           },
           "unlockedAtRank": 20,
-          "attackIvOverride": {
-            "range": {
-              "min": 10,
-              "max": 15
-            }
-          },
-          "defenseIvOverride": {
-            "range": {
-              "min": 10,
-              "max": 15
-            }
-          },
-          "staminaIvOverride": {
-            "range": {
-              "min": 10,
-              "max": 15
-            }
-          }
-        },
-        {
-          "guaranteedLimitedPokemonReward": {
-            "pokemon": {
-              "pokemonId": "DONDOZO",
-              "pokemonDisplay": {
-                "form": "DONDOZO_NORMAL"
-              }
-            },
-            "identifier": "season30_dondozo",
-            "lifetimeMaxCount": 1
-          },
-          "unlockedAtRank": 21,
-          "attackIvOverride": {
-            "range": {
-              "min": 10,
-              "max": 15
-            }
-          },
-          "defenseIvOverride": {
-            "range": {
-              "min": 10,
-              "max": 15
-            }
-          },
-          "staminaIvOverride": {
-            "range": {
-              "min": 10,
-              "max": 15
-            }
-          }
-        },
-        {
-          "guaranteedLimitedPokemonReward": {
-            "pokemon": {
-              "pokemonId": "KINGDRA",
-              "pokemonDisplay": {
-                "form": "KINGDRA_NORMAL"
-              }
-            },
-            "identifier": "season30_kingdra",
-            "lifetimeMaxCount": 1
-          },
-          "unlockedAtRank": 22,
-          "attackIvOverride": {
-            "range": {
-              "min": 10,
-              "max": 15
-            }
-          },
-          "defenseIvOverride": {
-            "range": {
-              "min": 10,
-              "max": 15
-            }
-          },
-          "staminaIvOverride": {
-            "range": {
-              "min": 10,
-              "max": 15
-            }
-          }
-        },
-        {
-          "guaranteedLimitedPokemonReward": {
-            "pokemon": {
-              "pokemonId": "DURALUDON",
-              "pokemonDisplay": {
-                "form": "DURALUDON_NORMAL"
-              }
-            },
-            "identifier": "season30_duraludon",
-            "lifetimeMaxCount": 1
-          },
-          "unlockedAtRank": 23,
-          "attackIvOverride": {
-            "range": {
-              "min": 10,
-              "max": 15
-            }
-          },
-          "defenseIvOverride": {
-            "range": {
-              "min": 10,
-              "max": 15
-            }
-          },
-          "staminaIvOverride": {
-            "range": {
-              "min": 10,
-              "max": 15
-            }
-          }
-        },
-        {
-          "guaranteedLimitedPokemonReward": {
-            "pokemon": {
-              "pokemonId": "PIKACHU",
-              "pokemonDisplay": {
-                "form": "PIKACHU_VS_2019"
-              }
-            },
-            "identifier": "seasonalLibre",
-            "perCompetitiveCombatSeasonMaxCount": 1
-          },
-          "unlockedAtRank": 24,
           "attackIvOverride": {
             "range": {
               "min": 10,

@@ -6178,15 +6178,10 @@
       "sku": "battlepassticket.1",
       "category": "IAP_CATEGORY_FREE",
       "sortOrder": 1,
-      "hidden": true,
       "spriteId": "battlepassticket.1",
       "title": "iap_battle_pass_ticket_name",
       "description": "battle_pass_ticket_IAP_description",
-      "skuEnableTime": "2023-02-27T20:00:00",
-      "skuDisableTime": "2024-06-15T13:00:00",
-      "skuEnableTimeUtcMs": "1677528000000",
-      "skuDisableTimeUtcMs": "1718456400000",
-      "imageUrl": "https://storage.googleapis.com/prod-public-images/GBL_SharedSkies_2024.jpeg"
+      "imageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F58392656_PGO_MCS_S25_GBL_v1-1024x576.jpg"
     }
   },
   {
@@ -7821,15 +7816,9 @@
       "sku": "bundle.hisuiraidday2023.1",
       "category": "IAP_CATEGORY_BUNDLE",
       "sortOrder": 1,
+      "hidden": true,
       "spriteId": "bundle.general.remotebox.medium.1",
-      "title": "great_raid_box_title",
-      "skuEnableTime": "2022-10-13T12:00:00",
-      "skuDisableTime": "2026-11-29T17:00:00",
-      "skuEnableTimeUtcMs": "1665662400000",
-      "skuDisableTimeUtcMs": "1795971600000",
-      "showDiscountTag": true,
-      "showStrikethroughPrice": true,
-      "totalValue": 1035
+      "title": "great_raid_box_title"
     }
   },
   {
@@ -9144,6 +9133,52 @@
     }
   },
   {
+    "templateId": "december1_2026_deluxe_event_pass_track_unlock",
+    "data": {
+      "sku": "pgorelease.december1_2026_deluxe_event_pass_track_unlock",
+      "sortOrder": 1,
+      "title": "live_ops_event_pass_2026_tropical_paradise_deluxe_track_title",
+      "description": "deluxe_event_pass_track_unlock_description",
+      "skuEnableTime": "2026-09-01T00:00:00",
+      "skuDisableTime": "2026-12-09T20:00:00",
+      "skuEnableTimeUtcMs": "1788220800000",
+      "skuDisableTimeUtcMs": "1796846400000",
+      "imageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fa04832af_PGO-MCS_Tropical_Paradise_Pyukumuku_TICKET_v1-1024x576.jpg",
+      "useEnvironmentPrefix": true
+    }
+  },
+  {
+    "templateId": "december1_2026_deluxe_event_pass_track_unlock_plus_points",
+    "data": {
+      "sku": "pgorelease.december1_2026_deluxe_event_pass_track_unlock_plus_points",
+      "sortOrder": 1,
+      "title": "live_ops_event_pass_2026_tropical_paradise_deluxe_plus_6_ranks_title",
+      "description": "event_pass_plus_points_6_ranks_description",
+      "skuEnableTime": "2026-09-01T00:00:00",
+      "skuDisableTime": "2026-12-09T20:00:00",
+      "skuEnableTimeUtcMs": "1788220800000",
+      "skuDisableTimeUtcMs": "1796846400000",
+      "imageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fa04832af_PGO-MCS_Tropical_Paradise_Pyukumuku_TICKET_v1-1024x576.jpg",
+      "useEnvironmentPrefix": true
+    }
+  },
+  {
+    "templateId": "december1_2026_deluxe_event_pass_track_unlock_redirect",
+    "data": {
+      "sku": "pgorelease.december1_2026_deluxe_event_pass_track_unlock_redirect",
+      "category": "IAP_CATEGORY_GLOBAL_EVENT_TICKET",
+      "sortOrder": 1,
+      "title": "live_ops_event_pass_2026_tropical_paradise_deluxe_track_title",
+      "description": "deluxe_event_pass_track_unlock_description",
+      "skuEnableTime": "2026-09-01T00:00:00",
+      "skuDisableTime": "2026-12-09T20:00:00",
+      "skuEnableTimeUtcMs": "1788220800000",
+      "skuDisableTimeUtcMs": "1796846400000",
+      "imageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fa04832af_PGO-MCS_Tropical_Paradise_Pyukumuku_TICKET_v1-1024x576.jpg",
+      "useEnvironmentPrefix": true
+    }
+  },
+  {
     "templateId": "diademuertos",
     "data": {
       "sku": "diademuertos",
@@ -9159,13 +9194,16 @@
       "sku": "pgorelease.general1.ticket.5",
       "category": "IAP_CATEGORY_GLOBAL_EVENT_TICKET",
       "sortOrder": 2,
-      "spriteId": "general2.ticket.5",
-      "title": "general2.ticket.5_MegaClefableRaidDay",
+      "hidden": true,
+      "spriteId": "general1.ticket.5",
+      "title": "general1.ticket.5.ENTEI_SHADOW_RAID_DAY",
       "skuEnableTime": "2019-03-14T08:00:00",
-      "skuDisableTime": "2026-11-28T17:00:00",
+      "skuDisableTime": "2026-05-02T17:00:00",
       "skuEnableTimeUtcMs": "1552550400000",
-      "skuDisableTimeUtcMs": "1795885200000",
-      "imageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F93565839_PGO-MCS_Clefable_Super_Mega_Raid_Day_v1-1024x576.jpg",
+      "skuDisableTimeUtcMs": "1777741200000",
+      "imageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fpgo-entei-shadow-raid-day-2026-nologo.jpg",
+      "webstoreSkuId": "web-shadow-entei-raid-box-ultra",
+      "webstoreSkuPriceE6": 4990000,
       "useEnvironmentPrefix": true
     }
   },
@@ -9382,6 +9420,52 @@
       "sortOrder": 17,
       "spriteId": "maxrevive.6",
       "title": "maxrevive.6_title"
+    }
+  },
+  {
+    "templateId": "month1_deluxe_event_pass_track_redirect",
+    "data": {
+      "sku": "pgorelease.month1_deluxe_event_pass_track_redirect",
+      "category": "IAP_CATEGORY_GLOBAL_EVENT_TICKET",
+      "sortOrder": 1,
+      "title": "season_pass_premium_track_title_dec",
+      "description": "deluxe_event_pass_track_unlock_description",
+      "skuEnableTime": "2025-12-01T10:00:00",
+      "skuDisableTime": "2027-01-07T20:00:00",
+      "skuEnableTimeUtcMs": "1764583200000",
+      "skuDisableTimeUtcMs": "1799352000000",
+      "imageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F913b0f4f_PGO-MCS_GO_Pass_December_2026_Timed_Incubator_1024x576.jpg",
+      "useEnvironmentPrefix": true
+    }
+  },
+  {
+    "templateId": "month1_deluxe_event_pass_track_unlock",
+    "data": {
+      "sku": "pgorelease.month1_deluxe_event_pass_track_unlock",
+      "sortOrder": 1,
+      "title": "season_pass_premium_track_title_dec",
+      "description": "deluxe_event_pass_track_unlock_description",
+      "skuEnableTime": "2025-12-01T10:00:00",
+      "skuDisableTime": "2027-01-07T20:00:00",
+      "skuEnableTimeUtcMs": "1764583200000",
+      "skuDisableTimeUtcMs": "1799352000000",
+      "imageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F913b0f4f_PGO-MCS_GO_Pass_December_2026_Timed_Incubator_1024x576.jpg",
+      "useEnvironmentPrefix": true
+    }
+  },
+  {
+    "templateId": "month1_deluxe_event_pass_track_unlock_plus_points",
+    "data": {
+      "sku": "pgorelease.month1_deluxe_event_pass_track_unlock_plus_points",
+      "sortOrder": 1,
+      "title": "season_pass_premium_track_plus_ten_ranks_title_dec",
+      "description": "deluxe_event_pass_track_unlock_plus_points_description",
+      "skuEnableTime": "2025-12-01T10:00:00",
+      "skuDisableTime": "2027-01-07T20:00:00",
+      "skuEnableTimeUtcMs": "1764583200000",
+      "skuDisableTimeUtcMs": "1799352000000",
+      "imageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F913b0f4f_PGO-MCS_GO_Pass_December_2026_Timed_Incubator_1024x576.jpg",
+      "useEnvironmentPrefix": true
     }
   },
   {

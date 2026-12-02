@@ -1428,9 +1428,21 @@ export interface EventPassDisplaySettings {
 }
 
 export interface EventPassDisplaySettingsBonusBox {
-    text:     string;
-    iconType: string;
+    text:     Text;
+    iconType: PurpleIconType;
     quantity: number;
+}
+
+export enum PurpleIconType {
+    Egg = "EGG",
+    Raid = "RAID",
+    SpawnUnknown = "SPAWN_UNKNOWN",
+}
+
+export enum Text {
+    QuestCatchPokemonSingular = "quest_catch_pokemon_singular",
+    QuestHatchEggSingular = "quest_hatch_egg_singular",
+    QuestWinRaidSingular = "quest_win_raid_singular",
 }
 
 export interface EventPassTrackUpgradeDescription {
@@ -1467,41 +1479,53 @@ export interface EventPassTierSettingData {
     track:                       Track;
     minPointsRequired?:          number;
     rewards?:                    PurpleReward[];
+    isMilestoneRank?:            boolean;
     bonusSettings?:              Settings;
     activeBonusDisplaySettings?: Settings;
-    isMilestoneRank?:            boolean;
 }
 
 export interface Settings {
-    eventName:  string;
+    eventName:  EventName;
     bonusBoxes: ActiveBonusDisplaySettingsBonusBox[];
 }
 
 export interface ActiveBonusDisplaySettingsBonusBox {
     text:     string;
-    iconType: IconType;
+    iconType: FluffyIconType;
 }
 
-export enum IconType {
+export enum FluffyIconType {
+    Buddy = "BUDDY",
     EggIncubator = "EGG_INCUBATOR",
+    Friendship = "FRIENDSHIP",
     Gift = "GIFT",
     Incense = "INCENSE",
+    Raid = "RAID",
     Stardust = "STARDUST",
     Trade = "TRADE",
+}
+
+export enum EventName {
+    ActiveBonusesLabel = "active_bonuses_label",
+    GoPassCumulativeBonusesHeader = "go_pass_cumulative_bonuses_header",
+    SeasonPassMilestoneBonusTitle01 = "season_pass_milestone_bonus_title_01",
+    SeasonPassMilestoneBonusTitle02 = "season_pass_milestone_bonus_title_02",
+    SeasonPassMilestoneBonusTitle03 = "season_pass_milestone_bonus_title_03",
+    SeasonPassMilestoneBonusTitle04 = "season_pass_milestone_bonus_title_04",
 }
 
 export interface PurpleReward {
     type:                       DailyDefenderBonusCurrency;
     pokemonEncounter?:          RewardPokemonEncounter;
-    pokecoin?:                  number;
+    exp?:                       number;
     stardust?:                  number;
     item?:                      RewardDatumItem;
     candy?:                     Candy;
     xlCandy?:                   Candy;
-    exp?:                       number;
     playerAttribute?:           PlayerAttribute;
-    neutralAvatarItemTemplate?: NeutralAvatarItemTemplate;
     megaResource?:              Candy;
+    pokecoin?:                  number;
+    neutralAvatarItemTemplate?: NeutralAvatarItemTemplate;
 }
 
 export interface Candy {
@@ -1512,6 +1536,7 @@ export interface Candy {
 export interface PlayerAttribute {
     key:          string;
     durationMins: number;
+    value?:       string;
 }
 
 export interface RewardPokemonEncounter {
@@ -1946,7 +1971,7 @@ export interface TimePeriodCounters {
 }
 
 export interface PlayerActivity {
-    limit?: number;
+    limit: number;
 }
 
 export interface XpBoost {
@@ -2483,7 +2508,6 @@ export interface MapDisplaySettings {
 
 export interface MapDisplaySettingData {
     showEnhancedSky: boolean;
-    skyEffectName:   string;
 }
 
 export interface MapObjectsInteractionRangeSettings {

@@ -690,10 +690,19 @@
     }
   },
   {
+    "templateId": "LC_2026_JP_BLUE",
+    "data": {
+      "locationCard": "LC_2026_JP_BLUE",
+      "imageUrl": "lc_2026_jp_blue",
+      "cardTreatment": "CROP_BLEED"
+    }
+  },
+  {
     "templateId": "LC_2026_JP_GREEN",
     "data": {
       "locationCard": "LC_2026_JP_GREEN",
       "imageUrl": "lc_2026_jp_green",
+      "cardType": "LOCATION_CARD",
       "cardTreatment": "CROP_BLEED"
     }
   },

@@ -2790,6 +2790,20 @@
     }
   },
   {
+    "templateId": "BADGE_EVENT_0291",
+    "data": {
+      "badgeType": "BADGE_EVENT_0291",
+      "badgeRank": 2,
+      "targets": [
+        100
+      ],
+      "eventBadge": true,
+      "eventBadgeSettings": {
+        "obEventBadgeSettingsNumber6": 1
+      }
+    }
+  },
+  {
     "templateId": "BADGE_EVENT_0295",
     "data": {
       "badgeType": "BADGE_EVENT_0295",

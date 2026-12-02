@@ -6048,7 +6048,7 @@
       "movementId": "TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE",
       "animationId": 5,
       "pokemonType": "POKEMON_TYPE_FAIRY",
-      "power": 160,
+      "power": 192,
       "accuracyChance": 1,
       "criticalChance": 0.05,
       "staminaLossScalar": 0.095,
@@ -6077,6 +6077,25 @@
       "durationMs": 3000,
       "damageWindowStartMs": 2100,
       "damageWindowEndMs": 2800,
+      "energyDelta": -100,
+      "isLocked": true
+    }
+  },
+  {
+    "templateId": "VM_MOVE_TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO",
+    "data": {
+      "movementId": "TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO",
+      "animationId": 5,
+      "pokemonType": "POKEMON_TYPE_WATER",
+      "power": 160,
+      "accuracyChance": 1,
+      "staminaLossScalar": 0.01,
+      "trainerLevelMin": 1,
+      "trainerLevelMax": 100,
+      "vfxName": "chilling_water",
+      "durationMs": 3500,
+      "damageWindowStartMs": 2050,
+      "damageWindowEndMs": 3100,
       "energyDelta": -100,
       "isLocked": true
     }

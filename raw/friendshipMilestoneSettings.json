@@ -2,7 +2,7 @@
   {
     "templateId": "FRIENDSHIP_LEVEL_0",
     "data": {
-      "milestoneXpReward": 1000,
+      "milestoneXpReward": 1500,
       "attackBonusPercentage": 1,
       "unlockedTrading": [
         "REGULAR_IN_POKEDEX"
@@ -13,8 +13,8 @@
     "templateId": "FRIENDSHIP_LEVEL_1",
     "data": {
       "minPointsToReach": 1,
-      "milestoneXpReward": 3000,
-      "attackBonusPercentage": 1.03,
+      "milestoneXpReward": 4500,
+      "attackBonusPercentage": 1.06,
       "unlockedTrading": [
         "REGULAR_IN_POKEDEX",
         "SPECIAL_IN_POKEDEX",
@@ -32,8 +32,8 @@
     "templateId": "FRIENDSHIP_LEVEL_2",
     "data": {
       "minPointsToReach": 7,
-      "milestoneXpReward": 10000,
-      "attackBonusPercentage": 1.05,
+      "milestoneXpReward": 15000,
+      "attackBonusPercentage": 1.1,
       "raidBallBonus": 1,
       "unlockedTrading": [
         "REGULAR_IN_POKEDEX",
@@ -54,8 +54,8 @@
     "templateId": "FRIENDSHIP_LEVEL_3",
     "data": {
       "minPointsToReach": 30,
-      "milestoneXpReward": 50000,
-      "attackBonusPercentage": 1.07,
+      "milestoneXpReward": 75000,
+      "attackBonusPercentage": 1.14,
       "raidBallBonus": 2,
       "unlockedTrading": [
         "REGULAR_IN_POKEDEX",
@@ -76,8 +76,8 @@
     "templateId": "FRIENDSHIP_LEVEL_4",
     "data": {
       "minPointsToReach": 90,
-      "milestoneXpReward": 100000,
-      "attackBonusPercentage": 1.1,
+      "milestoneXpReward": 150000,
+      "attackBonusPercentage": 1.2,
       "raidBallBonus": 4,
       "unlockedTrading": [
         "REGULAR_IN_POKEDEX",
@@ -98,8 +98,8 @@
     "templateId": "FRIENDSHIP_LEVEL_5",
     "data": {
       "minPointsToReach": 90,
-      "milestoneXpReward": 150000,
-      "attackBonusPercentage": 1.12,
+      "milestoneXpReward": 225000,
+      "attackBonusPercentage": 1.24,
       "raidBallBonus": 4,
       "unlockedTrading": [
         "REGULAR_IN_POKEDEX",
