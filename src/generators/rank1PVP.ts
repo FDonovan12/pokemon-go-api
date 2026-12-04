@@ -6,6 +6,8 @@ import { FileGenerator, GeneratorSpeed } from '../type/fileGenerator.js';
 const CP_CAP = { super: 1500, hyper: 2500 };
 
 type PokemonBase = PokemonSetting['base'];
+type PokemonDifferentBase = PokemonSetting['different'][number]['base'];
+type PokemonMega = NonNullable<PokemonSetting['base']['mega']>[number];
 
 export default class PokemonSettingGenerator extends FileGenerator {
     getFileName(): string {
@@ -21,12 +23,15 @@ export default class PokemonSettingGenerator extends FileGenerator {
         const rawCpMultiplier = await getCpMultipliers();
 
         const finalPokemon: PokemonBase[] = rawPokemon.flatMap((form: PokemonSetting) => {
-            const forms = [form.base, ...form.different.map((d) => d.base)];
-            const megaForms = (form.base.mega ?? []).map((mega) => ({
+            const forms: (PokemonBase | PokemonDifferentBase)[] = [
+                form.base,
+                ...form.different.map((d) => d.base),
+            ];
+            const megaForms: (PokemonBase & PokemonMega)[] = (form.base.mega ?? []).map((mega) => ({
                 ...form.base,
                 ...mega,
             }));
-            return [...forms, ...megaForms];
+            return [...forms, ...megaForms] as PokemonBase[];
         });
 
         const result: Record<string, { super: any; hyper: any }> = {};
