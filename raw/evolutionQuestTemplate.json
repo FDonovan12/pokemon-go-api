@@ -570,6 +570,23 @@
     }
   },
   {
+    "templateId": "SILVALLY_EVOLUTION_QUEST",
+    "data": {
+      "questTemplateId": "SILVALLY_EVOLUTION_QUEST",
+      "questType": "QUEST_BUDDY_EARN_AFFECTION_POINTS",
+      "goals": [
+        {
+          "target": 20
+        }
+      ],
+      "context": "EVOLUTION_QUEST",
+      "display": {
+        "description": "CHALLENGE_BUDDY_AFFECTION_PLURAL",
+        "title": "CHALLENGE_BUDDY_AFFECTION_PLURAL"
+      }
+    }
+  },
+  {
     "templateId": "SIRFETCHD_EVOLUTION_QUEST",
     "data": {
       "questTemplateId": "SIRFETCHD_EVOLUTION_QUEST",

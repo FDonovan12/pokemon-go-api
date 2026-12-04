@@ -3697,6 +3697,186 @@
     }
   },
   {
+    "templateId": "COMBAT_V0597_MOVE_MULTI_ATTACK_NORMAL",
+    "data": {
+      "uniqueId": 597,
+      "type": "POKEMON_TYPE_NORMAL",
+      "power": 75,
+      "vfxName": "techno_blast_normal",
+      "energyDelta": -40
+    }
+  },
+  {
+    "templateId": "COMBAT_V0598_MOVE_MULTI_ATTACK_FIGHTING",
+    "data": {
+      "uniqueId": 598,
+      "type": "POKEMON_TYPE_FIGHTING",
+      "power": 75,
+      "vfxName": "techno_blast_normal",
+      "energyDelta": -40
+    }
+  },
+  {
+    "templateId": "COMBAT_V0599_MOVE_MULTI_ATTACK_FLYING",
+    "data": {
+      "uniqueId": 599,
+      "type": "POKEMON_TYPE_FLYING",
+      "power": 75,
+      "vfxName": "techno_blast_normal",
+      "energyDelta": -40
+    }
+  },
+  {
+    "templateId": "COMBAT_V0600_MOVE_MULTI_ATTACK_POISON",
+    "data": {
+      "uniqueId": 600,
+      "type": "POKEMON_TYPE_POISON",
+      "power": 75,
+      "vfxName": "techno_blast_normal",
+      "energyDelta": -40
+    }
+  },
+  {
+    "templateId": "COMBAT_V0601_MOVE_MULTI_ATTACK_GROUND",
+    "data": {
+      "uniqueId": 601,
+      "type": "POKEMON_TYPE_GROUND",
+      "power": 75,
+      "vfxName": "techno_blast_normal",
+      "energyDelta": -40
+    }
+  },
+  {
+    "templateId": "COMBAT_V0602_MOVE_MULTI_ATTACK_ROCK",
+    "data": {
+      "uniqueId": 602,
+      "type": "POKEMON_TYPE_ROCK",
+      "power": 75,
+      "vfxName": "techno_blast_normal",
+      "energyDelta": -40
+    }
+  },
+  {
+    "templateId": "COMBAT_V0603_MOVE_MULTI_ATTACK_BUG",
+    "data": {
+      "uniqueId": 603,
+      "type": "POKEMON_TYPE_BUG",
+      "power": 75,
+      "vfxName": "techno_blast_normal",
+      "energyDelta": -40
+    }
+  },
+  {
+    "templateId": "COMBAT_V0604_MOVE_MULTI_ATTACK_GHOST",
+    "data": {
+      "uniqueId": 604,
+      "type": "POKEMON_TYPE_GHOST",
+      "power": 75,
+      "vfxName": "techno_blast_normal",
+      "energyDelta": -40
+    }
+  },
+  {
+    "templateId": "COMBAT_V0605_MOVE_MULTI_ATTACK_STEEL",
+    "data": {
+      "uniqueId": 605,
+      "type": "POKEMON_TYPE_STEEL",
+      "power": 75,
+      "vfxName": "techno_blast_normal",
+      "energyDelta": -40
+    }
+  },
+  {
+    "templateId": "COMBAT_V0606_MOVE_MULTI_ATTACK_FIRE",
+    "data": {
+      "uniqueId": 606,
+      "type": "POKEMON_TYPE_FIRE",
+      "power": 75,
+      "vfxName": "techno_blast_burn",
+      "energyDelta": -40
+    }
+  },
+  {
+    "templateId": "COMBAT_V0607_MOVE_MULTI_ATTACK_WATER",
+    "data": {
+      "uniqueId": 607,
+      "type": "POKEMON_TYPE_WATER",
+      "power": 75,
+      "vfxName": "techno_blast_water",
+      "energyDelta": -40
+    }
+  },
+  {
+    "templateId": "COMBAT_V0608_MOVE_MULTI_ATTACK_GRASS",
+    "data": {
+      "uniqueId": 608,
+      "type": "POKEMON_TYPE_GRASS",
+      "power": 75,
+      "vfxName": "techno_blast_normal",
+      "energyDelta": -40
+    }
+  },
+  {
+    "templateId": "COMBAT_V0609_MOVE_MULTI_ATTACK_ELECTRIC",
+    "data": {
+      "uniqueId": 609,
+      "type": "POKEMON_TYPE_ELECTRIC",
+      "power": 75,
+      "vfxName": "techno_blast_shock",
+      "energyDelta": -40
+    }
+  },
+  {
+    "templateId": "COMBAT_V0610_MOVE_MULTI_ATTACK_PSYCHIC",
+    "data": {
+      "uniqueId": 610,
+      "type": "POKEMON_TYPE_PSYCHIC",
+      "power": 75,
+      "vfxName": "techno_blast_normal",
+      "energyDelta": -40
+    }
+  },
+  {
+    "templateId": "COMBAT_V0611_MOVE_MULTI_ATTACK_ICE",
+    "data": {
+      "uniqueId": 611,
+      "type": "POKEMON_TYPE_ICE",
+      "power": 75,
+      "vfxName": "techno_blast_chill",
+      "energyDelta": -40
+    }
+  },
+  {
+    "templateId": "COMBAT_V0612_MOVE_MULTI_ATTACK_DRAGON",
+    "data": {
+      "uniqueId": 612,
+      "type": "POKEMON_TYPE_DRAGON",
+      "power": 75,
+      "vfxName": "techno_blast_normal",
+      "energyDelta": -40
+    }
+  },
+  {
+    "templateId": "COMBAT_V0613_MOVE_MULTI_ATTACK_DARK",
+    "data": {
+      "uniqueId": 613,
+      "type": "POKEMON_TYPE_DARK",
+      "power": 75,
+      "vfxName": "techno_blast_normal",
+      "energyDelta": -40
+    }
+  },
+  {
+    "templateId": "COMBAT_V0614_MOVE_MULTI_ATTACK_FAIRY",
+    "data": {
+      "uniqueId": 614,
+      "type": "POKEMON_TYPE_FAIRY",
+      "power": 75,
+      "vfxName": "techno_blast_normal",
+      "energyDelta": -40
+    }
+  },
+  {
     "templateId": "COMBAT_V0615_MOVE_KOWTOW_CLEAVE",
     "data": {
       "uniqueId": "KOWTOW_CLEAVE",

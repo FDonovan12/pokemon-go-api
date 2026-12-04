@@ -11975,6 +11975,406 @@
     }
   },
   {
+    "templateId": "V0025_POKEMON_PIKACHU_GOTOUR_2027_A",
+    "data": {
+      "pokemonId": "PIKACHU",
+      "modelScale": 1.48,
+      "type": "POKEMON_TYPE_ELECTRIC",
+      "camera": {
+        "diskRadiusM": 0.555,
+        "cylinderRadiusM": 0.37,
+        "cylinderHeightM": 0.5,
+        "shoulderModeScale": 0.5
+      },
+      "encounter": {
+        "collisionRadiusM": 0.16,
+        "collisionHeightM": 0.16,
+        "collisionHeadRadiusM": 0.13,
+        "movementType": "MOVEMENT_JUMP",
+        "movementTimerS": 10,
+        "jumpTimeS": 1,
+        "attackTimerS": 29,
+        "attackProbability": 0.1,
+        "dodgeProbability": 0.15,
+        "dodgeDurationS": 1,
+        "dodgeDistance": 1,
+        "cameraDistance": 2.775,
+        "minPokemonActionFrequencyS": 0.2,
+        "maxPokemonActionFrequencyS": 1.6
+      },
+      "stats": {
+        "baseStamina": 111,
+        "baseAttack": 112,
+        "baseDefense": 96
+      },
+      "quickMoves": [
+        "THUNDER_SHOCK_FAST",
+        "QUICK_ATTACK_FAST"
+      ],
+      "cinematicMoves": [
+        "DISCHARGE",
+        "THUNDERBOLT",
+        "WILD_CHARGE"
+      ],
+      "animationTime": [
+        1.8333,
+        0.6667,
+        1.6,
+        1.5667,
+        0,
+        1.8,
+        1.1333,
+        1.066667
+      ],
+      "evolutionPips": 1,
+      "pokedexHeightM": 0.4,
+      "pokedexWeightKg": 6,
+      "parentPokemonId": "PICHU",
+      "heightStdDev": 0.05,
+      "weightStdDev": 0.75,
+      "familyId": "FAMILY_PIKACHU",
+      "kmBuddyDistance": 1,
+      "buddySize": "BUDDY_SHOULDER",
+      "modelHeight": 0.4,
+      "modelScaleV2": 1.1,
+      "form": 3381,
+      "buddyOffsetMale": [
+        0,
+        0,
+        0
+      ],
+      "buddyOffsetFemale": [
+        0,
+        0,
+        0
+      ],
+      "buddyScale": 11,
+      "thirdMove": {
+        "stardustToUnlock": 10000,
+        "candyToUnlock": 25
+      },
+      "isTransferable": true,
+      "isDeployable": true,
+      "isTradable": true,
+      "buddyGroupNumber": 1,
+      "buddyWalkedMegaEnergyAwards": [
+        {
+          "megaPokemonId": "RAICHU",
+          "megaEnergyAwardAmount": 5,
+          "tempEvoId": "TEMP_EVOLUTION_MEGA_X"
+        },
+        {
+          "megaPokemonId": "RAICHU",
+          "megaEnergyAwardAmount": 5,
+          "tempEvoId": "TEMP_EVOLUTION_MEGA_Y"
+        }
+      ],
+      "disableTransferToPokemonHome": true,
+      "ibfc": {},
+      "breadTierGroup": "GROUP_1"
+    }
+  },
+  {
+    "templateId": "V0025_POKEMON_PIKACHU_GOTOUR_2027_A_02",
+    "data": {
+      "pokemonId": "PIKACHU",
+      "modelScale": 1.48,
+      "type": "POKEMON_TYPE_ELECTRIC",
+      "camera": {
+        "diskRadiusM": 0.555,
+        "cylinderRadiusM": 0.37,
+        "cylinderHeightM": 0.5,
+        "shoulderModeScale": 0.5
+      },
+      "encounter": {
+        "collisionRadiusM": 0.16,
+        "collisionHeightM": 0.16,
+        "collisionHeadRadiusM": 0.13,
+        "movementType": "MOVEMENT_JUMP",
+        "movementTimerS": 10,
+        "jumpTimeS": 1,
+        "attackTimerS": 29,
+        "attackProbability": 0.1,
+        "dodgeProbability": 0.15,
+        "dodgeDurationS": 1,
+        "dodgeDistance": 1,
+        "cameraDistance": 2.775,
+        "minPokemonActionFrequencyS": 0.2,
+        "maxPokemonActionFrequencyS": 1.6
+      },
+      "stats": {
+        "baseStamina": 111,
+        "baseAttack": 112,
+        "baseDefense": 96
+      },
+      "quickMoves": [
+        "THUNDER_SHOCK_FAST",
+        "QUICK_ATTACK_FAST"
+      ],
+      "cinematicMoves": [
+        "DISCHARGE",
+        "THUNDERBOLT",
+        "WILD_CHARGE"
+      ],
+      "animationTime": [
+        1.8333,
+        0.6667,
+        1.6,
+        1.5667,
+        0,
+        1.8,
+        1.1333,
+        1.066667
+      ],
+      "evolutionPips": 1,
+      "pokedexHeightM": 0.4,
+      "pokedexWeightKg": 6,
+      "parentPokemonId": "PICHU",
+      "heightStdDev": 0.05,
+      "weightStdDev": 0.75,
+      "familyId": "FAMILY_PIKACHU",
+      "kmBuddyDistance": 1,
+      "buddySize": "BUDDY_SHOULDER",
+      "modelHeight": 0.4,
+      "modelScaleV2": 1.1,
+      "form": 3383,
+      "buddyOffsetMale": [
+        0,
+        0,
+        0
+      ],
+      "buddyOffsetFemale": [
+        0,
+        0,
+        0
+      ],
+      "buddyScale": 11,
+      "thirdMove": {
+        "stardustToUnlock": 10000,
+        "candyToUnlock": 25
+      },
+      "isTransferable": true,
+      "isDeployable": true,
+      "isTradable": true,
+      "buddyGroupNumber": 1,
+      "buddyWalkedMegaEnergyAwards": [
+        {
+          "megaPokemonId": "RAICHU",
+          "megaEnergyAwardAmount": 5,
+          "tempEvoId": "TEMP_EVOLUTION_MEGA_X"
+        },
+        {
+          "megaPokemonId": "RAICHU",
+          "megaEnergyAwardAmount": 5,
+          "tempEvoId": "TEMP_EVOLUTION_MEGA_Y"
+        }
+      ],
+      "disableTransferToPokemonHome": true,
+      "ibfc": {},
+      "breadTierGroup": "GROUP_1"
+    }
+  },
+  {
+    "templateId": "V0025_POKEMON_PIKACHU_GOTOUR_2027_B",
+    "data": {
+      "pokemonId": "PIKACHU",
+      "modelScale": 1.48,
+      "type": "POKEMON_TYPE_ELECTRIC",
+      "camera": {
+        "diskRadiusM": 0.555,
+        "cylinderRadiusM": 0.37,
+        "cylinderHeightM": 0.5,
+        "shoulderModeScale": 0.5
+      },
+      "encounter": {
+        "collisionRadiusM": 0.16,
+        "collisionHeightM": 0.16,
+        "collisionHeadRadiusM": 0.13,
+        "movementType": "MOVEMENT_JUMP",
+        "movementTimerS": 10,
+        "jumpTimeS": 1,
+        "attackTimerS": 29,
+        "attackProbability": 0.1,
+        "dodgeProbability": 0.15,
+        "dodgeDurationS": 1,
+        "dodgeDistance": 1,
+        "cameraDistance": 2.775,
+        "minPokemonActionFrequencyS": 0.2,
+        "maxPokemonActionFrequencyS": 1.6
+      },
+      "stats": {
+        "baseStamina": 111,
+        "baseAttack": 112,
+        "baseDefense": 96
+      },
+      "quickMoves": [
+        "THUNDER_SHOCK_FAST",
+        "QUICK_ATTACK_FAST"
+      ],
+      "cinematicMoves": [
+        "DISCHARGE",
+        "THUNDERBOLT",
+        "WILD_CHARGE"
+      ],
+      "animationTime": [
+        1.8333,
+        0.6667,
+        1.6,
+        1.5667,
+        0,
+        1.8,
+        1.1333,
+        1.066667
+      ],
+      "evolutionPips": 1,
+      "pokedexHeightM": 0.4,
+      "pokedexWeightKg": 6,
+      "parentPokemonId": "PICHU",
+      "heightStdDev": 0.05,
+      "weightStdDev": 0.75,
+      "familyId": "FAMILY_PIKACHU",
+      "kmBuddyDistance": 1,
+      "buddySize": "BUDDY_SHOULDER",
+      "modelHeight": 0.4,
+      "modelScaleV2": 1.1,
+      "form": 3382,
+      "buddyOffsetMale": [
+        0,
+        0,
+        0
+      ],
+      "buddyOffsetFemale": [
+        0,
+        0,
+        0
+      ],
+      "buddyScale": 11,
+      "thirdMove": {
+        "stardustToUnlock": 10000,
+        "candyToUnlock": 25
+      },
+      "isTransferable": true,
+      "isDeployable": true,
+      "isTradable": true,
+      "buddyGroupNumber": 1,
+      "buddyWalkedMegaEnergyAwards": [
+        {
+          "megaPokemonId": "RAICHU",
+          "megaEnergyAwardAmount": 5,
+          "tempEvoId": "TEMP_EVOLUTION_MEGA_X"
+        },
+        {
+          "megaPokemonId": "RAICHU",
+          "megaEnergyAwardAmount": 5,
+          "tempEvoId": "TEMP_EVOLUTION_MEGA_Y"
+        }
+      ],
+      "disableTransferToPokemonHome": true,
+      "ibfc": {},
+      "breadTierGroup": "GROUP_1"
+    }
+  },
+  {
+    "templateId": "V0025_POKEMON_PIKACHU_GOTOUR_2027_B_02",
+    "data": {
+      "pokemonId": "PIKACHU",
+      "modelScale": 1.48,
+      "type": "POKEMON_TYPE_ELECTRIC",
+      "camera": {
+        "diskRadiusM": 0.555,
+        "cylinderRadiusM": 0.37,
+        "cylinderHeightM": 0.5,
+        "shoulderModeScale": 0.5
+      },
+      "encounter": {
+        "collisionRadiusM": 0.16,
+        "collisionHeightM": 0.16,
+        "collisionHeadRadiusM": 0.13,
+        "movementType": "MOVEMENT_JUMP",
+        "movementTimerS": 10,
+        "jumpTimeS": 1,
+        "attackTimerS": 29,
+        "attackProbability": 0.1,
+        "dodgeProbability": 0.15,
+        "dodgeDurationS": 1,
+        "dodgeDistance": 1,
+        "cameraDistance": 2.775,
+        "minPokemonActionFrequencyS": 0.2,
+        "maxPokemonActionFrequencyS": 1.6
+      },
+      "stats": {
+        "baseStamina": 111,
+        "baseAttack": 112,
+        "baseDefense": 96
+      },
+      "quickMoves": [
+        "THUNDER_SHOCK_FAST",
+        "QUICK_ATTACK_FAST"
+      ],
+      "cinematicMoves": [
+        "DISCHARGE",
+        "THUNDERBOLT",
+        "WILD_CHARGE"
+      ],
+      "animationTime": [
+        1.8333,
+        0.6667,
+        1.6,
+        1.5667,
+        0,
+        1.8,
+        1.1333,
+        1.066667
+      ],
+      "evolutionPips": 1,
+      "pokedexHeightM": 0.4,
+      "pokedexWeightKg": 6,
+      "parentPokemonId": "PICHU",
+      "heightStdDev": 0.05,
+      "weightStdDev": 0.75,
+      "familyId": "FAMILY_PIKACHU",
+      "kmBuddyDistance": 1,
+      "buddySize": "BUDDY_SHOULDER",
+      "modelHeight": 0.4,
+      "modelScaleV2": 1.1,
+      "form": 3384,
+      "buddyOffsetMale": [
+        0,
+        0,
+        0
+      ],
+      "buddyOffsetFemale": [
+        0,
+        0,
+        0
+      ],
+      "buddyScale": 11,
+      "thirdMove": {
+        "stardustToUnlock": 10000,
+        "candyToUnlock": 25
+      },
+      "isTransferable": true,
+      "isDeployable": true,
+      "isTradable": true,
+      "buddyGroupNumber": 1,
+      "buddyWalkedMegaEnergyAwards": [
+        {
+          "megaPokemonId": "RAICHU",
+          "megaEnergyAwardAmount": 5,
+          "tempEvoId": "TEMP_EVOLUTION_MEGA_X"
+        },
+        {
+          "megaPokemonId": "RAICHU",
+          "megaEnergyAwardAmount": 5,
+          "tempEvoId": "TEMP_EVOLUTION_MEGA_Y"
+        }
+      ],
+      "disableTransferToPokemonHome": true,
+      "ibfc": {},
+      "breadTierGroup": "GROUP_1"
+    }
+  },
+  {
     "templateId": "V0025_POKEMON_PIKACHU_HALLOWEEN_2026",
     "data": {
       "pokemonId": "PIKACHU",
@@ -38010,6 +38410,113 @@
     }
   },
   {
+    "templateId": "V0114_POKEMON_TANGELA_WINTER_2026_01",
+    "data": {
+      "pokemonId": "TANGELA",
+      "modelScale": 1,
+      "type": "POKEMON_TYPE_GRASS",
+      "camera": {
+        "diskRadiusM": 1.095,
+        "cylinderRadiusM": 0.65,
+        "cylinderHeightM": 1,
+        "shoulderModeScale": 0.5
+      },
+      "encounter": {
+        "collisionRadiusM": 0.5,
+        "collisionHeightM": 0.9,
+        "collisionHeadRadiusM": 0.365,
+        "movementType": "MOVEMENT_JUMP",
+        "movementTimerS": 4,
+        "jumpTimeS": 1.25,
+        "attackTimerS": 11,
+        "attackProbability": 0.1,
+        "dodgeProbability": 0.15,
+        "dodgeDurationS": 1,
+        "dodgeDistance": 1,
+        "cameraDistance": 4.875,
+        "minPokemonActionFrequencyS": 0.2,
+        "maxPokemonActionFrequencyS": 1.6,
+        "shadowBaseCaptureRate": 0.4,
+        "shadowAttackProbability": 0.7,
+        "shadowDodgeProbability": 0.2
+      },
+      "stats": {
+        "baseStamina": 163,
+        "baseAttack": 183,
+        "baseDefense": 169
+      },
+      "quickMoves": [
+        "VINE_WHIP_FAST",
+        "INFESTATION_FAST"
+      ],
+      "cinematicMoves": [
+        "GRASS_KNOT",
+        "SLUDGE_BOMB",
+        "SOLAR_BEAM"
+      ],
+      "animationTime": [
+        2,
+        0.6667,
+        1.8333,
+        1.8333,
+        0,
+        2.5,
+        1.8667,
+        0
+      ],
+      "evolutionPips": 1,
+      "pokedexHeightM": 1,
+      "pokedexWeightKg": 35,
+      "heightStdDev": 0.125,
+      "weightStdDev": 4.375,
+      "familyId": "FAMILY_TANGELA",
+      "kmBuddyDistance": 3,
+      "modelHeight": 1,
+      "evolutionBranch": [
+        {
+          "evolution": "TANGROWTH",
+          "evolutionItemRequirement": "ITEM_GEN4_EVOLUTION_STONE",
+          "candyCost": 100,
+          "form": 3373,
+          "candyCostPurified": 90
+        }
+      ],
+      "modelScaleV2": 1,
+      "form": 3372,
+      "buddyOffsetMale": [
+        7,
+        0,
+        20
+      ],
+      "buddyOffsetFemale": [
+        7,
+        0,
+        20
+      ],
+      "buddyScale": 15,
+      "thirdMove": {
+        "stardustToUnlock": 50000,
+        "candyToUnlock": 50
+      },
+      "isTransferable": true,
+      "isDeployable": true,
+      "isTradable": true,
+      "shadow": {
+        "purificationStardustNeeded": 3000,
+        "purificationCandyNeeded": 3,
+        "purifiedChargeMove": "RETURN",
+        "shadowChargeMove": "FRUSTRATION"
+      },
+      "buddyGroupNumber": 2,
+      "eliteCinematicMove": [
+        "POWER_WHIP"
+      ],
+      "disableTransferToPokemonHome": true,
+      "ibfc": {},
+      "breadTierGroup": "GROUP_2"
+    }
+  },
+  {
     "templateId": "V0115_POKEMON_KANGASKHAN",
     "data": {
       "pokemonId": "KANGASKHAN",
@@ -57164,6 +57671,114 @@
         "shadowChargeMove": "FRUSTRATION"
       },
       "buddyGroupNumber": 2,
+      "ibfc": {},
+      "breadTierGroup": "GROUP_2"
+    }
+  },
+  {
+    "templateId": "V0194_POKEMON_WOOPER_PALDEA_WINTER_2026_01",
+    "data": {
+      "pokemonId": "WOOPER",
+      "modelScale": 1.48,
+      "type": "POKEMON_TYPE_POISON",
+      "type2": "POKEMON_TYPE_GROUND",
+      "camera": {
+        "diskRadiusM": 0.555,
+        "cylinderRadiusM": 0.3,
+        "cylinderHeightM": 0.4,
+        "shoulderModeScale": 0.5
+      },
+      "encounter": {
+        "collisionRadiusM": 0.15,
+        "collisionHeightM": 0.5,
+        "collisionHeadRadiusM": 0.2,
+        "movementType": "MOVEMENT_JUMP",
+        "movementTimerS": 11,
+        "jumpTimeS": 1.2,
+        "attackTimerS": 20,
+        "attackProbability": 0.05,
+        "dodgeProbability": 0.1,
+        "dodgeDurationS": 1,
+        "dodgeDistance": 1,
+        "cameraDistance": 3.375,
+        "minPokemonActionFrequencyS": 0.2,
+        "maxPokemonActionFrequencyS": 1.6,
+        "shadowBaseCaptureRate": 0.4,
+        "shadowAttackProbability": 0.7,
+        "shadowDodgeProbability": 0.2
+      },
+      "stats": {
+        "baseStamina": 146,
+        "baseAttack": 75,
+        "baseDefense": 66
+      },
+      "quickMoves": [
+        "POISON_JAB_FAST",
+        "MUD_SHOT_FAST"
+      ],
+      "cinematicMoves": [
+        "SLUDGE_WAVE",
+        "DIG",
+        "BODY_SLAM"
+      ],
+      "animationTime": [
+        1.3333,
+        0.6667,
+        1.6667,
+        2,
+        0,
+        2,
+        3,
+        3
+      ],
+      "evolutionIds": [
+        "CLODSIRE"
+      ],
+      "evolutionPips": 1,
+      "pokedexHeightM": 0.41,
+      "pokedexWeightKg": 11,
+      "heightStdDev": 0.05125,
+      "weightStdDev": 1.375,
+      "familyId": "FAMILY_WOOPER",
+      "candyToEvolve": 50,
+      "kmBuddyDistance": 3,
+      "modelHeight": 0.4,
+      "evolutionBranch": [
+        {
+          "evolution": "CLODSIRE",
+          "candyCost": 50,
+          "form": 3371,
+          "candyCostPurified": 45
+        }
+      ],
+      "modelScaleV2": 1.1,
+      "form": 3370,
+      "buddyOffsetMale": [
+        0,
+        0,
+        0
+      ],
+      "buddyOffsetFemale": [
+        0,
+        0,
+        0
+      ],
+      "buddyScale": 19,
+      "thirdMove": {
+        "stardustToUnlock": 50000,
+        "candyToUnlock": 50
+      },
+      "isTransferable": true,
+      "isDeployable": true,
+      "isTradable": true,
+      "shadow": {
+        "purificationStardustNeeded": 3000,
+        "purificationCandyNeeded": 3,
+        "purifiedChargeMove": "RETURN",
+        "shadowChargeMove": "FRUSTRATION"
+      },
+      "buddyGroupNumber": 2,
+      "disableTransferToPokemonHome": true,
       "ibfc": {},
       "breadTierGroup": "GROUP_2"
     }
@@ -120725,6 +121340,119 @@
         "shadowChargeMove": "FRUSTRATION"
       },
       "buddyGroupNumber": 3,
+      "ibfc": {},
+      "breadTierGroup": "GROUP_2"
+    }
+  },
+  {
+    "templateId": "V0465_POKEMON_TANGROWTH_WINTER_2026_01",
+    "data": {
+      "pokemonId": "TANGROWTH",
+      "modelScale": 1.26,
+      "type": "POKEMON_TYPE_GRASS",
+      "camera": {
+        "diskRadiusM": 0.378,
+        "cylinderRadiusM": 1,
+        "cylinderHeightM": 2,
+        "shoulderModeScale": 0.5
+      },
+      "encounter": {
+        "collisionRadiusM": 1,
+        "collisionHeightM": 0.252,
+        "collisionHeadRadiusM": 1,
+        "movementType": "MOVEMENT_JUMP",
+        "movementTimerS": 10,
+        "jumpTimeS": 0.9,
+        "attackTimerS": 29,
+        "bonusCandyCaptureReward": 2,
+        "bonusStardustCaptureReward": 200,
+        "attackProbability": 0.2,
+        "dodgeProbability": 0.3,
+        "dodgeDurationS": 1,
+        "dodgeDistance": 1,
+        "cameraDistance": 6,
+        "minPokemonActionFrequencyS": 0.2,
+        "maxPokemonActionFrequencyS": 1.6,
+        "bonusXlCandyCaptureReward": 1,
+        "shadowBaseCaptureRate": 0.15,
+        "shadowAttackProbability": 0.7,
+        "shadowDodgeProbability": 0.2
+      },
+      "stats": {
+        "baseStamina": 225,
+        "baseAttack": 207,
+        "baseDefense": 184
+      },
+      "quickMoves": [
+        "VINE_WHIP_FAST",
+        "INFESTATION_FAST"
+      ],
+      "cinematicMoves": [
+        "ANCIENT_POWER",
+        "SLUDGE_BOMB",
+        "SOLAR_BEAM",
+        "POWER_WHIP",
+        "ROCK_SLIDE"
+      ],
+      "animationTime": [
+        1.9,
+        0.6667,
+        1.8,
+        1.7667,
+        0,
+        2.4,
+        0.8667,
+        0
+      ],
+      "evolutionPips": 1,
+      "pokedexHeightM": 2,
+      "pokedexWeightKg": 128.6,
+      "parentPokemonId": "TANGELA",
+      "heightStdDev": 0.25,
+      "weightStdDev": 16.075,
+      "familyId": "FAMILY_TANGELA",
+      "candyToEvolve": 25,
+      "kmBuddyDistance": 3,
+      "buddySize": "BUDDY_BIG",
+      "modelHeight": 2.05,
+      "modelScaleV2": 0.99,
+      "form": 3373,
+      "buddyOffsetMale": [
+        16.18,
+        0,
+        20.17
+      ],
+      "buddyOffsetFemale": [
+        16.18,
+        0,
+        20.17
+      ],
+      "buddyScale": 15,
+      "buddyPortraitOffset": [
+        -170,
+        -360,
+        800
+      ],
+      "thirdMove": {
+        "stardustToUnlock": 50000,
+        "candyToUnlock": 50
+      },
+      "isTransferable": true,
+      "isDeployable": true,
+      "isTradable": true,
+      "combatDefaultCameraAngle": [
+        3,
+        3,
+        2
+      ],
+      "shadow": {
+        "purificationStardustNeeded": 3000,
+        "purificationCandyNeeded": 3,
+        "purifiedChargeMove": "RETURN",
+        "shadowChargeMove": "FRUSTRATION"
+      },
+      "buddyGroupNumber": 3,
+      "disableTransferToPokemonHome": true,
       "ibfc": {},
       "breadTierGroup": "GROUP_2"
     }
@@ -193819,8 +194547,13 @@
       "evolutionBranch": [
         {
           "evolution": "SILVALLY",
-          "candyCost": 200,
-          "form": "SILVALLY_NORMAL"
+          "candyCost": 50,
+          "form": "SILVALLY_NORMAL",
+          "questDisplay": [
+            {
+              "questRequirementTemplateId": "SILVALLY_EVOLUTION_QUEST"
+            }
+          ]
         }
       ],
       "modelScaleV2": 1,
@@ -193888,8 +194621,13 @@
       "evolutionBranch": [
         {
           "evolution": "SILVALLY",
-          "candyCost": 200,
-          "form": "SILVALLY_NORMAL"
+          "candyCost": 50,
+          "form": "SILVALLY_NORMAL",
+          "questDisplay": [
+            {
+              "questRequirementTemplateId": "SILVALLY_EVOLUTION_QUEST"
+            }
+          ]
         }
       ],
       "modelScaleV2": 1,
@@ -230894,6 +231632,83 @@
       "eliteCinematicMove": [
         "MEGAHORN"
       ],
+      "raidBossDistanceOffset": 3,
+      "ibfc": {},
+      "breadTierGroup": "GROUP_2"
+    }
+  },
+  {
+    "templateId": "V0980_POKEMON_CLODSIRE_WINTER_2026_01",
+    "data": {
+      "pokemonId": "CLODSIRE",
+      "type": "POKEMON_TYPE_POISON",
+      "type2": "POKEMON_TYPE_GROUND",
+      "camera": {
+        "cylinderRadiusM": 1.6,
+        "cylinderHeightM": 0.8
+      },
+      "encounter": {
+        "collisionRadiusM": 0.4,
+        "collisionHeightM": 0.4,
+        "collisionHeadRadiusM": 0.6,
+        "movementType": "MOVEMENT_JUMP",
+        "jumpTimeS": 1.2,
+        "bonusCandyCaptureReward": 2,
+        "bonusStardustCaptureReward": 200,
+        "attackProbability": 0.05,
+        "dodgeProbability": 0.1,
+        "dodgeDurationS": 1,
+        "dodgeDistance": 1,
+        "cameraDistance": 4.5,
+        "minPokemonActionFrequencyS": 0.2,
+        "maxPokemonActionFrequencyS": 1.6,
+        "bonusXlCandyCaptureReward": 1
+      },
+      "stats": {
+        "baseStamina": 277,
+        "baseAttack": 127,
+        "baseDefense": 151
+      },
+      "quickMoves": [
+        "POISON_STING_FAST",
+        "MUD_SHOT_FAST"
+      ],
+      "cinematicMoves": [
+        "SLUDGE_BOMB",
+        "EARTHQUAKE",
+        "STONE_EDGE",
+        "ACID_SPRAY",
+        "WATER_PULSE"
+      ],
+      "pokedexHeightM": 1.8,
+      "pokedexWeightKg": 223,
+      "parentPokemonId": "WOOPER",
+      "heightStdDev": 0.225,
+      "weightStdDev": 27.875,
+      "familyId": "FAMILY_WOOPER",
+      "kmBuddyDistance": 3,
+      "buddySize": "BUDDY_BIG",
+      "modelHeight": 2,
+      "modelScaleV2": 1,
+      "form": 3371,
+      "buddyScale": 19,
+      "buddyPortraitOffset": [
+        -140,
+        0,
+        0
+      ],
+      "thirdMove": {
+        "stardustToUnlock": 50000,
+        "candyToUnlock": 50
+      },
+      "isTransferable": true,
+      "isDeployable": true,
+      "isTradable": true,
+      "buddyGroupNumber": 3,
+      "eliteCinematicMove": [
+        "MEGAHORN"
+      ],
+      "disableTransferToPokemonHome": true,
       "raidBossDistanceOffset": 3,
       "ibfc": {},
       "breadTierGroup": "GROUP_2"

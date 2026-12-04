@@ -2569,6 +2569,20 @@
     }
   },
   {
+    "templateId": "BADGE_EVENT_0264",
+    "data": {
+      "badgeType": "BADGE_EVENT_0264",
+      "badgeRank": 2,
+      "targets": [
+        100
+      ],
+      "eventBadge": true,
+      "eventBadgeSettings": {
+        "obEventBadgeSettingsNumber6": 1
+      }
+    }
+  },
+  {
     "templateId": "BADGE_EVENT_0271",
     "data": {
       "badgeType": "BADGE_EVENT_0271",
@@ -9288,6 +9302,39 @@
     "templateId": "BADGE_GO_TOUR_2027_GLOBAL",
     "data": {
       "badgeType": 6446,
+      "badgeRank": 2,
+      "targets": [
+        100
+      ],
+      "eventBadge": true
+    }
+  },
+  {
+    "templateId": "BADGE_GO_TOUR_2027_GLOBAL_MOON_VERSION",
+    "data": {
+      "badgeType": 6445,
+      "badgeRank": 2,
+      "targets": [
+        100
+      ],
+      "eventBadge": true
+    }
+  },
+  {
+    "templateId": "BADGE_GO_TOUR_2027_GLOBAL_SUN_VERSION",
+    "data": {
+      "badgeType": 6444,
+      "badgeRank": 2,
+      "targets": [
+        100
+      ],
+      "eventBadge": true
+    }
+  },
+  {
+    "templateId": "BADGE_GO_TOUR_2027_ISLAND_CHALLENGE_CHAMPION",
+    "data": {
+      "badgeType": 6447,
       "badgeRank": 2,
       "targets": [
         100

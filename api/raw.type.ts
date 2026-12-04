@@ -88,7 +88,7 @@ export interface QuestIconCarousel {
 }
 
 export interface RewardDatum {
-    type: DailyDefenderBonusCurrency;
+    type: TypeElement;
     item: RewardDatumItem;
 }
 
@@ -97,14 +97,13 @@ export interface RewardDatumItem {
     amount?: number;
 }
 
-export enum DailyDefenderBonusCurrency {
+export enum TypeElement {
     AvatarClothing = "AVATAR_CLOTHING",
     Candy = "CANDY",
     Experience = "EXPERIENCE",
     Item = "ITEM",
     MegaResource = "MEGA_RESOURCE",
     PlayerAttribute = "PLAYER_ATTRIBUTE",
-    Pokecoin = "POKECOIN",
     PokemonEncounter = "POKEMON_ENCOUNTER",
     Stardust = "STARDUST",
     XlCandy = "XL_CANDY",
@@ -383,13 +382,13 @@ export interface LevelUpRewardData {
     featuresUnlocked?:           BadgeTypeElement[];
     clientOverrideDisplayOrder?: boolean;
     itemsUnlocked?:              string[];
-    neutralAvatarItemTemplates?: NeutralAvatarItemTemplate;
+    neutralAvatarItemTemplates?: NeutralAvatarItemTemplates;
     isBackfill?:                 boolean;
 }
 
 export type BadgeTypeElement = number | string;
 
-export interface NeutralAvatarItemTemplate {
+export interface NeutralAvatarItemTemplates {
     itemTemplateId:    string;
     displayTemplateId: string;
 }
@@ -422,7 +421,7 @@ export interface BadgeSettingData {
 }
 
 export interface CaptureReward {
-    rewardTypes?: DailyDefenderBonusCurrency[];
+    rewardTypes?: TypeElement[];
 }
 
 export interface EventBadgeSettings {
@@ -829,8 +828,8 @@ export interface IapItemDisplayData {
     imageUrl?:               string;
     category?:               CategoryEnum;
     sale?:                   boolean;
-    maxLevel?:               number;
     useEnvironmentPrefix?:   boolean;
+    maxLevel?:               number;
     webstoreSkuId?:          string;
     webstoreSkuPriceE6?:     number;
 }
@@ -1189,7 +1188,7 @@ export interface CombatMove {
 }
 
 export interface CombatMoveData {
-    uniqueId:       string;
+    uniqueId:       BadgeTypeElement;
     type:           TemplateIdElement;
     power?:         number;
     vfxName:        string;
@@ -1428,21 +1427,9 @@ export interface EventPassDisplaySettings {
 }
 
 export interface EventPassDisplaySettingsBonusBox {
-    text:     Text;
-    iconType: PurpleIconType;
+    text:     string;
+    iconType: string;
     quantity: number;
-}
-
-export enum PurpleIconType {
-    Egg = "EGG",
-    Raid = "RAID",
-    SpawnUnknown = "SPAWN_UNKNOWN",
-}
-
-export enum Text {
-    QuestCatchPokemonSingular = "quest_catch_pokemon_singular",
-    QuestHatchEggSingular = "quest_hatch_egg_singular",
-    QuestWinRaidSingular = "quest_win_raid_singular",
 }
 
 export interface EventPassTrackUpgradeDescription {
@@ -1485,47 +1472,34 @@ export interface EventPassTierSettingData {
 }
 
 export interface Settings {
-    eventName:  EventName;
+    eventName:  string;
     bonusBoxes: ActiveBonusDisplaySettingsBonusBox[];
 }
 
 export interface ActiveBonusDisplaySettingsBonusBox {
     text:     string;
-    iconType: FluffyIconType;
+    iconType: IconType;
 }
 
-export enum FluffyIconType {
+export enum IconType {
     Buddy = "BUDDY",
     EggIncubator = "EGG_INCUBATOR",
     Friendship = "FRIENDSHIP",
     Gift = "GIFT",
     Incense = "INCENSE",
     Raid = "RAID",
-    Stardust = "STARDUST",
-    Trade = "TRADE",
-}
-
-export enum EventName {
-    ActiveBonusesLabel = "active_bonuses_label",
-    GoPassCumulativeBonusesHeader = "go_pass_cumulative_bonuses_header",
-    SeasonPassMilestoneBonusTitle01 = "season_pass_milestone_bonus_title_01",
-    SeasonPassMilestoneBonusTitle02 = "season_pass_milestone_bonus_title_02",
-    SeasonPassMilestoneBonusTitle03 = "season_pass_milestone_bonus_title_03",
-    SeasonPassMilestoneBonusTitle04 = "season_pass_milestone_bonus_title_04",
 }
 
 export interface PurpleReward {
-    type:                       DailyDefenderBonusCurrency;
-    pokemonEncounter?:          RewardPokemonEncounter;
-    exp?:                       number;
-    stardust?:                  number;
-    item?:                      RewardDatumItem;
-    candy?:                     Candy;
-    xlCandy?:                   Candy;
-    playerAttribute?:           PlayerAttribute;
-    megaResource?:              Candy;
-    pokecoin?:                  number;
-    neutralAvatarItemTemplate?: NeutralAvatarItemTemplate;
+    type:              TypeElement;
+    pokemonEncounter?: RewardPokemonEncounter;
+    exp?:              number;
+    stardust?:         number;
+    item?:             RewardDatumItem;
+    candy?:            Candy;
+    xlCandy?:          Candy;
+    playerAttribute?:  PlayerAttribute;
+    megaResource?:     Candy;
 }
 
 export interface Candy {
@@ -1549,7 +1523,6 @@ export interface RewardPokemonEncounter {
 export interface PurplePokemonDisplay {
     form:           string;
     breadModeEnum?: BreadMode;
-    costume?:       string;
 }
 
 export interface StatsLimitsOverride {
@@ -1657,7 +1630,7 @@ export interface PokemonExtendedSettingData {
     uniqueId:          string;
     sizeSettings:      DataSizeSettings;
     breadOverrides?:   BreadOverride[];
-    form?:             string;
+    form?:             BadgeTypeElement;
     tempEvoOverrides?: PurpleTempEvoOverride[];
 }
 
@@ -1767,7 +1740,7 @@ export interface FormSettingData {
 }
 
 export interface Form {
-    form:                          string;
+    form:                          BadgeTypeElement;
     assetBundleSuffix?:            string;
     isCostume?:                    boolean;
     assetBundleValue?:             number;
@@ -1903,16 +1876,16 @@ export interface GlobalEventTicket {
 }
 
 export interface IconReward {
-    type:                       DailyDefenderBonusCurrency;
+    type:                       TypeElement;
     exp?:                       number;
     stardust?:                  number;
     pokemonEncounter?:          IconRewardPokemonEncounter;
     item?:                      RewardDatumItem;
     candy?:                     Candy;
-    neutralAvatarItemTemplate?: IconRewardNeutralAvatarItemTemplate;
+    neutralAvatarItemTemplate?: NeutralAvatarItemTemplate;
 }
 
-export interface IconRewardNeutralAvatarItemTemplate {
+export interface NeutralAvatarItemTemplate {
     displayTemplateId: string;
 }
 
@@ -2091,7 +2064,7 @@ export interface IapSettings {
 export interface IapSettingData {
     dailyDefenderBonusPerPokemon:     number[];
     dailyDefenderBonusMaxDefenders:   number;
-    dailyDefenderBonusCurrency:       DailyDefenderBonusCurrency[];
+    dailyDefenderBonusCurrency:       string[];
     minTimeBetweenClaimsMs:           string;
     prohibitPurchaseInTestEnvirnment: boolean;
 }
@@ -2662,12 +2635,7 @@ export interface NaturalArtDayNightFeatureSettingData {
 
 export interface NearbyPokemonSettings {
     templateId: string;
-    data:       NearbyPokemonSettingData;
-}
-
-export interface NearbyPokemonSettingData {
-    obEnabled:                    boolean;
-    obNearbyPokemonSettingsBool1: boolean;
+    data:       ExternalAddressableAssetsSettingData;
 }
 
 export interface NeutralAvatarSettings {
@@ -3238,13 +3206,7 @@ export interface PokemonUpgradeData {
 
 export interface PopupControlSettings {
     templateId: string;
-    data:       PopupControlSettingData;
-}
-
-export interface PopupControlSettingData {
-    hideMedalEarnedPopupUnitAfterFirstPokemon: boolean;
-    hideAwareOfYourSurroundingsPopup:          boolean;
-    hideWeatherWarningPopup:                   boolean;
+    data:       ExternalAddressableAssetsSettingData;
 }
 
 export interface PostcardCollectionSettings {
@@ -3737,7 +3699,7 @@ export interface GenderSettings {
 export interface GenderSettingData {
     pokemon: string;
     gender:  GenderClass;
-    form?:   string;
+    form?:   BadgeTypeElement;
 }
 
 export interface GenderClass {
@@ -3931,13 +3893,7 @@ export interface EndTimeLocal {
 
 export interface TodayViewSettings {
     templateId: string;
-    data:       TodayViewSettingData;
-}
-
-export interface TodayViewSettingData {
-    pinClaimableQuestEnabled:        boolean;
-    notificationServerAuthoritative: boolean;
-    favoriteQuestEnabled:            boolean;
+    data:       ExternalAddressableAssetsSettingData;
 }
 
 export interface CombatNpcTrainer {
@@ -4065,7 +4021,7 @@ export interface PokemonSettingData {
     allowNoevolveEvolution?:            string[];
     ibfc:                               Ibfc;
     breadTierGroup?:                    BreadTierGroupEnum;
-    form?:                              string;
+    form?:                              BadgeTypeElement;
     disableTransferToPokemonHome?:      boolean;
     parentPokemonId?:                   string;
     buddySize?:                         BuddySize;
@@ -4149,7 +4105,7 @@ export enum MovementType {
 export interface EvolutionBranch {
     evolution?:                              string;
     candyCost?:                              number;
-    form?:                                   string;
+    form?:                                   BadgeTypeElement;
     candyCostPurified?:                      number;
     temporaryEvolution?:                     Temp;
     temporaryEvolutionEnergyCost?:           number;
@@ -4328,7 +4284,7 @@ export interface MoveSettings {
 }
 
 export interface MoveSettingData {
-    movementId:           string;
+    movementId:           BadgeTypeElement;
     animationId:          number;
     pokemonType:          TemplateIdElement;
     power?:               number;

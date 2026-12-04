@@ -7957,6 +7957,32 @@
     }
   },
   {
+    "templateId": "STICKER_WINTER_2026_1",
+    "data": {
+      "stickerId": "STICKER_WINTER_2026_1",
+      "maxCount": 25,
+      "pokemonId": "TANGROWTH",
+      "category": [
+        "Pokemon"
+      ],
+      "releaseDate": 20261222,
+      "regionId": 3
+    }
+  },
+  {
+    "templateId": "STICKER_WINTER_2026_2",
+    "data": {
+      "stickerId": "STICKER_WINTER_2026_2",
+      "maxCount": 25,
+      "pokemonId": "CLODSIRE",
+      "category": [
+        "Pokemon"
+      ],
+      "releaseDate": 20261222,
+      "regionId": 2000
+    }
+  },
+  {
     "templateId": "STICKER_WINTER_AMAURA",
     "data": {
       "stickerId": "STICKER_WINTER_AMAURA",

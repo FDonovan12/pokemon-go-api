@@ -615,6 +615,22 @@
         {
           "form": "PIKACHU_HALLOWEEN_2026",
           "isCostume": true
+        },
+        {
+          "form": 3381,
+          "isCostume": true
+        },
+        {
+          "form": 3382,
+          "isCostume": true
+        },
+        {
+          "form": 3383,
+          "isCostume": true
+        },
+        {
+          "form": 3384,
+          "isCostume": true
         }
       ]
     }
@@ -1728,6 +1744,10 @@
       "forms": [
         {
           "form": "TANGELA_NORMAL"
+        },
+        {
+          "form": 3372,
+          "isCostume": true
         }
       ]
     }
@@ -2681,6 +2701,10 @@
         },
         {
           "form": "WOOPER_PALDEA"
+        },
+        {
+          "form": 3370,
+          "isCostume": true
         }
       ]
     }
@@ -5975,6 +5999,10 @@
       "forms": [
         {
           "form": "TANGROWTH_NORMAL"
+        },
+        {
+          "form": 3373,
+          "isCostume": true
         }
       ]
     }
@@ -12470,6 +12498,10 @@
       "forms": [
         {
           "form": "CLODSIRE_NORMAL"
+        },
+        {
+          "form": 3371,
+          "isCostume": true
         }
       ]
     }

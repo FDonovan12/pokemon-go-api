@@ -190,13 +190,6 @@
     }
   },
   {
-    "templateId": "COMBAT_SUPPRESS_FAST_MOVE_PREDICTIONS_ON_SWAP_FEATURE_GATE",
-    "data": {
-      "status": 2,
-      "rolloutPercentage": 100
-    }
-  },
-  {
     "templateId": "COMBAT_VNEXT_ALLOW_LATE_SIMULTANEOUS_IBFC_FEATURE_GATE_CR",
     "data": {
       "status": 1,
@@ -457,6 +450,13 @@
     }
   },
   {
+    "templateId": "EVENT_PASS_ENCOUNTER_RETENTION_FEATURE_GATE_SR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
     "templateId": "EVENT_PASS_MISSING_TIER_PROTECTION_FEATURE_GATE_SR",
     "data": {
       "status": 1,
@@ -533,6 +533,13 @@
   },
   {
     "templateId": "GET_GMT_ANALYSIS_FOR_PLAYER_FEATURE_GATE",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
+    "templateId": "GIFT_RECIPIENT_EVENT_BADGE_OWNERSHIP_FEATURE_GATE_SR",
     "data": {
       "status": 1,
       "rolloutPercentage": 100
@@ -926,6 +933,13 @@
     }
   },
   {
+    "templateId": "PHOTOBOMB_TIME_TRAVEL_FEATURE_GATE_SR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
     "templateId": "PLAYER_ENCOUNTER_RANDOMIZATION_SALT_FEATURE_GATE",
     "data": {
       "status": 2,
@@ -1121,6 +1135,13 @@
   },
   {
     "templateId": "ROUTE_DETAILS_RESTORE_GROUND_DISC_FEATURE_GATE_CR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
+    "templateId": "ROUTE_TIME_TRAVEL_FEATURE_GATE_SR",
     "data": {
       "status": 1,
       "rolloutPercentage": 100
@@ -1463,6 +1484,13 @@
   },
   {
     "templateId": "USE_ACCURATE_MODEL_SCALE_FEATURE_GATE_CR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
+    "templateId": "USE_CURRENT_CP_FOR_DOWNSCALING_FEATURE_GATE_SR",
     "data": {
       "status": 1,
       "rolloutPercentage": 100

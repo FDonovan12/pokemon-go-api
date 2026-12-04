@@ -5988,6 +5988,276 @@
     }
   },
   {
+    "templateId": "V0597_MOVE_MULTI_ATTACK_NORMAL",
+    "data": {
+      "movementId": 597,
+      "animationId": 5,
+      "pokemonType": "POKEMON_TYPE_NORMAL",
+      "power": 125,
+      "accuracyChance": 1,
+      "vfxName": "techno_blast_normal",
+      "durationMs": 3000,
+      "damageWindowStartMs": 1600,
+      "damageWindowEndMs": 2000,
+      "energyDelta": -33
+    }
+  },
+  {
+    "templateId": "V0598_MOVE_MULTI_ATTACK_FIGHTING",
+    "data": {
+      "movementId": 598,
+      "animationId": 5,
+      "pokemonType": "POKEMON_TYPE_FIGHTING",
+      "power": 125,
+      "accuracyChance": 1,
+      "vfxName": "techno_blast_normal",
+      "durationMs": 3000,
+      "damageWindowStartMs": 1600,
+      "damageWindowEndMs": 2000,
+      "energyDelta": -33
+    }
+  },
+  {
+    "templateId": "V0599_MOVE_MULTI_ATTACK_FLYING",
+    "data": {
+      "movementId": 599,
+      "animationId": 5,
+      "pokemonType": "POKEMON_TYPE_FLYING",
+      "power": 125,
+      "accuracyChance": 1,
+      "vfxName": "techno_blast_normal",
+      "durationMs": 3000,
+      "damageWindowStartMs": 1600,
+      "damageWindowEndMs": 2000,
+      "energyDelta": -33
+    }
+  },
+  {
+    "templateId": "V0600_MOVE_MULTI_ATTACK_POISON",
+    "data": {
+      "movementId": 600,
+      "animationId": 5,
+      "pokemonType": "POKEMON_TYPE_POISON",
+      "power": 125,
+      "accuracyChance": 1,
+      "vfxName": "techno_blast_normal",
+      "durationMs": 3000,
+      "damageWindowStartMs": 1600,
+      "damageWindowEndMs": 2000,
+      "energyDelta": -33
+    }
+  },
+  {
+    "templateId": "V0601_MOVE_MULTI_ATTACK_GROUND",
+    "data": {
+      "movementId": 601,
+      "animationId": 5,
+      "pokemonType": "POKEMON_TYPE_GROUND",
+      "power": 125,
+      "accuracyChance": 1,
+      "vfxName": "techno_blast_normal",
+      "durationMs": 3000,
+      "damageWindowStartMs": 1600,
+      "damageWindowEndMs": 2000,
+      "energyDelta": -33
+    }
+  },
+  {
+    "templateId": "V0602_MOVE_MULTI_ATTACK_ROCK",
+    "data": {
+      "movementId": 602,
+      "animationId": 5,
+      "pokemonType": "POKEMON_TYPE_ROCK",
+      "power": 125,
+      "accuracyChance": 1,
+      "vfxName": "techno_blast_normal",
+      "durationMs": 3000,
+      "damageWindowStartMs": 1600,
+      "damageWindowEndMs": 2000,
+      "energyDelta": -33
+    }
+  },
+  {
+    "templateId": "V0603_MOVE_MULTI_ATTACK_BUG",
+    "data": {
+      "movementId": 603,
+      "animationId": 5,
+      "pokemonType": "POKEMON_TYPE_BUG",
+      "power": 125,
+      "accuracyChance": 1,
+      "vfxName": "techno_blast_normal",
+      "durationMs": 3000,
+      "damageWindowStartMs": 1600,
+      "damageWindowEndMs": 2000,
+      "energyDelta": -33
+    }
+  },
+  {
+    "templateId": "V0604_MOVE_MULTI_ATTACK_GHOST",
+    "data": {
+      "movementId": 604,
+      "animationId": 5,
+      "pokemonType": "POKEMON_TYPE_GHOST",
+      "power": 125,
+      "accuracyChance": 1,
+      "vfxName": "techno_blast_normal",
+      "durationMs": 3000,
+      "damageWindowStartMs": 1600,
+      "damageWindowEndMs": 2000,
+      "energyDelta": -33
+    }
+  },
+  {
+    "templateId": "V0605_MOVE_MULTI_ATTACK_STEEL",
+    "data": {
+      "movementId": 605,
+      "animationId": 5,
+      "pokemonType": "POKEMON_TYPE_STEEL",
+      "power": 125,
+      "accuracyChance": 1,
+      "vfxName": "techno_blast_normal",
+      "durationMs": 3000,
+      "damageWindowStartMs": 1600,
+      "damageWindowEndMs": 2000,
+      "energyDelta": -33
+    }
+  },
+  {
+    "templateId": "V0606_MOVE_MULTI_ATTACK_FIRE",
+    "data": {
+      "movementId": 606,
+      "animationId": 5,
+      "pokemonType": "POKEMON_TYPE_FIRE",
+      "power": 125,
+      "accuracyChance": 1,
+      "vfxName": "techno_blast_burn",
+      "durationMs": 3000,
+      "damageWindowStartMs": 1600,
+      "damageWindowEndMs": 2000,
+      "energyDelta": -33
+    }
+  },
+  {
+    "templateId": "V0607_MOVE_MULTI_ATTACK_WATER",
+    "data": {
+      "movementId": 607,
+      "animationId": 5,
+      "pokemonType": "POKEMON_TYPE_WATER",
+      "power": 125,
+      "accuracyChance": 1,
+      "vfxName": "techno_blast_water",
+      "durationMs": 3000,
+      "damageWindowStartMs": 1600,
+      "damageWindowEndMs": 2000,
+      "energyDelta": -33
+    }
+  },
+  {
+    "templateId": "V0608_MOVE_MULTI_ATTACK_GRASS",
+    "data": {
+      "movementId": 608,
+      "animationId": 5,
+      "pokemonType": "POKEMON_TYPE_GRASS",
+      "power": 125,
+      "accuracyChance": 1,
+      "vfxName": "techno_blast_normal",
+      "durationMs": 3000,
+      "damageWindowStartMs": 1600,
+      "damageWindowEndMs": 2000,
+      "energyDelta": -33
+    }
+  },
+  {
+    "templateId": "V0609_MOVE_MULTI_ATTACK_ELECTRIC",
+    "data": {
+      "movementId": 609,
+      "animationId": 5,
+      "pokemonType": "POKEMON_TYPE_ELECTRIC",
+      "power": 125,
+      "accuracyChance": 1,
+      "vfxName": "techno_blast_shock",
+      "durationMs": 3000,
+      "damageWindowStartMs": 1600,
+      "damageWindowEndMs": 2000,
+      "energyDelta": -33
+    }
+  },
+  {
+    "templateId": "V0610_MOVE_MULTI_ATTACK_PSYCHIC",
+    "data": {
+      "movementId": 610,
+      "animationId": 5,
+      "pokemonType": "POKEMON_TYPE_PSYCHIC",
+      "power": 125,
+      "accuracyChance": 1,
+      "vfxName": "techno_blast_normal",
+      "durationMs": 3000,
+      "damageWindowStartMs": 1600,
+      "damageWindowEndMs": 2000,
+      "energyDelta": -33
+    }
+  },
+  {
+    "templateId": "V0611_MOVE_MULTI_ATTACK_ICE",
+    "data": {
+      "movementId": 611,
+      "animationId": 5,
+      "pokemonType": "POKEMON_TYPE_ICE",
+      "power": 125,
+      "accuracyChance": 1,
+      "vfxName": "techno_blast_chill",
+      "durationMs": 3000,
+      "damageWindowStartMs": 1600,
+      "damageWindowEndMs": 2000,
+      "energyDelta": -33
+    }
+  },
+  {
+    "templateId": "V0612_MOVE_MULTI_ATTACK_DRAGON",
+    "data": {
+      "movementId": 612,
+      "animationId": 5,
+      "pokemonType": "POKEMON_TYPE_DRAGON",
+      "power": 125,
+      "accuracyChance": 1,
+      "vfxName": "techno_blast_normal",
+      "durationMs": 3000,
+      "damageWindowStartMs": 1600,
+      "damageWindowEndMs": 2000,
+      "energyDelta": -33
+    }
+  },
+  {
+    "templateId": "V0613_MOVE_MULTI_ATTACK_DARK",
+    "data": {
+      "movementId": 613,
+      "animationId": 5,
+      "pokemonType": "POKEMON_TYPE_DARK",
+      "power": 125,
+      "accuracyChance": 1,
+      "vfxName": "techno_blast_normal",
+      "durationMs": 3000,
+      "damageWindowStartMs": 1600,
+      "damageWindowEndMs": 2000,
+      "energyDelta": -33
+    }
+  },
+  {
+    "templateId": "V0614_MOVE_MULTI_ATTACK_FAIRY",
+    "data": {
+      "movementId": 614,
+      "animationId": 5,
+      "pokemonType": "POKEMON_TYPE_FAIRY",
+      "power": 125,
+      "accuracyChance": 1,
+      "vfxName": "techno_blast_normal",
+      "durationMs": 3000,
+      "damageWindowStartMs": 1600,
+      "damageWindowEndMs": 2000,
+      "energyDelta": -33
+    }
+  },
+  {
     "templateId": "V0615_MOVE_KOWTOW_CLEAVE",
     "data": {
       "movementId": "KOWTOW_CLEAVE",

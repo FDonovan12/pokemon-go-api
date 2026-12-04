@@ -1087,6 +1087,50 @@
     }
   },
   {
+    "templateId": "SPAWN_V0025_POKEMON_PIKACHU_GOTOUR_2027_A",
+    "data": {
+      "pokemon": "PIKACHU",
+      "gender": {
+        "malePercent": 0.5,
+        "femalePercent": 0.5
+      },
+      "form": 3381
+    }
+  },
+  {
+    "templateId": "SPAWN_V0025_POKEMON_PIKACHU_GOTOUR_2027_A_02",
+    "data": {
+      "pokemon": "PIKACHU",
+      "gender": {
+        "malePercent": 0.5,
+        "femalePercent": 0.5
+      },
+      "form": 3383
+    }
+  },
+  {
+    "templateId": "SPAWN_V0025_POKEMON_PIKACHU_GOTOUR_2027_B",
+    "data": {
+      "pokemon": "PIKACHU",
+      "gender": {
+        "malePercent": 0.5,
+        "femalePercent": 0.5
+      },
+      "form": 3382
+    }
+  },
+  {
+    "templateId": "SPAWN_V0025_POKEMON_PIKACHU_GOTOUR_2027_B_02",
+    "data": {
+      "pokemon": "PIKACHU",
+      "gender": {
+        "malePercent": 0.5,
+        "femalePercent": 0.5
+      },
+      "form": 3384
+    }
+  },
+  {
     "templateId": "SPAWN_V0025_POKEMON_PIKACHU_HALLOWEEN_2026",
     "data": {
       "pokemon": "PIKACHU",
@@ -3438,6 +3482,17 @@
     }
   },
   {
+    "templateId": "SPAWN_V0114_POKEMON_TANGELA_WINTER_2026_01",
+    "data": {
+      "pokemon": "TANGELA",
+      "gender": {
+        "malePercent": 0.5,
+        "femalePercent": 0.5
+      },
+      "form": 3372
+    }
+  },
+  {
     "templateId": "SPAWN_V0115_POKEMON_KANGASKHAN",
     "data": {
       "pokemon": "KANGASKHAN",
@@ -5197,6 +5252,17 @@
         "malePercent": 0.5,
         "femalePercent": 0.5
       }
+    }
+  },
+  {
+    "templateId": "SPAWN_V0194_POKEMON_WOOPER_PALDEA_WINTER_2026_01",
+    "data": {
+      "pokemon": "WOOPER",
+      "gender": {
+        "malePercent": 0.5,
+        "femalePercent": 0.5
+      },
+      "form": 3370
     }
   },
   {
@@ -11330,6 +11396,17 @@
         "malePercent": 0.5,
         "femalePercent": 0.5
       }
+    }
+  },
+  {
+    "templateId": "SPAWN_V0465_POKEMON_TANGROWTH_WINTER_2026_01",
+    "data": {
+      "pokemon": "TANGROWTH",
+      "gender": {
+        "malePercent": 0.5,
+        "femalePercent": 0.5
+      },
+      "form": 3373
     }
   },
   {
@@ -23591,6 +23668,17 @@
         "malePercent": 0.5,
         "femalePercent": 0.5
       }
+    }
+  },
+  {
+    "templateId": "SPAWN_V0980_POKEMON_CLODSIRE_WINTER_2026_01",
+    "data": {
+      "pokemon": "CLODSIRE",
+      "gender": {
+        "malePercent": 0.5,
+        "femalePercent": 0.5
+      },
+      "form": 3371
     }
   },
   {
