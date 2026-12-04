@@ -85,7 +85,7 @@ export default class PokemonSettingGenerator extends FileGenerator {
                 if (!p.data.breadOverrides?.some((b) => b.breadMode === mode)) continue;
                 const key = `${p.data.uniqueId}|${p.data.form ?? ''}`;
                 if (!seen.has(key)) {
-                    seen.set(key, { uniqueId: p.data.uniqueId, form: p.data.form });
+                    seen.set(key, { uniqueId: p.data.uniqueId, form: p.data.form?.toString() });
                 }
             }
             return [...seen.values()];
