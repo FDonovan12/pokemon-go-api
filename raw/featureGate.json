@@ -1218,40 +1218,6 @@
     }
   },
   {
-    "templateId": "SPATIAL_DISCOVERY_FEATURE_GATE",
-    "data": {
-      "status": 1,
-      "rolloutPercentage": 100,
-      "subFeatureGateList": [
-        {
-          "name": "FORT_DETAILS_SUB_FEATURE_GATE",
-          "status": 1,
-          "rolloutPercentage": 100
-        },
-        {
-          "name": "GET_STATION_INFO_SUB_FEATURE_GATE",
-          "status": 1,
-          "rolloutPercentage": 100
-        },
-        {
-          "name": "GET_ROUTES_SUB_FEATURE_GATE",
-          "status": 1,
-          "rolloutPercentage": 100
-        },
-        {
-          "name": "GET_MAP_OBJECTS_SUB_FEATURE_GATE",
-          "status": 1,
-          "rolloutPercentage": 100
-        },
-        {
-          "name": "GET_MAP_FORTS_SUB_FEATURE_GATE",
-          "status": 1,
-          "rolloutPercentage": 100
-        }
-      ]
-    }
-  },
-  {
     "templateId": "SPECIAL_BACKGROUND_RENDER_TEXTURE_FEATURE_GATE_CR",
     "data": {
       "status": 1,

@@ -719,7 +719,7 @@
       }
     ]
   },
-  "pikachu-flying-02": {
+  "pikachu-flying-03": {
     "super": [
       {
         "attack": 15,
@@ -3695,7 +3695,7 @@
       }
     ]
   },
-  "tauros-paldea-blaze-breed": {
+  "tauros-paldea-combat-breed": {
     "super": [
       {
         "attack": 0,
@@ -3713,7 +3713,7 @@
       }
     ]
   },
-  "tauros-paldea-combat-breed": {
+  "tauros-paldea-blaze-breed": {
     "super": [
       {
         "attack": 0,
@@ -10325,19 +10325,13 @@
       }
     ]
   },
-  "cheniselle-sandy": {
+  "cheniselle-trash": {
     "super": [
       {
         "attack": 0,
-        "defense": 15,
-        "stamina": 14,
-        "level": 35.5
-      },
-      {
-        "attack": 0,
-        "defense": 15,
+        "defense": 13,
         "stamina": 15,
-        "level": 35.5
+        "level": 44.5
       }
     ],
     "hyper": [
@@ -10355,13 +10349,19 @@
       }
     ]
   },
-  "cheniselle-trash": {
+  "cheniselle-sandy": {
     "super": [
       {
         "attack": 0,
-        "defense": 13,
+        "defense": 15,
+        "stamina": 14,
+        "level": 35.5
+      },
+      {
+        "attack": 0,
+        "defense": 15,
         "stamina": 15,
-        "level": 44.5
+        "level": 35.5
       }
     ],
     "hyper": [
@@ -11729,24 +11729,6 @@
       }
     ]
   },
-  "motisma-frost": {
-    "super": [
-      {
-        "attack": 0,
-        "defense": 12,
-        "stamina": 15,
-        "level": 22
-      }
-    ],
-    "hyper": [
-      {
-        "attack": 0,
-        "defense": 15,
-        "stamina": 15,
-        "level": 43
-      }
-    ]
-  },
   "motisma-fan": {
     "super": [
       {
@@ -11765,7 +11747,25 @@
       }
     ]
   },
-  "motisma-heat": {
+  "motisma-frost": {
+    "super": [
+      {
+        "attack": 0,
+        "defense": 12,
+        "stamina": 15,
+        "level": 22
+      }
+    ],
+    "hyper": [
+      {
+        "attack": 0,
+        "defense": 15,
+        "stamina": 15,
+        "level": 43
+      }
+    ]
+  },
+  "motisma-wash": {
     "super": [
       {
         "attack": 0,
@@ -11801,7 +11801,7 @@
       }
     ]
   },
-  "motisma-wash": {
+  "motisma-heat": {
     "super": [
       {
         "attack": 0,
@@ -12143,7 +12143,25 @@
       }
     ]
   },
-  "arceus-fairy": {
+  "arceus-bug": {
+    "super": [
+      {
+        "attack": 0,
+        "defense": 15,
+        "stamina": 14,
+        "level": 14
+      }
+    ],
+    "hyper": [
+      {
+        "attack": 0,
+        "defense": 11,
+        "stamina": 15,
+        "level": 23.5
+      }
+    ]
+  },
+  "arceus-dark": {
     "super": [
       {
         "attack": 0,
@@ -12197,43 +12215,7 @@
       }
     ]
   },
-  "arceus-dark": {
-    "super": [
-      {
-        "attack": 0,
-        "defense": 15,
-        "stamina": 14,
-        "level": 14
-      }
-    ],
-    "hyper": [
-      {
-        "attack": 0,
-        "defense": 11,
-        "stamina": 15,
-        "level": 23.5
-      }
-    ]
-  },
-  "arceus-bug": {
-    "super": [
-      {
-        "attack": 0,
-        "defense": 15,
-        "stamina": 14,
-        "level": 14
-      }
-    ],
-    "hyper": [
-      {
-        "attack": 0,
-        "defense": 11,
-        "stamina": 15,
-        "level": 23.5
-      }
-    ]
-  },
-  "arceus-psychic": {
+  "arceus-fairy": {
     "super": [
       {
         "attack": 0,
@@ -12287,7 +12269,7 @@
       }
     ]
   },
-  "arceus-poison": {
+  "arceus-steel": {
     "super": [
       {
         "attack": 0,
@@ -12305,7 +12287,7 @@
       }
     ]
   },
-  "arceus-grass": {
+  "arceus-flying": {
     "super": [
       {
         "attack": 0,
@@ -12323,7 +12305,7 @@
       }
     ]
   },
-  "arceus-fighting": {
+  "arceus-ghost": {
     "super": [
       {
         "attack": 0,
@@ -12377,7 +12359,7 @@
       }
     ]
   },
-  "arceus-ghost": {
+  "arceus-fighting": {
     "super": [
       {
         "attack": 0,
@@ -12395,7 +12377,7 @@
       }
     ]
   },
-  "arceus-steel": {
+  "arceus-grass": {
     "super": [
       {
         "attack": 0,
@@ -12413,7 +12395,25 @@
       }
     ]
   },
-  "arceus-flying": {
+  "arceus-poison": {
+    "super": [
+      {
+        "attack": 0,
+        "defense": 15,
+        "stamina": 14,
+        "level": 14
+      }
+    ],
+    "hyper": [
+      {
+        "attack": 0,
+        "defense": 11,
+        "stamina": 15,
+        "level": 23.5
+      }
+    ]
+  },
+  "arceus-psychic": {
     "super": [
       {
         "attack": 0,
@@ -13709,6 +13709,24 @@
       }
     ]
   },
+  "darumacho-galar-standard": {
+    "super": [
+      {
+        "attack": 0,
+        "defense": 15,
+        "stamina": 11,
+        "level": 18
+      }
+    ],
+    "hyper": [
+      {
+        "attack": 0,
+        "defense": 13,
+        "stamina": 15,
+        "level": 30
+      }
+    ]
+  },
   "darumacho-galar-zen": {
     "super": [
       {
@@ -13730,24 +13748,6 @@
         "defense": 15,
         "stamina": 14,
         "level": 23.5
-      }
-    ]
-  },
-  "darumacho-galar-standard": {
-    "super": [
-      {
-        "attack": 0,
-        "defense": 15,
-        "stamina": 11,
-        "level": 18
-      }
-    ],
-    "hyper": [
-      {
-        "attack": 0,
-        "defense": 13,
-        "stamina": 15,
-        "level": 30
       }
     ]
   },
@@ -15707,7 +15707,7 @@
       }
     ]
   },
-  "kyurem-white": {
+  "kyurem-black": {
     "super": [
       {
         "attack": 0,
@@ -15725,7 +15725,7 @@
       }
     ]
   },
-  "kyurem-black": {
+  "kyurem-white": {
     "super": [
       {
         "attack": 0,
@@ -15851,7 +15851,7 @@
       }
     ]
   },
-  "genesect-douse": {
+  "genesect-burn": {
     "super": [
       {
         "attack": 2,
@@ -15887,7 +15887,7 @@
       }
     ]
   },
-  "genesect-shock": {
+  "genesect-douse": {
     "super": [
       {
         "attack": 2,
@@ -15905,7 +15905,7 @@
       }
     ]
   },
-  "genesect-burn": {
+  "genesect-shock": {
     "super": [
       {
         "attack": 2,
@@ -17357,24 +17357,6 @@
       }
     ]
   },
-  "banshitrouye-super": {
-    "super": [
-      {
-        "attack": 1,
-        "defense": 15,
-        "stamina": 14,
-        "level": 21.5
-      }
-    ],
-    "hyper": [
-      {
-        "attack": 0,
-        "defense": 14,
-        "stamina": 14,
-        "level": 42.5
-      }
-    ]
-  },
   "banshitrouye-large": {
     "super": [
       {
@@ -17390,6 +17372,24 @@
         "defense": 14,
         "stamina": 15,
         "level": 45.5
+      }
+    ]
+  },
+  "banshitrouye-super": {
+    "super": [
+      {
+        "attack": 1,
+        "defense": 15,
+        "stamina": 14,
+        "level": 21.5
+      }
+    ],
+    "hyper": [
+      {
+        "attack": 0,
+        "defense": 14,
+        "stamina": 14,
+        "level": 42.5
       }
     ]
   },
@@ -17537,24 +17537,6 @@
       }
     ]
   },
-  "zygarde-complete": {
-    "super": [
-      {
-        "attack": 3,
-        "defense": 15,
-        "stamina": 15,
-        "level": 15
-      }
-    ],
-    "hyper": [
-      {
-        "attack": 0,
-        "defense": 15,
-        "stamina": 12,
-        "level": 25.5
-      }
-    ]
-  },
   "zygarde-10": {
     "super": [
       {
@@ -17570,6 +17552,24 @@
         "defense": 15,
         "stamina": 15,
         "level": 49.5
+      }
+    ]
+  },
+  "zygarde-complete": {
+    "super": [
+      {
+        "attack": 3,
+        "defense": 15,
+        "stamina": 15,
+        "level": 15
+      }
+    ],
+    "hyper": [
+      {
+        "attack": 0,
+        "defense": 15,
+        "stamina": 12,
+        "level": 25.5
       }
     ]
   },
@@ -18071,7 +18071,7 @@
       }
     ]
   },
-  "plumeline-sensu": {
+  "plumeline-pom-pom": {
     "super": [
       {
         "attack": 0,
@@ -18107,7 +18107,7 @@
       }
     ]
   },
-  "plumeline-pom-pom": {
+  "plumeline-sensu": {
     "super": [
       {
         "attack": 0,
@@ -18791,7 +18791,7 @@
       }
     ]
   },
-  "silvallie-dragon": {
+  "silvallie-electric": {
     "super": [
       {
         "attack": 2,
@@ -18809,7 +18809,43 @@
       }
     ]
   },
-  "silvallie-electric": {
+  "silvallie-fighting": {
+    "super": [
+      {
+        "attack": 2,
+        "defense": 14,
+        "stamina": 15,
+        "level": 19
+      }
+    ],
+    "hyper": [
+      {
+        "attack": 0,
+        "defense": 15,
+        "stamina": 13,
+        "level": 34
+      }
+    ]
+  },
+  "silvallie-bug": {
+    "super": [
+      {
+        "attack": 2,
+        "defense": 14,
+        "stamina": 15,
+        "level": 19
+      }
+    ],
+    "hyper": [
+      {
+        "attack": 0,
+        "defense": 15,
+        "stamina": 13,
+        "level": 34
+      }
+    ]
+  },
+  "silvallie-fire": {
     "super": [
       {
         "attack": 2,
@@ -18845,7 +18881,7 @@
       }
     ]
   },
-  "silvallie-fighting": {
+  "silvallie-dragon": {
     "super": [
       {
         "attack": 2,
@@ -18899,79 +18935,7 @@
       }
     ]
   },
-  "silvallie-fire": {
-    "super": [
-      {
-        "attack": 2,
-        "defense": 14,
-        "stamina": 15,
-        "level": 19
-      }
-    ],
-    "hyper": [
-      {
-        "attack": 0,
-        "defense": 15,
-        "stamina": 13,
-        "level": 34
-      }
-    ]
-  },
-  "silvallie-bug": {
-    "super": [
-      {
-        "attack": 2,
-        "defense": 14,
-        "stamina": 15,
-        "level": 19
-      }
-    ],
-    "hyper": [
-      {
-        "attack": 0,
-        "defense": 15,
-        "stamina": 13,
-        "level": 34
-      }
-    ]
-  },
-  "silvallie-water": {
-    "super": [
-      {
-        "attack": 2,
-        "defense": 14,
-        "stamina": 15,
-        "level": 19
-      }
-    ],
-    "hyper": [
-      {
-        "attack": 0,
-        "defense": 15,
-        "stamina": 13,
-        "level": 34
-      }
-    ]
-  },
-  "silvallie-ice": {
-    "super": [
-      {
-        "attack": 2,
-        "defense": 14,
-        "stamina": 15,
-        "level": 19
-      }
-    ],
-    "hyper": [
-      {
-        "attack": 0,
-        "defense": 15,
-        "stamina": 13,
-        "level": 34
-      }
-    ]
-  },
-  "silvallie-ghost": {
+  "silvallie-rock": {
     "super": [
       {
         "attack": 2,
@@ -19007,7 +18971,43 @@
       }
     ]
   },
-  "silvallie-rock": {
+  "silvallie-steel": {
+    "super": [
+      {
+        "attack": 2,
+        "defense": 14,
+        "stamina": 15,
+        "level": 19
+      }
+    ],
+    "hyper": [
+      {
+        "attack": 0,
+        "defense": 15,
+        "stamina": 13,
+        "level": 34
+      }
+    ]
+  },
+  "silvallie-ghost": {
+    "super": [
+      {
+        "attack": 2,
+        "defense": 14,
+        "stamina": 15,
+        "level": 19
+      }
+    ],
+    "hyper": [
+      {
+        "attack": 0,
+        "defense": 15,
+        "stamina": 13,
+        "level": 34
+      }
+    ]
+  },
+  "silvallie-water": {
     "super": [
       {
         "attack": 2,
@@ -19043,6 +19043,24 @@
       }
     ]
   },
+  "silvallie-grass": {
+    "super": [
+      {
+        "attack": 2,
+        "defense": 14,
+        "stamina": 15,
+        "level": 19
+      }
+    ],
+    "hyper": [
+      {
+        "attack": 0,
+        "defense": 15,
+        "stamina": 13,
+        "level": 34
+      }
+    ]
+  },
   "silvallie-ground": {
     "super": [
       {
@@ -19061,25 +19079,7 @@
       }
     ]
   },
-  "silvallie-steel": {
-    "super": [
-      {
-        "attack": 2,
-        "defense": 14,
-        "stamina": 15,
-        "level": 19
-      }
-    ],
-    "hyper": [
-      {
-        "attack": 0,
-        "defense": 15,
-        "stamina": 13,
-        "level": 34
-      }
-    ]
-  },
-  "silvallie-grass": {
+  "silvallie-ice": {
     "super": [
       {
         "attack": 2,
@@ -19115,7 +19115,7 @@
       }
     ]
   },
-  "meteno-meteor-red": {
+  "meteno-meteor-orange": {
     "super": [
       {
         "attack": 0,
@@ -19613,7 +19613,7 @@
       }
     ]
   },
-  "necrozma-dawn": {
+  "necrozma-dusk": {
     "super": [
       {
         "attack": 0,
@@ -19637,7 +19637,7 @@
       }
     ]
   },
-  "necrozma-dusk": {
+  "necrozma-dawn": {
     "super": [
       {
         "attack": 0,
@@ -21689,24 +21689,6 @@
       }
     ]
   },
-  "sylveroy-shadow": {
-    "super": [
-      {
-        "attack": 3,
-        "defense": 15,
-        "stamina": 14,
-        "level": 12
-      }
-    ],
-    "hyper": [
-      {
-        "attack": 0,
-        "defense": 13,
-        "stamina": 10,
-        "level": 20.5
-      }
-    ]
-  },
   "sylveroy-ice": {
     "super": [
       {
@@ -21722,6 +21704,24 @@
         "defense": 12,
         "stamina": 14,
         "level": 22
+      }
+    ]
+  },
+  "sylveroy-shadow": {
+    "super": [
+      {
+        "attack": 3,
+        "defense": 15,
+        "stamina": 14,
+        "level": 12
+      }
+    ],
+    "hyper": [
+      {
+        "attack": 0,
+        "defense": 13,
+        "stamina": 10,
+        "level": 20.5
       }
     ]
   },

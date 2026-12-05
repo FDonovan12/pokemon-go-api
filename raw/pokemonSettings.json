@@ -29191,7 +29191,7 @@
         "shadowChargeMove": "FRUSTRATION"
       },
       "buddyGroupNumber": 2,
-      "buddyWalkedMegaEnergyAward": 15,
+      "buddyWalkedMegaEnergyAward": 75,
       "ibfc": {},
       "breadTierGroup": "GROUP_2"
     }
@@ -29306,7 +29306,7 @@
         "shadowChargeMove": "FRUSTRATION"
       },
       "buddyGroupNumber": 2,
-      "buddyWalkedMegaEnergyAward": 15,
+      "buddyWalkedMegaEnergyAward": 75,
       "disableTransferToPokemonHome": true,
       "ibfc": {},
       "breadTierGroup": "GROUP_2"
@@ -29417,7 +29417,7 @@
         "shadowChargeMove": "FRUSTRATION"
       },
       "buddyGroupNumber": 2,
-      "buddyWalkedMegaEnergyAward": 15,
+      "buddyWalkedMegaEnergyAward": 75,
       "ibfc": {},
       "breadTierGroup": "GROUP_2"
     }
@@ -29532,7 +29532,7 @@
         "shadowChargeMove": "FRUSTRATION"
       },
       "buddyGroupNumber": 2,
-      "buddyWalkedMegaEnergyAward": 15,
+      "buddyWalkedMegaEnergyAward": 75,
       "ibfc": {},
       "breadTierGroup": "GROUP_2"
     }
@@ -29662,7 +29662,7 @@
           "specialMove": "TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO"
         }
       ],
-      "buddyWalkedMegaEnergyAward": 15,
+      "buddyWalkedMegaEnergyAward": 75,
       "ibfc": {},
       "breadTierGroup": "GROUP_2"
     }
@@ -29793,7 +29793,7 @@
           "specialMove": "TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO"
         }
       ],
-      "buddyWalkedMegaEnergyAward": 15,
+      "buddyWalkedMegaEnergyAward": 75,
       "disableTransferToPokemonHome": true,
       "ibfc": {},
       "breadTierGroup": "GROUP_2"
@@ -29890,7 +29890,7 @@
       "eliteCinematicMove": [
         "SURF"
       ],
-      "buddyWalkedMegaEnergyAward": 15,
+      "buddyWalkedMegaEnergyAward": 75,
       "ibfc": {},
       "breadTierGroup": "GROUP_2"
     }
@@ -30021,7 +30021,7 @@
           "specialMove": "TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO"
         }
       ],
-      "buddyWalkedMegaEnergyAward": 15,
+      "buddyWalkedMegaEnergyAward": 75,
       "ibfc": {},
       "breadTierGroup": "GROUP_2"
     }
@@ -58860,7 +58860,7 @@
       "eliteCinematicMove": [
         "SURF"
       ],
-      "buddyWalkedMegaEnergyAward": 15,
+      "buddyWalkedMegaEnergyAward": 75,
       "ibfc": {},
       "breadTierGroup": "GROUP_2"
     }
@@ -58964,7 +58964,7 @@
       "eliteCinematicMove": [
         "SURF"
       ],
-      "buddyWalkedMegaEnergyAward": 15,
+      "buddyWalkedMegaEnergyAward": 75,
       "disableTransferToPokemonHome": true,
       "ibfc": {},
       "breadTierGroup": "GROUP_2"
@@ -59055,7 +59055,7 @@
       "eliteCinematicMove": [
         "SURF"
       ],
-      "buddyWalkedMegaEnergyAward": 15,
+      "buddyWalkedMegaEnergyAward": 75,
       "ibfc": {},
       "breadTierGroup": "GROUP_2"
     }
@@ -59159,7 +59159,7 @@
       "eliteCinematicMove": [
         "SURF"
       ],
-      "buddyWalkedMegaEnergyAward": 15,
+      "buddyWalkedMegaEnergyAward": 75,
       "ibfc": {},
       "breadTierGroup": "GROUP_2"
     }

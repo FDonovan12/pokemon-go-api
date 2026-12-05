@@ -828,8 +828,8 @@ export interface IapItemDisplayData {
     imageUrl?:               string;
     category?:               CategoryEnum;
     sale?:                   boolean;
-    useEnvironmentPrefix?:   boolean;
     maxLevel?:               number;
+    useEnvironmentPrefix?:   boolean;
     webstoreSkuId?:          string;
     webstoreSkuPriceE6?:     number;
 }
@@ -1944,7 +1944,7 @@ export interface TimePeriodCounters {
 }
 
 export interface PlayerActivity {
-    limit: number;
+    limit?: number;
 }
 
 export interface XpBoost {
