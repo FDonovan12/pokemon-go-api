@@ -2352,7 +2352,7 @@
   {
     "templateId": "ITEM_EVENT_TICKET_S25_2026_01",
     "data": {
-      "itemId": 2275,
+      "itemId": "ITEM_EVENT_TICKET_S25_2026_01",
       "itemType": "ITEM_TYPE_GLOBAL_EVENT_TICKET",
       "category": "ITEM_CATEGORY_GLOBAL_EVENT_TICKET",
       "globalEventTicket": {
@@ -2360,7 +2360,7 @@
         "eventEndTime": "2026-12-05T17:00:00",
         "itemBagDescriptionKey": "inteleon_gmax_2026_ticket_details",
         "giftable": true,
-        "giftItem": 2291,
+        "giftItem": "ITEM_EVENT_TICKET_S25_2026_01_TO_GIFT",
         "cnnkfighcfj": "inteleon_gmax_2026_event_title",
         "eventBannerUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fbda72c6e_PGO-MCS_GMAX_Inteleon_v1_1024x576.jpg",
         "displayV2Enabled": true,
@@ -2398,7 +2398,7 @@
   {
     "templateId": "ITEM_EVENT_TICKET_S25_2026_02",
     "data": {
-      "itemId": 2276,
+      "itemId": "ITEM_EVENT_TICKET_S25_2026_02",
       "itemType": "ITEM_TYPE_GLOBAL_EVENT_TICKET",
       "category": "ITEM_CATEGORY_GLOBAL_EVENT_TICKET",
       "globalEventTicket": {
@@ -2406,7 +2406,7 @@
         "eventEndTime": "2026-12-13T21:00:00",
         "itemBagDescriptionKey": "item_event_ticket_pink_desc_CD_Dec2026",
         "giftable": true,
-        "giftItem": 2292,
+        "giftItem": "ITEM_EVENT_TICKET_S25_2026_02_TO_GIFT",
         "cnnkfighcfj": "community_day_Dec2026_event_name",
         "eventBannerUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F31e2d68a_PGO-MCS_CD_December_Recap_2026_v5-1024x576.jpg",
         "displayV2Enabled": true,
@@ -2447,7 +2447,7 @@
   {
     "templateId": "ITEM_EVENT_TICKET_S25_2026_03",
     "data": {
-      "itemId": 2277,
+      "itemId": "ITEM_EVENT_TICKET_S25_2026_03",
       "itemType": "ITEM_TYPE_GLOBAL_EVENT_TICKET",
       "category": "ITEM_CATEGORY_GLOBAL_EVENT_TICKET",
       "globalEventTicket": {
@@ -2455,7 +2455,7 @@
         "eventEndTime": "2026-12-19T23:59:00",
         "itemBagDescriptionKey": "item_event_ticket_gray_details_ArmoredMewtwoRaidDay",
         "giftable": true,
-        "giftItem": 2293,
+        "giftItem": "ITEM_EVENT_TICKET_S25_2026_03_TO_GIFT",
         "eventBannerUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fa4370ef9_PGO-MCS_Armored-Mewtwo-Clones_v3-1024x576.jpg",
         "displayV2Enabled": true,
         "backgroundImageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fa4370ef9_PGO-MCS_Armored-Mewtwo-Clones_v3-1024x576.jpg",
@@ -2473,7 +2473,7 @@
   {
     "templateId": "ITEM_EVENT_TICKET_S25_2026_04",
     "data": {
-      "itemId": 2278,
+      "itemId": "ITEM_EVENT_TICKET_S25_2026_04",
       "itemType": "ITEM_TYPE_GLOBAL_EVENT_TICKET",
       "category": "ITEM_CATEGORY_GLOBAL_EVENT_TICKET",
       "globalEventTicket": {
@@ -2481,7 +2481,7 @@
         "eventEndTime": "2026-12-26T17:00:00",
         "itemBagDescriptionKey": "chingling_hatch_day_ticket_details",
         "giftable": true,
-        "giftItem": 2294,
+        "giftItem": "ITEM_EVENT_TICKET_S25_2026_04_TO_GIFT",
         "cnnkfighcfj": "chingling_hatch_day_event_name",
         "eventBannerUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F22d3d834_PGO-MCS_Chingling_Hatch_Day_v3_1024x576.jpg",
         "displayV2Enabled": true,
@@ -2519,17 +2519,17 @@
   {
     "templateId": "ITEM_EVENT_TICKET_S25_2026_16",
     "data": {
-      "itemId": 2290,
+      "itemId": "ITEM_EVENT_TICKET_S25_2026_16",
       "itemType": "ITEM_TYPE_GLOBAL_EVENT_TICKET",
       "category": "ITEM_CATEGORY_GLOBAL_EVENT_TICKET",
       "globalEventTicket": {
-        "eventBadge": 6446,
+        "eventBadge": "BADGE_GO_TOUR_2027_GLOBAL",
         "grantBadgeBeforeEventStartMs": "36000000",
         "eventStartTime": "2027-02-27T10:00:00",
         "eventEndTime": "2027-02-28T18:00:00",
         "itemBagDescriptionKey": "item_global_event_ticket_details_GOTour2027",
         "giftable": true,
-        "giftItem": 2306,
+        "giftItem": "ITEM_EVENT_TICKET_S25_2026_16_TO_GIFT",
         "eventBannerUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F19ec3f96_PGO-MCS_GO_Tour_2027_Shiny_Poipole_v2-1025x512.jpg",
         "displayV2Enabled": true,
         "backgroundImageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F19ec3f96_PGO-MCS_GO_Tour_2027_Shiny_Poipole_v2-1025x512.jpg",

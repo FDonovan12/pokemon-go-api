@@ -9301,7 +9301,7 @@
   {
     "templateId": "BADGE_GO_TOUR_2027_GLOBAL",
     "data": {
-      "badgeType": 6446,
+      "badgeType": "BADGE_GO_TOUR_2027_GLOBAL",
       "badgeRank": 2,
       "targets": [
         100
@@ -9312,7 +9312,7 @@
   {
     "templateId": "BADGE_GO_TOUR_2027_GLOBAL_MOON_VERSION",
     "data": {
-      "badgeType": 6445,
+      "badgeType": "BADGE_GO_TOUR_2027_GLOBAL_MOON_VERSION",
       "badgeRank": 2,
       "targets": [
         100
@@ -9323,7 +9323,7 @@
   {
     "templateId": "BADGE_GO_TOUR_2027_GLOBAL_SUN_VERSION",
     "data": {
-      "badgeType": 6444,
+      "badgeType": "BADGE_GO_TOUR_2027_GLOBAL_SUN_VERSION",
       "badgeRank": 2,
       "targets": [
         100
@@ -9334,7 +9334,7 @@
   {
     "templateId": "BADGE_GO_TOUR_2027_ISLAND_CHALLENGE_CHAMPION",
     "data": {
-      "badgeType": 6447,
+      "badgeType": "BADGE_GO_TOUR_2027_ISLAND_CHALLENGE_CHAMPION",
       "badgeRank": 2,
       "targets": [
         100

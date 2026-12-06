@@ -617,19 +617,19 @@
           "isCostume": true
         },
         {
-          "form": 3381,
+          "form": "PIKACHU_GOTOUR_2027_A",
           "isCostume": true
         },
         {
-          "form": 3382,
+          "form": "PIKACHU_GOTOUR_2027_B",
           "isCostume": true
         },
         {
-          "form": 3383,
+          "form": "PIKACHU_GOTOUR_2027_A_02",
           "isCostume": true
         },
         {
-          "form": 3384,
+          "form": "PIKACHU_GOTOUR_2027_B_02",
           "isCostume": true
         }
       ]
@@ -1746,7 +1746,7 @@
           "form": "TANGELA_NORMAL"
         },
         {
-          "form": 3372,
+          "form": "TANGELA_WINTER_2026_01",
           "isCostume": true
         }
       ]
@@ -2703,7 +2703,7 @@
           "form": "WOOPER_PALDEA"
         },
         {
-          "form": 3370,
+          "form": "WOOPER_PALDEA_WINTER_2026_01",
           "isCostume": true
         }
       ]
@@ -6001,7 +6001,7 @@
           "form": "TANGROWTH_NORMAL"
         },
         {
-          "form": 3373,
+          "form": "TANGROWTH_WINTER_2026_01",
           "isCostume": true
         }
       ]
@@ -12500,7 +12500,7 @@
           "form": "CLODSIRE_NORMAL"
         },
         {
-          "form": 3371,
+          "form": "CLODSIRE_WINTER_2026_01",
           "isCostume": true
         }
       ]

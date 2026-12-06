@@ -1,22 +1,4 @@
 export interface RaidMoveChargedMove {
-    "597":                                        The597;
-    "598":                                        The597;
-    "599":                                        The597;
-    "600":                                        The597;
-    "601":                                        The597;
-    "602":                                        The597;
-    "603":                                        The597;
-    "604":                                        The597;
-    "605":                                        The597;
-    "606":                                        The597;
-    "607":                                        The597;
-    "608":                                        The597;
-    "609":                                        The597;
-    "610":                                        The597;
-    "611":                                        The597;
-    "612":                                        The597;
-    "613":                                        The597;
-    "614":                                        The597;
     WRAP:                                         AcidSpray;
     HYPER_BEAM:                                   AcidSpray;
     DARK_PULSE:                                   AcidSpray;
@@ -264,6 +246,24 @@ export interface RaidMoveChargedMove {
     DIVE:                                         AcidSpray;
     GULP_MISSILE_GULPING:                         AcidSpray;
     GULP_MISSILE_GORGING:                         AcidSpray;
+    MULTI_ATTACK_NORMAL:                          AcidSpray;
+    MULTI_ATTACK_FIGHTING:                        AcidSpray;
+    MULTI_ATTACK_FLYING:                          AcidSpray;
+    MULTI_ATTACK_POISON:                          AcidSpray;
+    MULTI_ATTACK_GROUND:                          AcidSpray;
+    MULTI_ATTACK_ROCK:                            AcidSpray;
+    MULTI_ATTACK_BUG:                             AcidSpray;
+    MULTI_ATTACK_GHOST:                           AcidSpray;
+    MULTI_ATTACK_STEEL:                           AcidSpray;
+    MULTI_ATTACK_FIRE:                            AcidSpray;
+    MULTI_ATTACK_WATER:                           AcidSpray;
+    MULTI_ATTACK_GRASS:                           AcidSpray;
+    MULTI_ATTACK_ELECTRIC:                        AcidSpray;
+    MULTI_ATTACK_PSYCHIC:                         AcidSpray;
+    MULTI_ATTACK_ICE:                             AcidSpray;
+    MULTI_ATTACK_DRAGON:                          AcidSpray;
+    MULTI_ATTACK_DARK:                            AcidSpray;
+    MULTI_ATTACK_FAIRY:                           AcidSpray;
     KOWTOW_CLEAVE:                                AcidSpray;
     TEMP_EVOLUTION_MEGA_V0015_POKEMON_BEEDRILL:   AcidSpray;
     TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE:   AcidSpray;
@@ -288,9 +288,9 @@ export interface RaidMoveChargedMove {
     TEMP_EVOLUTION_MEGA_Y_V0150_POKEMON_MEWTWO:   AcidSpray;
 }
 
-export interface The597 {
+export interface AcidSpray {
     id:          string;
-    movementId:  number;
+    movementId:  string;
     pokemonType: PokemonTypeElement;
     power:       number;
     durationMs:  number;
@@ -322,17 +322,6 @@ export enum PokemonTypeElement {
     Ténèbres = "Ténèbres",
     Vol = "Vol",
     Électrik = "Électrik",
-}
-
-export interface AcidSpray {
-    id:          string;
-    movementId:  string;
-    pokemonType: PokemonTypeElement;
-    power:       number;
-    durationMs:  number;
-    energyDelta: number;
-    vfxName:     string;
-    names:       Names;
 }
 
 export interface PokemonCpMultiplier {
@@ -595,7 +584,7 @@ export interface RaidMoveDynamaxMove {
 
 export interface PokemonSetting {
     base:      BaseElement;
-    same:      Same[];
+    same:      BaseElement[];
     different: Different[];
 }
 
@@ -617,7 +606,7 @@ export interface BaseElement {
     eliteCinematicMove:  string[];
     nonTmCinematicMoves: string[];
     hasMega:             boolean;
-    evolutionIds:        PurpleEvolutionId[];
+    evolutionIds:        EvolutionId[];
     family:              string;
     isLegendary:         boolean;
     isMythical:          boolean;
@@ -634,15 +623,9 @@ export interface Encounter {
     stardustCaptureReward: number;
 }
 
-export interface PurpleEvolutionId {
+export interface EvolutionId {
     pokemonId: string;
-    form:      FormEnum;
-}
-
-export enum FormEnum {
-    Base = "base",
-    ToxtricityAmped = "TOXTRICITY_AMPED",
-    ToxtricityLowKey = "TOXTRICITY_LOW_KEY",
+    form:      string;
 }
 
 export interface Mega {
@@ -709,7 +692,7 @@ export interface PurpleBase {
     eliteCinematicMove:  string[];
     nonTmCinematicMoves: string[];
     hasMega:             boolean;
-    evolutionIds:        FluffyEvolutionId[];
+    evolutionIds:        EvolutionId[];
     family:              string;
     isLegendary:         boolean;
     isMythical:          boolean;
@@ -721,45 +704,8 @@ export interface PurpleBase {
     tempEvoOverrides?:   PurpleTempEvoOverride[];
 }
 
-export interface FluffyEvolutionId {
-    pokemonId: string;
-    form:      FormUnion;
-}
-
-export type FormUnion = number | string;
-
 export interface PurpleTempEvoOverride {
     raidBossDistanceOffset: number;
-}
-
-export interface Same {
-    id:                  string;
-    pokemonId:           string;
-    dexNumber:           number;
-    name:                string;
-    generation:          number;
-    slug:                string;
-    imageId:             number;
-    image:               string;
-    imageShiny:          string;
-    types:               PokemonTypeElement[];
-    stats:               Stats;
-    quickMoves:          string[];
-    cinematicMoves:      string[];
-    eliteQuickMove:      string[];
-    eliteCinematicMove:  string[];
-    nonTmCinematicMoves: any[];
-    hasMega:             boolean;
-    evolutionIds:        FluffyEvolutionId[];
-    family:              string;
-    isLegendary:         boolean;
-    isMythical:          boolean;
-    isUltraBeast:        boolean;
-    form:                string;
-    isCostume:           boolean;
-    encounter:           Encounter;
-    parentPokemonId?:    string;
-    tempEvoOverrides?:   SameTempEvoOverride[];
 }
 
 export interface Pokestop {

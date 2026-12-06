@@ -1,220 +1,4 @@
 {
-  "597": {
-    "id": "V0597_MOVE_MULTI_ATTACK_NORMAL",
-    "movementId": 597,
-    "pokemonType": "Normal",
-    "power": 125,
-    "durationMs": 3000,
-    "energyDelta": -33,
-    "vfxName": "techno_blast_normal",
-    "names": {
-      "fr": "Techno Blast Normal"
-    }
-  },
-  "598": {
-    "id": "V0598_MOVE_MULTI_ATTACK_FIGHTING",
-    "movementId": 598,
-    "pokemonType": "Combat",
-    "power": 125,
-    "durationMs": 3000,
-    "energyDelta": -33,
-    "vfxName": "techno_blast_normal",
-    "names": {
-      "fr": "Techno Blast Normal"
-    }
-  },
-  "599": {
-    "id": "V0599_MOVE_MULTI_ATTACK_FLYING",
-    "movementId": 599,
-    "pokemonType": "Vol",
-    "power": 125,
-    "durationMs": 3000,
-    "energyDelta": -33,
-    "vfxName": "techno_blast_normal",
-    "names": {
-      "fr": "Techno Blast Normal"
-    }
-  },
-  "600": {
-    "id": "V0600_MOVE_MULTI_ATTACK_POISON",
-    "movementId": 600,
-    "pokemonType": "Poison",
-    "power": 125,
-    "durationMs": 3000,
-    "energyDelta": -33,
-    "vfxName": "techno_blast_normal",
-    "names": {
-      "fr": "Techno Blast Normal"
-    }
-  },
-  "601": {
-    "id": "V0601_MOVE_MULTI_ATTACK_GROUND",
-    "movementId": 601,
-    "pokemonType": "Sol",
-    "power": 125,
-    "durationMs": 3000,
-    "energyDelta": -33,
-    "vfxName": "techno_blast_normal",
-    "names": {
-      "fr": "Techno Blast Normal"
-    }
-  },
-  "602": {
-    "id": "V0602_MOVE_MULTI_ATTACK_ROCK",
-    "movementId": 602,
-    "pokemonType": "Roche",
-    "power": 125,
-    "durationMs": 3000,
-    "energyDelta": -33,
-    "vfxName": "techno_blast_normal",
-    "names": {
-      "fr": "Techno Blast Normal"
-    }
-  },
-  "603": {
-    "id": "V0603_MOVE_MULTI_ATTACK_BUG",
-    "movementId": 603,
-    "pokemonType": "Insecte",
-    "power": 125,
-    "durationMs": 3000,
-    "energyDelta": -33,
-    "vfxName": "techno_blast_normal",
-    "names": {
-      "fr": "Techno Blast Normal"
-    }
-  },
-  "604": {
-    "id": "V0604_MOVE_MULTI_ATTACK_GHOST",
-    "movementId": 604,
-    "pokemonType": "Spectre",
-    "power": 125,
-    "durationMs": 3000,
-    "energyDelta": -33,
-    "vfxName": "techno_blast_normal",
-    "names": {
-      "fr": "Techno Blast Normal"
-    }
-  },
-  "605": {
-    "id": "V0605_MOVE_MULTI_ATTACK_STEEL",
-    "movementId": 605,
-    "pokemonType": "Acier",
-    "power": 125,
-    "durationMs": 3000,
-    "energyDelta": -33,
-    "vfxName": "techno_blast_normal",
-    "names": {
-      "fr": "Techno Blast Normal"
-    }
-  },
-  "606": {
-    "id": "V0606_MOVE_MULTI_ATTACK_FIRE",
-    "movementId": 606,
-    "pokemonType": "Feu",
-    "power": 125,
-    "durationMs": 3000,
-    "energyDelta": -33,
-    "vfxName": "techno_blast_burn",
-    "names": {
-      "fr": "Techno Blast Burn"
-    }
-  },
-  "607": {
-    "id": "V0607_MOVE_MULTI_ATTACK_WATER",
-    "movementId": 607,
-    "pokemonType": "Eau",
-    "power": 125,
-    "durationMs": 3000,
-    "energyDelta": -33,
-    "vfxName": "techno_blast_water",
-    "names": {
-      "fr": "Techno Blast Water"
-    }
-  },
-  "608": {
-    "id": "V0608_MOVE_MULTI_ATTACK_GRASS",
-    "movementId": 608,
-    "pokemonType": "Plante",
-    "power": 125,
-    "durationMs": 3000,
-    "energyDelta": -33,
-    "vfxName": "techno_blast_normal",
-    "names": {
-      "fr": "Techno Blast Normal"
-    }
-  },
-  "609": {
-    "id": "V0609_MOVE_MULTI_ATTACK_ELECTRIC",
-    "movementId": 609,
-    "pokemonType": "Électrik",
-    "power": 125,
-    "durationMs": 3000,
-    "energyDelta": -33,
-    "vfxName": "techno_blast_shock",
-    "names": {
-      "fr": "Techno Blast Shock"
-    }
-  },
-  "610": {
-    "id": "V0610_MOVE_MULTI_ATTACK_PSYCHIC",
-    "movementId": 610,
-    "pokemonType": "Psy",
-    "power": 125,
-    "durationMs": 3000,
-    "energyDelta": -33,
-    "vfxName": "techno_blast_normal",
-    "names": {
-      "fr": "Techno Blast Normal"
-    }
-  },
-  "611": {
-    "id": "V0611_MOVE_MULTI_ATTACK_ICE",
-    "movementId": 611,
-    "pokemonType": "Glace",
-    "power": 125,
-    "durationMs": 3000,
-    "energyDelta": -33,
-    "vfxName": "techno_blast_chill",
-    "names": {
-      "fr": "Techno Blast Chill"
-    }
-  },
-  "612": {
-    "id": "V0612_MOVE_MULTI_ATTACK_DRAGON",
-    "movementId": 612,
-    "pokemonType": "Dragon",
-    "power": 125,
-    "durationMs": 3000,
-    "energyDelta": -33,
-    "vfxName": "techno_blast_normal",
-    "names": {
-      "fr": "Techno Blast Normal"
-    }
-  },
-  "613": {
-    "id": "V0613_MOVE_MULTI_ATTACK_DARK",
-    "movementId": 613,
-    "pokemonType": "Ténèbres",
-    "power": 125,
-    "durationMs": 3000,
-    "energyDelta": -33,
-    "vfxName": "techno_blast_normal",
-    "names": {
-      "fr": "Techno Blast Normal"
-    }
-  },
-  "614": {
-    "id": "V0614_MOVE_MULTI_ATTACK_FAIRY",
-    "movementId": 614,
-    "pokemonType": "Fée",
-    "power": 125,
-    "durationMs": 3000,
-    "energyDelta": -33,
-    "vfxName": "techno_blast_normal",
-    "names": {
-      "fr": "Techno Blast Normal"
-    }
-  },
   "WRAP": {
     "id": "V0013_MOVE_WRAP",
     "movementId": "WRAP",
@@ -3177,6 +2961,222 @@
     "vfxName": "gulp_missile_gorging",
     "names": {
       "fr": "Gulp Missile Gorging"
+    }
+  },
+  "MULTI_ATTACK_NORMAL": {
+    "id": "V0597_MOVE_MULTI_ATTACK_NORMAL",
+    "movementId": "MULTI_ATTACK_NORMAL",
+    "pokemonType": "Normal",
+    "power": 125,
+    "durationMs": 3000,
+    "energyDelta": -33,
+    "vfxName": "techno_blast_normal",
+    "names": {
+      "fr": "Techno Blast Normal"
+    }
+  },
+  "MULTI_ATTACK_FIGHTING": {
+    "id": "V0598_MOVE_MULTI_ATTACK_FIGHTING",
+    "movementId": "MULTI_ATTACK_FIGHTING",
+    "pokemonType": "Combat",
+    "power": 125,
+    "durationMs": 3000,
+    "energyDelta": -33,
+    "vfxName": "techno_blast_normal",
+    "names": {
+      "fr": "Techno Blast Normal"
+    }
+  },
+  "MULTI_ATTACK_FLYING": {
+    "id": "V0599_MOVE_MULTI_ATTACK_FLYING",
+    "movementId": "MULTI_ATTACK_FLYING",
+    "pokemonType": "Vol",
+    "power": 125,
+    "durationMs": 3000,
+    "energyDelta": -33,
+    "vfxName": "techno_blast_normal",
+    "names": {
+      "fr": "Techno Blast Normal"
+    }
+  },
+  "MULTI_ATTACK_POISON": {
+    "id": "V0600_MOVE_MULTI_ATTACK_POISON",
+    "movementId": "MULTI_ATTACK_POISON",
+    "pokemonType": "Poison",
+    "power": 125,
+    "durationMs": 3000,
+    "energyDelta": -33,
+    "vfxName": "techno_blast_normal",
+    "names": {
+      "fr": "Techno Blast Normal"
+    }
+  },
+  "MULTI_ATTACK_GROUND": {
+    "id": "V0601_MOVE_MULTI_ATTACK_GROUND",
+    "movementId": "MULTI_ATTACK_GROUND",
+    "pokemonType": "Sol",
+    "power": 125,
+    "durationMs": 3000,
+    "energyDelta": -33,
+    "vfxName": "techno_blast_normal",
+    "names": {
+      "fr": "Techno Blast Normal"
+    }
+  },
+  "MULTI_ATTACK_ROCK": {
+    "id": "V0602_MOVE_MULTI_ATTACK_ROCK",
+    "movementId": "MULTI_ATTACK_ROCK",
+    "pokemonType": "Roche",
+    "power": 125,
+    "durationMs": 3000,
+    "energyDelta": -33,
+    "vfxName": "techno_blast_normal",
+    "names": {
+      "fr": "Techno Blast Normal"
+    }
+  },
+  "MULTI_ATTACK_BUG": {
+    "id": "V0603_MOVE_MULTI_ATTACK_BUG",
+    "movementId": "MULTI_ATTACK_BUG",
+    "pokemonType": "Insecte",
+    "power": 125,
+    "durationMs": 3000,
+    "energyDelta": -33,
+    "vfxName": "techno_blast_normal",
+    "names": {
+      "fr": "Techno Blast Normal"
+    }
+  },
+  "MULTI_ATTACK_GHOST": {
+    "id": "V0604_MOVE_MULTI_ATTACK_GHOST",
+    "movementId": "MULTI_ATTACK_GHOST",
+    "pokemonType": "Spectre",
+    "power": 125,
+    "durationMs": 3000,
+    "energyDelta": -33,
+    "vfxName": "techno_blast_normal",
+    "names": {
+      "fr": "Techno Blast Normal"
+    }
+  },
+  "MULTI_ATTACK_STEEL": {
+    "id": "V0605_MOVE_MULTI_ATTACK_STEEL",
+    "movementId": "MULTI_ATTACK_STEEL",
+    "pokemonType": "Acier",
+    "power": 125,
+    "durationMs": 3000,
+    "energyDelta": -33,
+    "vfxName": "techno_blast_normal",
+    "names": {
+      "fr": "Techno Blast Normal"
+    }
+  },
+  "MULTI_ATTACK_FIRE": {
+    "id": "V0606_MOVE_MULTI_ATTACK_FIRE",
+    "movementId": "MULTI_ATTACK_FIRE",
+    "pokemonType": "Feu",
+    "power": 125,
+    "durationMs": 3000,
+    "energyDelta": -33,
+    "vfxName": "techno_blast_burn",
+    "names": {
+      "fr": "Techno Blast Burn"
+    }
+  },
+  "MULTI_ATTACK_WATER": {
+    "id": "V0607_MOVE_MULTI_ATTACK_WATER",
+    "movementId": "MULTI_ATTACK_WATER",
+    "pokemonType": "Eau",
+    "power": 125,
+    "durationMs": 3000,
+    "energyDelta": -33,
+    "vfxName": "techno_blast_water",
+    "names": {
+      "fr": "Techno Blast Water"
+    }
+  },
+  "MULTI_ATTACK_GRASS": {
+    "id": "V0608_MOVE_MULTI_ATTACK_GRASS",
+    "movementId": "MULTI_ATTACK_GRASS",
+    "pokemonType": "Plante",
+    "power": 125,
+    "durationMs": 3000,
+    "energyDelta": -33,
+    "vfxName": "techno_blast_normal",
+    "names": {
+      "fr": "Techno Blast Normal"
+    }
+  },
+  "MULTI_ATTACK_ELECTRIC": {
+    "id": "V0609_MOVE_MULTI_ATTACK_ELECTRIC",
+    "movementId": "MULTI_ATTACK_ELECTRIC",
+    "pokemonType": "Électrik",
+    "power": 125,
+    "durationMs": 3000,
+    "energyDelta": -33,
+    "vfxName": "techno_blast_shock",
+    "names": {
+      "fr": "Techno Blast Shock"
+    }
+  },
+  "MULTI_ATTACK_PSYCHIC": {
+    "id": "V0610_MOVE_MULTI_ATTACK_PSYCHIC",
+    "movementId": "MULTI_ATTACK_PSYCHIC",
+    "pokemonType": "Psy",
+    "power": 125,
+    "durationMs": 3000,
+    "energyDelta": -33,
+    "vfxName": "techno_blast_normal",
+    "names": {
+      "fr": "Techno Blast Normal"
+    }
+  },
+  "MULTI_ATTACK_ICE": {
+    "id": "V0611_MOVE_MULTI_ATTACK_ICE",
+    "movementId": "MULTI_ATTACK_ICE",
+    "pokemonType": "Glace",
+    "power": 125,
+    "durationMs": 3000,
+    "energyDelta": -33,
+    "vfxName": "techno_blast_chill",
+    "names": {
+      "fr": "Techno Blast Chill"
+    }
+  },
+  "MULTI_ATTACK_DRAGON": {
+    "id": "V0612_MOVE_MULTI_ATTACK_DRAGON",
+    "movementId": "MULTI_ATTACK_DRAGON",
+    "pokemonType": "Dragon",
+    "power": 125,
+    "durationMs": 3000,
+    "energyDelta": -33,
+    "vfxName": "techno_blast_normal",
+    "names": {
+      "fr": "Techno Blast Normal"
+    }
+  },
+  "MULTI_ATTACK_DARK": {
+    "id": "V0613_MOVE_MULTI_ATTACK_DARK",
+    "movementId": "MULTI_ATTACK_DARK",
+    "pokemonType": "Ténèbres",
+    "power": 125,
+    "durationMs": 3000,
+    "energyDelta": -33,
+    "vfxName": "techno_blast_normal",
+    "names": {
+      "fr": "Techno Blast Normal"
+    }
+  },
+  "MULTI_ATTACK_FAIRY": {
+    "id": "V0614_MOVE_MULTI_ATTACK_FAIRY",
+    "movementId": "MULTI_ATTACK_FAIRY",
+    "pokemonType": "Fée",
+    "power": 125,
+    "durationMs": 3000,
+    "energyDelta": -33,
+    "vfxName": "techno_blast_normal",
+    "names": {
+      "fr": "Techno Blast Normal"
     }
   },
   "KOWTOW_CLEAVE": {

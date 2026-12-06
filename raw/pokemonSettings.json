@@ -12037,7 +12037,7 @@
       "buddySize": "BUDDY_SHOULDER",
       "modelHeight": 0.4,
       "modelScaleV2": 1.1,
-      "form": 3381,
+      "form": "PIKACHU_GOTOUR_2027_A",
       "buddyOffsetMale": [
         0,
         0,
@@ -12137,7 +12137,7 @@
       "buddySize": "BUDDY_SHOULDER",
       "modelHeight": 0.4,
       "modelScaleV2": 1.1,
-      "form": 3383,
+      "form": "PIKACHU_GOTOUR_2027_A_02",
       "buddyOffsetMale": [
         0,
         0,
@@ -12237,7 +12237,7 @@
       "buddySize": "BUDDY_SHOULDER",
       "modelHeight": 0.4,
       "modelScaleV2": 1.1,
-      "form": 3382,
+      "form": "PIKACHU_GOTOUR_2027_B",
       "buddyOffsetMale": [
         0,
         0,
@@ -12337,7 +12337,7 @@
       "buddySize": "BUDDY_SHOULDER",
       "modelHeight": 0.4,
       "modelScaleV2": 1.1,
-      "form": 3384,
+      "form": "PIKACHU_GOTOUR_2027_B_02",
       "buddyOffsetMale": [
         0,
         0,
@@ -38477,12 +38477,12 @@
           "evolution": "TANGROWTH",
           "evolutionItemRequirement": "ITEM_GEN4_EVOLUTION_STONE",
           "candyCost": 100,
-          "form": 3373,
+          "form": "TANGROWTH_WINTER_2026_01",
           "candyCostPurified": 90
         }
       ],
       "modelScaleV2": 1,
-      "form": 3372,
+      "form": "TANGELA_WINTER_2026_01",
       "buddyOffsetMale": [
         7,
         0,
@@ -57747,12 +57747,12 @@
         {
           "evolution": "CLODSIRE",
           "candyCost": 50,
-          "form": 3371,
+          "form": "CLODSIRE_WINTER_2026_01",
           "candyCostPurified": 45
         }
       ],
       "modelScaleV2": 1.1,
-      "form": 3370,
+      "form": "WOOPER_PALDEA_WINTER_2026_01",
       "buddyOffsetMale": [
         0,
         0,
@@ -121416,7 +121416,7 @@
       "buddySize": "BUDDY_BIG",
       "modelHeight": 2.05,
       "modelScaleV2": 0.99,
-      "form": 3373,
+      "form": "TANGROWTH_WINTER_2026_01",
       "buddyOffsetMale": [
         16.18,
         0,
@@ -231690,7 +231690,7 @@
       "buddySize": "BUDDY_BIG",
       "modelHeight": 2,
       "modelScaleV2": 1,
-      "form": 3371,
+      "form": "CLODSIRE_WINTER_2026_01",
       "buddyScale": 19,
       "buddyPortraitOffset": [
         -140,

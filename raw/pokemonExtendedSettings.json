@@ -4543,7 +4543,7 @@
     "templateId": "EXTENDED_V0025_POKEMON_PIKACHU_GOTOUR_2027_A",
     "data": {
       "uniqueId": "PIKACHU",
-      "form": 3381,
+      "form": "PIKACHU_GOTOUR_2027_A",
       "sizeSettings": {
         "xxsLowerBound": 0.196,
         "xsLowerBound": 0.2,
@@ -4604,7 +4604,7 @@
     "templateId": "EXTENDED_V0025_POKEMON_PIKACHU_GOTOUR_2027_A_02",
     "data": {
       "uniqueId": "PIKACHU",
-      "form": 3383,
+      "form": "PIKACHU_GOTOUR_2027_A_02",
       "sizeSettings": {
         "xxsLowerBound": 0.196,
         "xsLowerBound": 0.2,
@@ -4665,7 +4665,7 @@
     "templateId": "EXTENDED_V0025_POKEMON_PIKACHU_GOTOUR_2027_B",
     "data": {
       "uniqueId": "PIKACHU",
-      "form": 3382,
+      "form": "PIKACHU_GOTOUR_2027_B",
       "sizeSettings": {
         "xxsLowerBound": 0.196,
         "xsLowerBound": 0.2,
@@ -4726,7 +4726,7 @@
     "templateId": "EXTENDED_V0025_POKEMON_PIKACHU_GOTOUR_2027_B_02",
     "data": {
       "uniqueId": "PIKACHU",
-      "form": 3384,
+      "form": "PIKACHU_GOTOUR_2027_B_02",
       "sizeSettings": {
         "xxsLowerBound": 0.196,
         "xsLowerBound": 0.2,
@@ -10694,7 +10694,7 @@
     "templateId": "EXTENDED_V0114_POKEMON_TANGELA_WINTER_2026_01",
     "data": {
       "uniqueId": "TANGELA",
-      "form": 3372,
+      "form": "TANGELA_WINTER_2026_01",
       "sizeSettings": {
         "xxsLowerBound": 0.49,
         "xsLowerBound": 0.5,
@@ -14345,7 +14345,7 @@
     "templateId": "EXTENDED_V0194_POKEMON_WOOPER_PALDEA_WINTER_2026_01",
     "data": {
       "uniqueId": "WOOPER",
-      "form": 3370,
+      "form": "WOOPER_PALDEA_WINTER_2026_01",
       "sizeSettings": {
         "xxsLowerBound": 0.2009,
         "xsLowerBound": 0.205,
@@ -25841,7 +25841,7 @@
     "templateId": "EXTENDED_V0465_POKEMON_TANGROWTH_WINTER_2026_01",
     "data": {
       "uniqueId": "TANGROWTH",
-      "form": 3373,
+      "form": "TANGROWTH_WINTER_2026_01",
       "sizeSettings": {
         "xxsLowerBound": 0.98,
         "xsLowerBound": 1,
@@ -47641,7 +47641,7 @@
     "templateId": "EXTENDED_V0980_POKEMON_CLODSIRE_WINTER_2026_01",
     "data": {
       "uniqueId": "CLODSIRE",
-      "form": 3371,
+      "form": "CLODSIRE_WINTER_2026_01",
       "sizeSettings": {
         "xxsLowerBound": 0.882,
         "xsLowerBound": 0.9,
