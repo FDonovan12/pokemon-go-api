@@ -539,7 +539,7 @@
     "dexNumber": 25,
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/25.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/25.png",
-    "slug": "pikachu-flying-03",
+    "slug": "pikachu-flying-01",
     "types": [
       "Électrik"
     ],
@@ -619,7 +619,7 @@
       }
     ],
     "familyId": "Pikachu",
-    "form": "PIKACHU_FLYING_03"
+    "form": "PIKACHU_FLYING_01"
   },
   {
     "pokemonId": "PIKACHU",
@@ -9170,7 +9170,7 @@
     "dexNumber": 25,
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/25.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/25.png",
-    "slug": "pikachu-flying-03",
+    "slug": "pikachu-flying-01",
     "types": [
       "Électrik"
     ],
@@ -9235,7 +9235,7 @@
       }
     ],
     "familyId": "Pikachu",
-    "form": "PIKACHU_FLYING_03",
+    "form": "PIKACHU_FLYING_01",
     "isReleased": true
   },
   {
