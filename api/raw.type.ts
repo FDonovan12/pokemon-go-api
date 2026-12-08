@@ -1483,11 +1483,13 @@ export interface ActiveBonusDisplaySettingsBonusBox {
 
 export enum IconType {
     Buddy = "BUDDY",
+    CandyGeneral = "CANDY_GENERAL",
     EggIncubator = "EGG_INCUBATOR",
     Friendship = "FRIENDSHIP",
     Gift = "GIFT",
     Incense = "INCENSE",
     Raid = "RAID",
+    Timer = "TIMER",
 }
 
 export interface PurpleReward {
@@ -1944,7 +1946,7 @@ export interface TimePeriodCounters {
 }
 
 export interface PlayerActivity {
-    limit?: number;
+    limit: number;
 }
 
 export interface XpBoost {

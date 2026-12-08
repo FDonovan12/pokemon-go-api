@@ -463,7 +463,83 @@
     "dexNumber": 25,
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/25.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/25.png",
-    "slug": "pikachu-flying-01",
+    "slug": "pikachu-costume-2020",
+    "types": [
+      "Électrik"
+    ],
+    "stats": {
+      "baseStamina": 111,
+      "baseAttack": 112,
+      "baseDefense": 96
+    },
+    "quickMoves": {
+      "THUNDER_SHOCK_FAST": {
+        "id": "V0205_MOVE_THUNDER_SHOCK_FAST",
+        "movementId": "THUNDER_SHOCK_FAST",
+        "pokemonType": "Électrik",
+        "power": 4,
+        "durationMs": 500,
+        "energyDelta": 7,
+        "vfxName": "thunder_shock_fast",
+        "names": {
+          "fr": "Éclair"
+        }
+      },
+      "QUICK_ATTACK_FAST": {
+        "id": "V0219_MOVE_QUICK_ATTACK_FAST",
+        "movementId": "QUICK_ATTACK_FAST",
+        "pokemonType": "Normal",
+        "power": 10,
+        "durationMs": 1000,
+        "energyDelta": 13,
+        "vfxName": "quick_attack_fast",
+        "names": {
+          "fr": "Vive-Attaque"
+        }
+      }
+    },
+    "dynamaxMove": [
+      {
+        "id": "VN_BM_003",
+        "movementId": "VN_BM_003",
+        "pokemonType": "Électrik",
+        "powerLevels": [
+          250,
+          300,
+          350,
+          450
+        ],
+        "vfxName": "max_lightning",
+        "names": {
+          "fr": "Fulguromax"
+        }
+      },
+      {
+        "id": "VN_BM_004",
+        "movementId": "VN_BM_004",
+        "pokemonType": "Normal",
+        "powerLevels": [
+          250,
+          300,
+          350,
+          450
+        ],
+        "vfxName": "max_strike",
+        "names": {
+          "fr": "Normalomax"
+        }
+      }
+    ],
+    "familyId": "Pikachu",
+    "form": "PIKACHU_COSTUME_2020"
+  },
+  {
+    "pokemonId": "PIKACHU",
+    "name": "Pikachu",
+    "dexNumber": 25,
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/25.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/25.png",
+    "slug": "pikachu-flying-03",
     "types": [
       "Électrik"
     ],
@@ -543,83 +619,7 @@
       }
     ],
     "familyId": "Pikachu",
-    "form": "PIKACHU_FLYING_01"
-  },
-  {
-    "pokemonId": "PIKACHU",
-    "name": "Pikachu",
-    "dexNumber": 25,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/25.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/25.png",
-    "slug": "pikachu-flying-okinawa",
-    "types": [
-      "Électrik"
-    ],
-    "stats": {
-      "baseStamina": 111,
-      "baseAttack": 112,
-      "baseDefense": 96
-    },
-    "quickMoves": {
-      "THUNDER_SHOCK_FAST": {
-        "id": "V0205_MOVE_THUNDER_SHOCK_FAST",
-        "movementId": "THUNDER_SHOCK_FAST",
-        "pokemonType": "Électrik",
-        "power": 4,
-        "durationMs": 500,
-        "energyDelta": 7,
-        "vfxName": "thunder_shock_fast",
-        "names": {
-          "fr": "Éclair"
-        }
-      },
-      "QUICK_ATTACK_FAST": {
-        "id": "V0219_MOVE_QUICK_ATTACK_FAST",
-        "movementId": "QUICK_ATTACK_FAST",
-        "pokemonType": "Normal",
-        "power": 10,
-        "durationMs": 1000,
-        "energyDelta": 13,
-        "vfxName": "quick_attack_fast",
-        "names": {
-          "fr": "Vive-Attaque"
-        }
-      }
-    },
-    "dynamaxMove": [
-      {
-        "id": "VN_BM_003",
-        "movementId": "VN_BM_003",
-        "pokemonType": "Électrik",
-        "powerLevels": [
-          250,
-          300,
-          350,
-          450
-        ],
-        "vfxName": "max_lightning",
-        "names": {
-          "fr": "Fulguromax"
-        }
-      },
-      {
-        "id": "VN_BM_004",
-        "movementId": "VN_BM_004",
-        "pokemonType": "Normal",
-        "powerLevels": [
-          250,
-          300,
-          350,
-          450
-        ],
-        "vfxName": "max_strike",
-        "names": {
-          "fr": "Normalomax"
-        }
-      }
-    ],
-    "familyId": "Pikachu",
-    "form": "PIKACHU_FLYING_OKINAWA"
+    "form": "PIKACHU_FLYING_03"
   },
   {
     "pokemonId": "PIKACHU",
@@ -9108,7 +9108,69 @@
     "dexNumber": 25,
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/25.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/25.png",
-    "slug": "pikachu-flying-01",
+    "slug": "pikachu-costume-2020",
+    "types": [
+      "Électrik"
+    ],
+    "stats": {
+      "baseStamina": 111,
+      "baseAttack": 112,
+      "baseDefense": 96
+    },
+    "quickMoves": {
+      "THUNDER_SHOCK_FAST": {
+        "id": "V0205_MOVE_THUNDER_SHOCK_FAST",
+        "movementId": "THUNDER_SHOCK_FAST",
+        "pokemonType": "Électrik",
+        "power": 4,
+        "durationMs": 500,
+        "energyDelta": 7,
+        "vfxName": "thunder_shock_fast",
+        "names": {
+          "fr": "Éclair"
+        }
+      },
+      "QUICK_ATTACK_FAST": {
+        "id": "V0219_MOVE_QUICK_ATTACK_FAST",
+        "movementId": "QUICK_ATTACK_FAST",
+        "pokemonType": "Normal",
+        "power": 10,
+        "durationMs": 1000,
+        "energyDelta": 13,
+        "vfxName": "quick_attack_fast",
+        "names": {
+          "fr": "Vive-Attaque"
+        }
+      }
+    },
+    "dynamaxMove": [
+      {
+        "id": "VN_BM_021",
+        "movementId": "VN_BM_021",
+        "pokemonType": "Électrik",
+        "powerLevels": [
+          350,
+          400,
+          450,
+          550
+        ],
+        "vfxName": "gmax_voltcrash",
+        "names": {
+          "fr": "Gmax Voltcrash"
+        }
+      }
+    ],
+    "familyId": "Pikachu",
+    "form": "PIKACHU_COSTUME_2020",
+    "isReleased": true
+  },
+  {
+    "pokemonId": "PIKACHU",
+    "name": "Pikachu",
+    "dexNumber": 25,
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/25.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/25.png",
+    "slug": "pikachu-flying-03",
     "types": [
       "Électrik"
     ],
@@ -9173,69 +9235,7 @@
       }
     ],
     "familyId": "Pikachu",
-    "form": "PIKACHU_FLYING_01",
-    "isReleased": true
-  },
-  {
-    "pokemonId": "PIKACHU",
-    "name": "Pikachu",
-    "dexNumber": 25,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/25.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/25.png",
-    "slug": "pikachu-flying-okinawa",
-    "types": [
-      "Électrik"
-    ],
-    "stats": {
-      "baseStamina": 111,
-      "baseAttack": 112,
-      "baseDefense": 96
-    },
-    "quickMoves": {
-      "THUNDER_SHOCK_FAST": {
-        "id": "V0205_MOVE_THUNDER_SHOCK_FAST",
-        "movementId": "THUNDER_SHOCK_FAST",
-        "pokemonType": "Électrik",
-        "power": 4,
-        "durationMs": 500,
-        "energyDelta": 7,
-        "vfxName": "thunder_shock_fast",
-        "names": {
-          "fr": "Éclair"
-        }
-      },
-      "QUICK_ATTACK_FAST": {
-        "id": "V0219_MOVE_QUICK_ATTACK_FAST",
-        "movementId": "QUICK_ATTACK_FAST",
-        "pokemonType": "Normal",
-        "power": 10,
-        "durationMs": 1000,
-        "energyDelta": 13,
-        "vfxName": "quick_attack_fast",
-        "names": {
-          "fr": "Vive-Attaque"
-        }
-      }
-    },
-    "dynamaxMove": [
-      {
-        "id": "VN_BM_021",
-        "movementId": "VN_BM_021",
-        "pokemonType": "Électrik",
-        "powerLevels": [
-          350,
-          400,
-          450,
-          550
-        ],
-        "vfxName": "gmax_voltcrash",
-        "names": {
-          "fr": "Gmax Voltcrash"
-        }
-      }
-    ],
-    "familyId": "Pikachu",
-    "form": "PIKACHU_FLYING_OKINAWA",
+    "form": "PIKACHU_FLYING_03",
     "isReleased": true
   },
   {

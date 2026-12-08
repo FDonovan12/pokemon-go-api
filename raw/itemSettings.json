@@ -254,7 +254,9 @@
         "eventPassId": "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE"
       },
       "timePeriodCounters": {
-        "playerActivity": {}
+        "playerActivity": {
+          "limit": 500
+        }
       },
       "hideItemInInventory": true
     }

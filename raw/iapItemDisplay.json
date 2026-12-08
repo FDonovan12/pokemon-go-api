@@ -9271,6 +9271,52 @@
     }
   },
   {
+    "templateId": "december2_2026_deluxe_event_pass_track_unlock",
+    "data": {
+      "sku": "pgorelease.december2_2026_deluxe_event_pass_track_unlock",
+      "sortOrder": 1,
+      "title": "season_pass_premium_track_title_horizons_fall_2026",
+      "description": "deluxe_event_pass_track_unlock_description",
+      "skuEnableTime": "2026-09-01T00:00:00",
+      "skuDisableTime": "2026-12-14T20:00:00",
+      "skuEnableTimeUtcMs": "1788220800000",
+      "skuDisableTimeUtcMs": "1797278400000",
+      "imageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fab78670e_PGO-MCS_Poke%CC%81mon_Champions_Collab_TICKET_v1-1024x576.jpg",
+      "useEnvironmentPrefix": true
+    }
+  },
+  {
+    "templateId": "december2_2026_deluxe_event_pass_track_unlock_plus_points",
+    "data": {
+      "sku": "pgorelease.december2_2026_deluxe_event_pass_track_unlock_plus_points",
+      "sortOrder": 1,
+      "title": "season_pass_premium_track_plus_six_ranks_title_horizons_fall_2026",
+      "description": "event_pass_plus_points_6_ranks_description",
+      "skuEnableTime": "2026-09-01T00:00:00",
+      "skuDisableTime": "2026-12-14T20:00:00",
+      "skuEnableTimeUtcMs": "1788220800000",
+      "skuDisableTimeUtcMs": "1797278400000",
+      "imageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fab78670e_PGO-MCS_Poke%CC%81mon_Champions_Collab_TICKET_v1-1024x576.jpg",
+      "useEnvironmentPrefix": true
+    }
+  },
+  {
+    "templateId": "december2_2026_deluxe_event_pass_track_unlock_redirect",
+    "data": {
+      "sku": "pgorelease.december2_2026_deluxe_event_pass_track_unlock_redirect",
+      "category": "IAP_CATEGORY_GLOBAL_EVENT_TICKET",
+      "sortOrder": 1,
+      "title": "season_pass_premium_track_title_horizons_fall_2026",
+      "description": "deluxe_event_pass_track_unlock_description",
+      "skuEnableTime": "2026-09-01T00:00:00",
+      "skuDisableTime": "2026-12-14T20:00:00",
+      "skuEnableTimeUtcMs": "1788220800000",
+      "skuDisableTimeUtcMs": "1797278400000",
+      "imageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fab78670e_PGO-MCS_Poke%CC%81mon_Champions_Collab_TICKET_v1-1024x576.jpg",
+      "useEnvironmentPrefix": true
+    }
+  },
+  {
     "templateId": "diademuertos",
     "data": {
       "sku": "diademuertos",
