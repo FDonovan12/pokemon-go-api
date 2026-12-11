@@ -281,13 +281,6 @@
     }
   },
   {
-    "templateId": "COMBINE_COMPASS_AND_WEATHER_FEATURE_GATE",
-    "data": {
-      "status": 2059828614,
-      "rolloutPercentage": 100
-    }
-  },
-  {
     "templateId": "COMPASS_SORTING_ORDER_FIX_FEATURE_GATE",
     "data": {
       "status": 738214905,

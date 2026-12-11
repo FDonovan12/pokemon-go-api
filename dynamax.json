@@ -463,83 +463,7 @@
     "dexNumber": 25,
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/25.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/25.png",
-    "slug": "pikachu-costume-2020",
-    "types": [
-      "Électrik"
-    ],
-    "stats": {
-      "baseStamina": 111,
-      "baseAttack": 112,
-      "baseDefense": 96
-    },
-    "quickMoves": {
-      "THUNDER_SHOCK_FAST": {
-        "id": "V0205_MOVE_THUNDER_SHOCK_FAST",
-        "movementId": "THUNDER_SHOCK_FAST",
-        "pokemonType": "Électrik",
-        "power": 4,
-        "durationMs": 500,
-        "energyDelta": 7,
-        "vfxName": "thunder_shock_fast",
-        "names": {
-          "fr": "Éclair"
-        }
-      },
-      "QUICK_ATTACK_FAST": {
-        "id": "V0219_MOVE_QUICK_ATTACK_FAST",
-        "movementId": "QUICK_ATTACK_FAST",
-        "pokemonType": "Normal",
-        "power": 10,
-        "durationMs": 1000,
-        "energyDelta": 13,
-        "vfxName": "quick_attack_fast",
-        "names": {
-          "fr": "Vive-Attaque"
-        }
-      }
-    },
-    "dynamaxMove": [
-      {
-        "id": "VN_BM_003",
-        "movementId": "VN_BM_003",
-        "pokemonType": "Électrik",
-        "powerLevels": [
-          250,
-          300,
-          350,
-          450
-        ],
-        "vfxName": "max_lightning",
-        "names": {
-          "fr": "Fulguromax"
-        }
-      },
-      {
-        "id": "VN_BM_004",
-        "movementId": "VN_BM_004",
-        "pokemonType": "Normal",
-        "powerLevels": [
-          250,
-          300,
-          350,
-          450
-        ],
-        "vfxName": "max_strike",
-        "names": {
-          "fr": "Normalomax"
-        }
-      }
-    ],
-    "familyId": "Pikachu",
-    "form": "PIKACHU_COSTUME_2020"
-  },
-  {
-    "pokemonId": "PIKACHU",
-    "name": "Pikachu",
-    "dexNumber": 25,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/25.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/25.png",
-    "slug": "pikachu-flying-03",
+    "slug": "pikachu-flying-5th-anniv",
     "types": [
       "Électrik"
     ],
@@ -619,7 +543,83 @@
       }
     ],
     "familyId": "Pikachu",
-    "form": "PIKACHU_FLYING_03"
+    "form": "PIKACHU_FLYING_5TH_ANNIV"
+  },
+  {
+    "pokemonId": "PIKACHU",
+    "name": "Pikachu",
+    "dexNumber": 25,
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/25.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/25.png",
+    "slug": "pikachu-flying-okinawa",
+    "types": [
+      "Électrik"
+    ],
+    "stats": {
+      "baseStamina": 111,
+      "baseAttack": 112,
+      "baseDefense": 96
+    },
+    "quickMoves": {
+      "THUNDER_SHOCK_FAST": {
+        "id": "V0205_MOVE_THUNDER_SHOCK_FAST",
+        "movementId": "THUNDER_SHOCK_FAST",
+        "pokemonType": "Électrik",
+        "power": 4,
+        "durationMs": 500,
+        "energyDelta": 7,
+        "vfxName": "thunder_shock_fast",
+        "names": {
+          "fr": "Éclair"
+        }
+      },
+      "QUICK_ATTACK_FAST": {
+        "id": "V0219_MOVE_QUICK_ATTACK_FAST",
+        "movementId": "QUICK_ATTACK_FAST",
+        "pokemonType": "Normal",
+        "power": 10,
+        "durationMs": 1000,
+        "energyDelta": 13,
+        "vfxName": "quick_attack_fast",
+        "names": {
+          "fr": "Vive-Attaque"
+        }
+      }
+    },
+    "dynamaxMove": [
+      {
+        "id": "VN_BM_003",
+        "movementId": "VN_BM_003",
+        "pokemonType": "Électrik",
+        "powerLevels": [
+          250,
+          300,
+          350,
+          450
+        ],
+        "vfxName": "max_lightning",
+        "names": {
+          "fr": "Fulguromax"
+        }
+      },
+      {
+        "id": "VN_BM_004",
+        "movementId": "VN_BM_004",
+        "pokemonType": "Normal",
+        "powerLevels": [
+          250,
+          300,
+          350,
+          450
+        ],
+        "vfxName": "max_strike",
+        "names": {
+          "fr": "Normalomax"
+        }
+      }
+    ],
+    "familyId": "Pikachu",
+    "form": "PIKACHU_FLYING_OKINAWA"
   },
   {
     "pokemonId": "PIKACHU",
@@ -8403,95 +8403,6 @@
   },
   {
     "pokemonId": "URSHIFU",
-    "name": "Shifours",
-    "dexNumber": 892,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/892.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/892.png",
-    "slug": "shifours-single-strike",
-    "types": [
-      "Combat",
-      "Ténèbres"
-    ],
-    "stats": {
-      "baseStamina": 225,
-      "baseAttack": 254,
-      "baseDefense": 177
-    },
-    "quickMoves": {
-      "ROCK_SMASH_FAST": {
-        "id": "V0241_MOVE_ROCK_SMASH_FAST",
-        "movementId": "ROCK_SMASH_FAST",
-        "pokemonType": "Combat",
-        "power": 17,
-        "durationMs": 1500,
-        "energyDelta": 12,
-        "vfxName": "rock_smash_fast",
-        "names": {
-          "fr": "Éclate-Roc"
-        }
-      },
-      "COUNTER_FAST": {
-        "id": "V0243_MOVE_COUNTER_FAST",
-        "movementId": "COUNTER_FAST",
-        "pokemonType": "Combat",
-        "power": 13,
-        "durationMs": 1000,
-        "energyDelta": 9,
-        "vfxName": "counter_fast",
-        "names": {
-          "fr": "Riposte"
-        }
-      },
-      "SUCKER_PUNCH_FAST": {
-        "id": "V0203_MOVE_SUCKER_PUNCH_FAST",
-        "movementId": "SUCKER_PUNCH_FAST",
-        "pokemonType": "Ténèbres",
-        "power": 5,
-        "durationMs": 500,
-        "energyDelta": 6,
-        "vfxName": "sucker_punch_fast",
-        "names": {
-          "fr": "Coup Bas"
-        }
-      }
-    },
-    "dynamaxMove": [
-      {
-        "id": "VN_BM_005",
-        "movementId": "VN_BM_005",
-        "pokemonType": "Combat",
-        "powerLevels": [
-          250,
-          300,
-          350,
-          450
-        ],
-        "vfxName": "max_knuckle",
-        "names": {
-          "fr": "Pugilomax"
-        }
-      },
-      {
-        "id": "VN_BM_016",
-        "movementId": "VN_BM_016",
-        "pokemonType": "Ténèbres",
-        "powerLevels": [
-          250,
-          300,
-          350,
-          450
-        ],
-        "vfxName": "max_darkness",
-        "names": {
-          "fr": "Sinistromax"
-        }
-      }
-    ],
-    "familyId": "Wushours",
-    "form": "URSHIFU_SINGLE_STRIKE"
-  },
-  {
-    "pokemonId": "URSHIFU",
     "name": "Shifours Style Mille Poings",
     "dexNumber": 892,
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10191.png",
@@ -8578,6 +8489,95 @@
     ],
     "familyId": "Wushours",
     "form": "URSHIFU_RAPID_STRIKE"
+  },
+  {
+    "pokemonId": "URSHIFU",
+    "name": "Shifours",
+    "dexNumber": 892,
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/892.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/892.png",
+    "slug": "shifours-single-strike",
+    "types": [
+      "Combat",
+      "Ténèbres"
+    ],
+    "stats": {
+      "baseStamina": 225,
+      "baseAttack": 254,
+      "baseDefense": 177
+    },
+    "quickMoves": {
+      "ROCK_SMASH_FAST": {
+        "id": "V0241_MOVE_ROCK_SMASH_FAST",
+        "movementId": "ROCK_SMASH_FAST",
+        "pokemonType": "Combat",
+        "power": 17,
+        "durationMs": 1500,
+        "energyDelta": 12,
+        "vfxName": "rock_smash_fast",
+        "names": {
+          "fr": "Éclate-Roc"
+        }
+      },
+      "COUNTER_FAST": {
+        "id": "V0243_MOVE_COUNTER_FAST",
+        "movementId": "COUNTER_FAST",
+        "pokemonType": "Combat",
+        "power": 13,
+        "durationMs": 1000,
+        "energyDelta": 9,
+        "vfxName": "counter_fast",
+        "names": {
+          "fr": "Riposte"
+        }
+      },
+      "SUCKER_PUNCH_FAST": {
+        "id": "V0203_MOVE_SUCKER_PUNCH_FAST",
+        "movementId": "SUCKER_PUNCH_FAST",
+        "pokemonType": "Ténèbres",
+        "power": 5,
+        "durationMs": 500,
+        "energyDelta": 6,
+        "vfxName": "sucker_punch_fast",
+        "names": {
+          "fr": "Coup Bas"
+        }
+      }
+    },
+    "dynamaxMove": [
+      {
+        "id": "VN_BM_005",
+        "movementId": "VN_BM_005",
+        "pokemonType": "Combat",
+        "powerLevels": [
+          250,
+          300,
+          350,
+          450
+        ],
+        "vfxName": "max_knuckle",
+        "names": {
+          "fr": "Pugilomax"
+        }
+      },
+      {
+        "id": "VN_BM_016",
+        "movementId": "VN_BM_016",
+        "pokemonType": "Ténèbres",
+        "powerLevels": [
+          250,
+          300,
+          350,
+          450
+        ],
+        "vfxName": "max_darkness",
+        "names": {
+          "fr": "Sinistromax"
+        }
+      }
+    ],
+    "familyId": "Wushours",
+    "form": "URSHIFU_SINGLE_STRIKE"
   },
   {
     "pokemonId": "REGIDRAGO",
@@ -9108,69 +9108,7 @@
     "dexNumber": 25,
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/25.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/25.png",
-    "slug": "pikachu-costume-2020",
-    "types": [
-      "Électrik"
-    ],
-    "stats": {
-      "baseStamina": 111,
-      "baseAttack": 112,
-      "baseDefense": 96
-    },
-    "quickMoves": {
-      "THUNDER_SHOCK_FAST": {
-        "id": "V0205_MOVE_THUNDER_SHOCK_FAST",
-        "movementId": "THUNDER_SHOCK_FAST",
-        "pokemonType": "Électrik",
-        "power": 4,
-        "durationMs": 500,
-        "energyDelta": 7,
-        "vfxName": "thunder_shock_fast",
-        "names": {
-          "fr": "Éclair"
-        }
-      },
-      "QUICK_ATTACK_FAST": {
-        "id": "V0219_MOVE_QUICK_ATTACK_FAST",
-        "movementId": "QUICK_ATTACK_FAST",
-        "pokemonType": "Normal",
-        "power": 10,
-        "durationMs": 1000,
-        "energyDelta": 13,
-        "vfxName": "quick_attack_fast",
-        "names": {
-          "fr": "Vive-Attaque"
-        }
-      }
-    },
-    "dynamaxMove": [
-      {
-        "id": "VN_BM_021",
-        "movementId": "VN_BM_021",
-        "pokemonType": "Électrik",
-        "powerLevels": [
-          350,
-          400,
-          450,
-          550
-        ],
-        "vfxName": "gmax_voltcrash",
-        "names": {
-          "fr": "Gmax Voltcrash"
-        }
-      }
-    ],
-    "familyId": "Pikachu",
-    "form": "PIKACHU_COSTUME_2020",
-    "isReleased": true
-  },
-  {
-    "pokemonId": "PIKACHU",
-    "name": "Pikachu",
-    "dexNumber": 25,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/25.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/25.png",
-    "slug": "pikachu-flying-03",
+    "slug": "pikachu-flying-5th-anniv",
     "types": [
       "Électrik"
     ],
@@ -9235,7 +9173,69 @@
       }
     ],
     "familyId": "Pikachu",
-    "form": "PIKACHU_FLYING_03",
+    "form": "PIKACHU_FLYING_5TH_ANNIV",
+    "isReleased": true
+  },
+  {
+    "pokemonId": "PIKACHU",
+    "name": "Pikachu",
+    "dexNumber": 25,
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/25.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/25.png",
+    "slug": "pikachu-flying-okinawa",
+    "types": [
+      "Électrik"
+    ],
+    "stats": {
+      "baseStamina": 111,
+      "baseAttack": 112,
+      "baseDefense": 96
+    },
+    "quickMoves": {
+      "THUNDER_SHOCK_FAST": {
+        "id": "V0205_MOVE_THUNDER_SHOCK_FAST",
+        "movementId": "THUNDER_SHOCK_FAST",
+        "pokemonType": "Électrik",
+        "power": 4,
+        "durationMs": 500,
+        "energyDelta": 7,
+        "vfxName": "thunder_shock_fast",
+        "names": {
+          "fr": "Éclair"
+        }
+      },
+      "QUICK_ATTACK_FAST": {
+        "id": "V0219_MOVE_QUICK_ATTACK_FAST",
+        "movementId": "QUICK_ATTACK_FAST",
+        "pokemonType": "Normal",
+        "power": 10,
+        "durationMs": 1000,
+        "energyDelta": 13,
+        "vfxName": "quick_attack_fast",
+        "names": {
+          "fr": "Vive-Attaque"
+        }
+      }
+    },
+    "dynamaxMove": [
+      {
+        "id": "VN_BM_021",
+        "movementId": "VN_BM_021",
+        "pokemonType": "Électrik",
+        "powerLevels": [
+          350,
+          400,
+          450,
+          550
+        ],
+        "vfxName": "gmax_voltcrash",
+        "names": {
+          "fr": "Gmax Voltcrash"
+        }
+      }
+    ],
+    "familyId": "Pikachu",
+    "form": "PIKACHU_FLYING_OKINAWA",
     "isReleased": true
   },
   {
@@ -11384,81 +11384,6 @@
   },
   {
     "pokemonId": "URSHIFU",
-    "name": "Shifours",
-    "dexNumber": 892,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10226.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10226.png",
-    "slug": "shifours-single-strike",
-    "types": [
-      "Combat",
-      "Ténèbres"
-    ],
-    "stats": {
-      "baseStamina": 225,
-      "baseAttack": 254,
-      "baseDefense": 177
-    },
-    "quickMoves": {
-      "ROCK_SMASH_FAST": {
-        "id": "V0241_MOVE_ROCK_SMASH_FAST",
-        "movementId": "ROCK_SMASH_FAST",
-        "pokemonType": "Combat",
-        "power": 17,
-        "durationMs": 1500,
-        "energyDelta": 12,
-        "vfxName": "rock_smash_fast",
-        "names": {
-          "fr": "Éclate-Roc"
-        }
-      },
-      "COUNTER_FAST": {
-        "id": "V0243_MOVE_COUNTER_FAST",
-        "movementId": "COUNTER_FAST",
-        "pokemonType": "Combat",
-        "power": 13,
-        "durationMs": 1000,
-        "energyDelta": 9,
-        "vfxName": "counter_fast",
-        "names": {
-          "fr": "Riposte"
-        }
-      },
-      "SUCKER_PUNCH_FAST": {
-        "id": "V0203_MOVE_SUCKER_PUNCH_FAST",
-        "movementId": "SUCKER_PUNCH_FAST",
-        "pokemonType": "Ténèbres",
-        "power": 5,
-        "durationMs": 500,
-        "energyDelta": 6,
-        "vfxName": "sucker_punch_fast",
-        "names": {
-          "fr": "Coup Bas"
-        }
-      }
-    },
-    "dynamaxMove": [
-      {
-        "id": "VN_BM_050",
-        "movementId": "VN_BM_050",
-        "pokemonType": "Ténèbres",
-        "powerLevels": [
-          350,
-          400,
-          450,
-          550
-        ],
-        "vfxName": "gmax_oneblow",
-        "names": {
-          "fr": "Gmax Oneblow"
-        }
-      }
-    ],
-    "familyId": "Wushours",
-    "form": "URSHIFU_SINGLE_STRIKE",
-    "isReleased": false
-  },
-  {
-    "pokemonId": "URSHIFU",
     "name": "Shifours Style Mille Poings",
     "dexNumber": 892,
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10227.png",
@@ -11530,6 +11455,81 @@
     ],
     "familyId": "Wushours",
     "form": "URSHIFU_RAPID_STRIKE",
+    "isReleased": false
+  },
+  {
+    "pokemonId": "URSHIFU",
+    "name": "Shifours",
+    "dexNumber": 892,
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10226.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10226.png",
+    "slug": "shifours-single-strike",
+    "types": [
+      "Combat",
+      "Ténèbres"
+    ],
+    "stats": {
+      "baseStamina": 225,
+      "baseAttack": 254,
+      "baseDefense": 177
+    },
+    "quickMoves": {
+      "ROCK_SMASH_FAST": {
+        "id": "V0241_MOVE_ROCK_SMASH_FAST",
+        "movementId": "ROCK_SMASH_FAST",
+        "pokemonType": "Combat",
+        "power": 17,
+        "durationMs": 1500,
+        "energyDelta": 12,
+        "vfxName": "rock_smash_fast",
+        "names": {
+          "fr": "Éclate-Roc"
+        }
+      },
+      "COUNTER_FAST": {
+        "id": "V0243_MOVE_COUNTER_FAST",
+        "movementId": "COUNTER_FAST",
+        "pokemonType": "Combat",
+        "power": 13,
+        "durationMs": 1000,
+        "energyDelta": 9,
+        "vfxName": "counter_fast",
+        "names": {
+          "fr": "Riposte"
+        }
+      },
+      "SUCKER_PUNCH_FAST": {
+        "id": "V0203_MOVE_SUCKER_PUNCH_FAST",
+        "movementId": "SUCKER_PUNCH_FAST",
+        "pokemonType": "Ténèbres",
+        "power": 5,
+        "durationMs": 500,
+        "energyDelta": 6,
+        "vfxName": "sucker_punch_fast",
+        "names": {
+          "fr": "Coup Bas"
+        }
+      }
+    },
+    "dynamaxMove": [
+      {
+        "id": "VN_BM_050",
+        "movementId": "VN_BM_050",
+        "pokemonType": "Ténèbres",
+        "powerLevels": [
+          350,
+          400,
+          450,
+          550
+        ],
+        "vfxName": "gmax_oneblow",
+        "names": {
+          "fr": "Gmax Oneblow"
+        }
+      }
+    ],
+    "familyId": "Wushours",
+    "form": "URSHIFU_SINGLE_STRIKE",
     "isReleased": false
   }
 ]
