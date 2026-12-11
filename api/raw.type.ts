@@ -102,7 +102,6 @@ export enum TypeElement {
     Candy = "CANDY",
     Experience = "EXPERIENCE",
     Item = "ITEM",
-    MegaResource = "MEGA_RESOURCE",
     PlayerAttribute = "PLAYER_ATTRIBUTE",
     PokemonEncounter = "POKEMON_ENCOUNTER",
     Stardust = "STARDUST",
@@ -1482,7 +1481,6 @@ export interface ActiveBonusDisplaySettingsBonusBox {
 }
 
 export enum IconType {
-    Buddy = "BUDDY",
     CandyGeneral = "CANDY_GENERAL",
     EggIncubator = "EGG_INCUBATOR",
     Friendship = "FRIENDSHIP",
@@ -1501,7 +1499,6 @@ export interface PurpleReward {
     candy?:            Candy;
     xlCandy?:          Candy;
     playerAttribute?:  PlayerAttribute;
-    megaResource?:     Candy;
 }
 
 export interface Candy {

@@ -2458,11 +2458,25 @@
         "itemBagDescriptionKey": "item_event_ticket_gray_details_ArmoredMewtwoRaidDay",
         "giftable": true,
         "giftItem": "ITEM_EVENT_TICKET_S25_2026_03_TO_GIFT",
+        "cnnkfighcfj": "armored_mewtwo_raid_day_event_name",
         "eventBannerUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fa4370ef9_PGO-MCS_Armored-Mewtwo-Clones_v3-1024x576.jpg",
         "displayV2Enabled": true,
         "backgroundImageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fa4370ef9_PGO-MCS_Armored-Mewtwo-Clones_v3-1024x576.jpg",
         "eventDatetimeRangeKey": "event_datetime_range_key_ArmoredMewtwoRaidDay",
         "textRewardsKey": "text_rewards_key_ArmoredMewtwoRaidDay",
+        "iconRewards": [
+          {
+            "type": "ITEM",
+            "item": {
+              "item": "ITEM_FREE_RAID_TICKET",
+              "amount": 8
+            }
+          },
+          {
+            "type": "STARDUST",
+            "stardust": 2
+          }
+        ],
         "detailsLinkKey": "details_link_key_armored_mewtwo_raid_day",
         "clientEventStartTimeUtcMs": "1797638400000",
         "clientEventEndTimeUtcMs": "1797724740000"
@@ -3087,6 +3101,210 @@
       "revive": {
         "staPercent": 1
       }
+    }
+  },
+  {
+    "templateId": "ITEM_MEMORY_SHARD_BUG",
+    "data": {
+      "itemId": "ITEM_MEMORY_SHARD_BUG",
+      "itemType": "ITEM_TYPE_EVOLUTION_REQUIREMENT",
+      "category": "ITEM_CATEGORY_EVOLUTION_REQUIREMENT",
+      "dropTrainerLevel": 1,
+      "ignoreInventorySpace": true,
+      "itemCap": 50000,
+      "hideItemInInventory": true
+    }
+  },
+  {
+    "templateId": "ITEM_MEMORY_SHARD_DARK",
+    "data": {
+      "itemId": "ITEM_MEMORY_SHARD_DARK",
+      "itemType": "ITEM_TYPE_EVOLUTION_REQUIREMENT",
+      "category": "ITEM_CATEGORY_EVOLUTION_REQUIREMENT",
+      "dropTrainerLevel": 1,
+      "ignoreInventorySpace": true,
+      "itemCap": 50000,
+      "hideItemInInventory": true
+    }
+  },
+  {
+    "templateId": "ITEM_MEMORY_SHARD_DRAGON",
+    "data": {
+      "itemId": "ITEM_MEMORY_SHARD_DRAGON",
+      "itemType": "ITEM_TYPE_EVOLUTION_REQUIREMENT",
+      "category": "ITEM_CATEGORY_EVOLUTION_REQUIREMENT",
+      "dropTrainerLevel": 1,
+      "ignoreInventorySpace": true,
+      "itemCap": 50000,
+      "hideItemInInventory": true
+    }
+  },
+  {
+    "templateId": "ITEM_MEMORY_SHARD_ELECTRIC",
+    "data": {
+      "itemId": "ITEM_MEMORY_SHARD_ELECTRIC",
+      "itemType": "ITEM_TYPE_EVOLUTION_REQUIREMENT",
+      "category": "ITEM_CATEGORY_EVOLUTION_REQUIREMENT",
+      "dropTrainerLevel": 1,
+      "ignoreInventorySpace": true,
+      "itemCap": 50000,
+      "hideItemInInventory": true
+    }
+  },
+  {
+    "templateId": "ITEM_MEMORY_SHARD_FAIRY",
+    "data": {
+      "itemId": "ITEM_MEMORY_SHARD_FAIRY",
+      "itemType": "ITEM_TYPE_EVOLUTION_REQUIREMENT",
+      "category": "ITEM_CATEGORY_EVOLUTION_REQUIREMENT",
+      "dropTrainerLevel": 1,
+      "ignoreInventorySpace": true,
+      "itemCap": 50000,
+      "hideItemInInventory": true
+    }
+  },
+  {
+    "templateId": "ITEM_MEMORY_SHARD_FIGHTING",
+    "data": {
+      "itemId": "ITEM_MEMORY_SHARD_FIGHTING",
+      "itemType": "ITEM_TYPE_EVOLUTION_REQUIREMENT",
+      "category": "ITEM_CATEGORY_EVOLUTION_REQUIREMENT",
+      "dropTrainerLevel": 1,
+      "ignoreInventorySpace": true,
+      "itemCap": 50000,
+      "hideItemInInventory": true
+    }
+  },
+  {
+    "templateId": "ITEM_MEMORY_SHARD_FIRE",
+    "data": {
+      "itemId": "ITEM_MEMORY_SHARD_FIRE",
+      "itemType": "ITEM_TYPE_EVOLUTION_REQUIREMENT",
+      "category": "ITEM_CATEGORY_EVOLUTION_REQUIREMENT",
+      "dropTrainerLevel": 1,
+      "ignoreInventorySpace": true,
+      "itemCap": 50000,
+      "hideItemInInventory": true
+    }
+  },
+  {
+    "templateId": "ITEM_MEMORY_SHARD_FLYING",
+    "data": {
+      "itemId": "ITEM_MEMORY_SHARD_FLYING",
+      "itemType": "ITEM_TYPE_EVOLUTION_REQUIREMENT",
+      "category": "ITEM_CATEGORY_EVOLUTION_REQUIREMENT",
+      "dropTrainerLevel": 1,
+      "ignoreInventorySpace": true,
+      "itemCap": 50000,
+      "hideItemInInventory": true
+    }
+  },
+  {
+    "templateId": "ITEM_MEMORY_SHARD_GHOST",
+    "data": {
+      "itemId": "ITEM_MEMORY_SHARD_GHOST",
+      "itemType": "ITEM_TYPE_EVOLUTION_REQUIREMENT",
+      "category": "ITEM_CATEGORY_EVOLUTION_REQUIREMENT",
+      "dropTrainerLevel": 1,
+      "ignoreInventorySpace": true,
+      "itemCap": 50000,
+      "hideItemInInventory": true
+    }
+  },
+  {
+    "templateId": "ITEM_MEMORY_SHARD_GRASS",
+    "data": {
+      "itemId": "ITEM_MEMORY_SHARD_GRASS",
+      "itemType": "ITEM_TYPE_EVOLUTION_REQUIREMENT",
+      "category": "ITEM_CATEGORY_EVOLUTION_REQUIREMENT",
+      "dropTrainerLevel": 1,
+      "ignoreInventorySpace": true,
+      "itemCap": 50000,
+      "hideItemInInventory": true
+    }
+  },
+  {
+    "templateId": "ITEM_MEMORY_SHARD_GROUND",
+    "data": {
+      "itemId": "ITEM_MEMORY_SHARD_GROUND",
+      "itemType": "ITEM_TYPE_EVOLUTION_REQUIREMENT",
+      "category": "ITEM_CATEGORY_EVOLUTION_REQUIREMENT",
+      "dropTrainerLevel": 1,
+      "ignoreInventorySpace": true,
+      "itemCap": 50000,
+      "hideItemInInventory": true
+    }
+  },
+  {
+    "templateId": "ITEM_MEMORY_SHARD_ICE",
+    "data": {
+      "itemId": "ITEM_MEMORY_SHARD_ICE",
+      "itemType": "ITEM_TYPE_EVOLUTION_REQUIREMENT",
+      "category": "ITEM_CATEGORY_EVOLUTION_REQUIREMENT",
+      "dropTrainerLevel": 1,
+      "ignoreInventorySpace": true,
+      "itemCap": 50000,
+      "hideItemInInventory": true
+    }
+  },
+  {
+    "templateId": "ITEM_MEMORY_SHARD_POISON",
+    "data": {
+      "itemId": "ITEM_MEMORY_SHARD_POISON",
+      "itemType": "ITEM_TYPE_EVOLUTION_REQUIREMENT",
+      "category": "ITEM_CATEGORY_EVOLUTION_REQUIREMENT",
+      "dropTrainerLevel": 1,
+      "ignoreInventorySpace": true,
+      "itemCap": 50000,
+      "hideItemInInventory": true
+    }
+  },
+  {
+    "templateId": "ITEM_MEMORY_SHARD_PSYCHIC",
+    "data": {
+      "itemId": "ITEM_MEMORY_SHARD_PSYCHIC",
+      "itemType": "ITEM_TYPE_EVOLUTION_REQUIREMENT",
+      "category": "ITEM_CATEGORY_EVOLUTION_REQUIREMENT",
+      "dropTrainerLevel": 1,
+      "ignoreInventorySpace": true,
+      "itemCap": 50000,
+      "hideItemInInventory": true
+    }
+  },
+  {
+    "templateId": "ITEM_MEMORY_SHARD_ROCK",
+    "data": {
+      "itemId": "ITEM_MEMORY_SHARD_ROCK",
+      "itemType": "ITEM_TYPE_EVOLUTION_REQUIREMENT",
+      "category": "ITEM_CATEGORY_EVOLUTION_REQUIREMENT",
+      "dropTrainerLevel": 1,
+      "ignoreInventorySpace": true,
+      "itemCap": 50000,
+      "hideItemInInventory": true
+    }
+  },
+  {
+    "templateId": "ITEM_MEMORY_SHARD_STEEL",
+    "data": {
+      "itemId": "ITEM_MEMORY_SHARD_STEEL",
+      "itemType": "ITEM_TYPE_EVOLUTION_REQUIREMENT",
+      "category": "ITEM_CATEGORY_EVOLUTION_REQUIREMENT",
+      "dropTrainerLevel": 1,
+      "ignoreInventorySpace": true,
+      "itemCap": 50000,
+      "hideItemInInventory": true
+    }
+  },
+  {
+    "templateId": "ITEM_MEMORY_SHARD_WATER",
+    "data": {
+      "itemId": "ITEM_MEMORY_SHARD_WATER",
+      "itemType": "ITEM_TYPE_EVOLUTION_REQUIREMENT",
+      "category": "ITEM_CATEGORY_EVOLUTION_REQUIREMENT",
+      "dropTrainerLevel": 1,
+      "ignoreInventorySpace": true,
+      "itemCap": 50000,
+      "hideItemInInventory": true
     }
   },
   {

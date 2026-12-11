@@ -106,6 +106,20 @@
     }
   },
   {
+    "templateId": "AR_PHOTO_EMPTY_GROUND_CAPTURE_FEATURE_GATE_CR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
+    "templateId": "AUTOMATIC_DEVICE_SAFE_ZONE_FEATURE_GATE_CR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
     "templateId": "AVATAR_GLOWING_ARTICLES_OPTIMIZATION_FEATURE_GATE",
     "data": {
       "status": 838973830,
@@ -128,6 +142,13 @@
   },
   {
     "templateId": "AVATAR_SUBCATEGORY_HEADER_FORCE_REBUILD_OPTIMIZATION_FEATURE_GATE",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
+    "templateId": "BABY_BUDDY_CARRY_POSE_FEATURE_GATE_CR",
     "data": {
       "status": 1,
       "rolloutPercentage": 100
@@ -190,6 +211,13 @@
     }
   },
   {
+    "templateId": "COMBAT_RANK_BADGE_CURRENT_SEASON_CHECK_FEATURE_GATE_CR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
     "templateId": "COMBAT_VNEXT_ALLOW_LATE_SIMULTANEOUS_IBFC_FEATURE_GATE_CR",
     "data": {
       "status": 1,
@@ -205,6 +233,13 @@
   },
   {
     "templateId": "COMBAT_VNEXT_FIX_FLASHING_CM_BUTTONS_FEATURE_GATE_CR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
+    "templateId": "COMBAT_VNEXT_HIDE_CHARGE_MOVE_ICONS_ON_FORM_CHANGE_FEATURE_GATE_CR",
     "data": {
       "status": 1,
       "rolloutPercentage": 100
@@ -232,6 +267,13 @@
     }
   },
   {
+    "templateId": "COMBAT_VNEXT_PRESERVE_PENDING_ACTIONS_ON_FORCE_SWAP_FEATURE_GATE_CR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
     "templateId": "COMBAT_VNEXT_REACT_TO_SHIELD_ACTION_RESPONSE_FEATURE_GATE_CR",
     "data": {
       "status": 1,
@@ -240,6 +282,13 @@
   },
   {
     "templateId": "COMBAT_VNEXT_RECOVER_SAME_POKEMON_AFTER_PREDICTED_KO_FEATURE_GATE_CR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
+    "templateId": "COMBAT_VNEXT_RELOAD_NAMEPLATE_ON_CP_CHANGE_FEATURE_GATE_CR",
     "data": {
       "status": 1,
       "rolloutPercentage": 100
@@ -277,6 +326,13 @@
     "templateId": "COMBAT_VNEXT_USE_SYNCHRONIZED_FORM_FOR_CAMERA_SCALE_FEATURE_GATE",
     "data": {
       "status": 100821804,
+      "rolloutPercentage": 100
+    }
+  },
+  {
+    "templateId": "COMPASS_CLICKABLE_FIX_FEATURE_GATE_CR",
+    "data": {
+      "status": 1,
       "rolloutPercentage": 100
     }
   },
@@ -394,7 +450,21 @@
     }
   },
   {
+    "templateId": "EGAD_STORAGE_UPGRADE_CHECKMARK_FEATURE_GATE_CR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
     "templateId": "ENABLE_NEARBY_POKEMON_SNAPSHOT_FEATURE_GATE",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
+    "templateId": "ENABLE_NEARBY_POKEMON_SNAPSHOT_REQUEST_FEATURE_GATE",
     "data": {
       "status": 1,
       "rolloutPercentage": 100
@@ -485,6 +555,13 @@
     }
   },
   {
+    "templateId": "FIX_EVENT_MAP_BLACK_FLASH_FEATURE_GATE_CR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
     "templateId": "FORT_SEARCH_TIME_TRAVEL_FEATURE_GATE_SR",
     "data": {
       "status": 1,
@@ -500,6 +577,13 @@
   },
   {
     "templateId": "FRIENDSHIP_LEVEL_PAGE_REFRESH_FEATURE_GATE",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
+    "templateId": "FRIEND_PAGE_BB_UI_FEATURE_GATE_CR",
     "data": {
       "status": 1,
       "rolloutPercentage": 100
@@ -623,6 +707,13 @@
   },
   {
     "templateId": "IMPERSONATION_STAT_SYNC_FEATURE_GATE_SR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
+    "templateId": "INCIDENT_VICTORY_MARK_COMPLETE_FEATURE_GATE_CR",
     "data": {
       "status": 1,
       "rolloutPercentage": 100
@@ -800,7 +891,21 @@
     }
   },
   {
+    "templateId": "MASKED_GPU_PANEL_STYLE_FEATURE_GATE_CR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
     "templateId": "MATERIAL_OVERRIDE_ENTRY_CHECKER_CACHE_FEATURE_GATE_CR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
+    "templateId": "MAX_BATTLE_INVITE_BOSS_SPRITE_FIX_FEATURE_GATE_CR",
     "data": {
       "status": 1,
       "rolloutPercentage": 100
@@ -811,6 +916,30 @@
     "data": {
       "status": 2084830192,
       "rolloutPercentage": 100
+    }
+  },
+  {
+    "templateId": "MEMORY_CLEANUP_FEATURE_GATE",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100,
+      "subFeatureGateList": [
+        {
+          "name": "MEMORY_CLEANUP_MAP",
+          "status": 1,
+          "rolloutPercentage": 100
+        },
+        {
+          "name": "MEMORY_CLEANUP_QUESTS",
+          "status": 1,
+          "rolloutPercentage": 100
+        },
+        {
+          "name": "MEMORY_CLEANUP_ENCOUNTER",
+          "status": 1,
+          "rolloutPercentage": 100
+        }
+      ]
     }
   },
   {
@@ -976,6 +1105,13 @@
     }
   },
   {
+    "templateId": "POKEDEX_GENDER_FORM_CAPTURE_FIX_FEATURE_GATE_CR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
     "templateId": "POKEDEX_REGION_MATERIAL_MEMORY_LEAK_FIX_FEATURE_GATE_CR",
     "data": {
       "status": 1,
@@ -986,6 +1122,13 @@
     "templateId": "POKEDEX_SCROLLING_FIX_FEATURE_GATE",
     "data": {
       "status": 483920617,
+      "rolloutPercentage": 100
+    }
+  },
+  {
+    "templateId": "POKEMON_INVENTORY_BULK_SCROLL_ANCHOR_FEATURE_GATE_CR",
+    "data": {
+      "status": 1,
       "rolloutPercentage": 100
     }
   },
@@ -1004,6 +1147,13 @@
     }
   },
   {
+    "templateId": "POLL_SPAWNABLE_POKEMON_WAIT_FOR_LOCATION_FEATURE_GATE_CR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
     "templateId": "POOL_TRIMMER_FEATURE_GATE",
     "data": {
       "status": 1,
@@ -1015,6 +1165,13 @@
           "rolloutPercentage": 100
         }
       ]
+    }
+  },
+  {
+    "templateId": "POWER_SPOT_TOPPER_HEIGHT_FIX_FEATURE_GATE_CR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
     }
   },
   {
@@ -1051,6 +1208,27 @@
     }
   },
   {
+    "templateId": "PROFILE_KEEP_SCROLL_ON_REFRESH_FEATURE_GATE_CR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
+    "templateId": "PVP_CHALLENGE_CONFIRMATION_LOCK_FEATURE_GATE_CR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
+    "templateId": "QUEST_DESC_OVERRIDE_FEATURE_GATE_CR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
     "templateId": "QUEST_PROGRESS_AGGREGATION_FEATURE_GATE_SR",
     "data": {
       "status": 1,
@@ -1065,7 +1243,35 @@
     }
   },
   {
+    "templateId": "QUICK_MEGA_CLOSE_POPUPS_WITH_FLOW_FEATURE_GATE_CR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
+    "templateId": "QUICK_SHOP_MORE_OPENS_COINS_FEATURE_GATE_CR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
+    "templateId": "QUICK_SHOP_SEPARATE_BUNDLE_SUPPORT_FEATURE_GATE_CR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
     "templateId": "RAIDCOIN_MATERIAL_MEMORY_LEAK_FIX_FEATURE_GATE_CR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
+    "templateId": "RAID_DOUBLE_COMPLETION_FIX_FEATURE_GATE_CR",
     "data": {
       "status": 1,
       "rolloutPercentage": 100
@@ -1086,7 +1292,28 @@
     }
   },
   {
+    "templateId": "RAID_ORANGE_LOBBY_REWARDS_FLOW_FEATURE_GATE_CR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
     "templateId": "RAID_RSVP_REMOTE_JOIN_FIX_FEATURE_GATE_CR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
+    "templateId": "RANDOM_OWNED_FEATURED_STICKER_ICON_FEATURE_GATE_CR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
+    "templateId": "RARE_CANDY_CONVERSION_CURRENT_COUNTS_FEATURE_GATE_CR",
     "data": {
       "status": 1,
       "rolloutPercentage": 100
@@ -1198,7 +1425,7 @@
     }
   },
   {
-    "templateId": "SEAF_GET_MAP_OBJECTS_RATE_LIMITER_FEATURE_GATE",
+    "templateId": "SCROLLABLE_MODAL_LAYOUT_FEATURE_GATE_CR",
     "data": {
       "status": 1,
       "rolloutPercentage": 100
@@ -1268,6 +1495,13 @@
   },
   {
     "templateId": "STAMP_RALLY_MINI_GAME_ANIMATION_LOCK_FIX_FEATURE_GATE",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
+    "templateId": "STAMP_RALLY_MINI_GAME_COMPLETED_TEXT_FIX_FEATURE_GATE_CR",
     "data": {
       "status": 1,
       "rolloutPercentage": 100
@@ -1349,6 +1583,20 @@
     }
   },
   {
+    "templateId": "TODAY_VIEW_V3_GO_PASS_KEEP_SELECTED_PASS_FEATURE_GATE_CR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
+    "templateId": "TODAY_VIEW_V3_GO_PASS_NEIGHBOR_PRELOAD_FEATURE_GATE_CR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
     "templateId": "TODAY_VIEW_V3_INCREMENTAL_CLEANUP_FEATURE_GATE",
     "data": {
       "status": 1,
@@ -1360,6 +1608,20 @@
           "rolloutPercentage": 100
         }
       ]
+    }
+  },
+  {
+    "templateId": "TODAY_VIEW_V3_IN_PLACE_REDRAW_FEATURE_GATE_CR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
+    "templateId": "TODAY_VIEW_V3_LAZY_PAGE_BUILD_FEATURE_GATE_CR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
     }
   },
   {
@@ -1477,6 +1739,13 @@
     }
   },
   {
+    "templateId": "UNEVEN_GROUND_SHADOW_PROJECTION_FEATURE_GATE_CR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
     "templateId": "UNIFIED_SKU_FEATURE_GATE",
     "data": {
       "status": 1,
@@ -1492,6 +1761,13 @@
   },
   {
     "templateId": "USE_CURRENT_CP_FOR_DOWNSCALING_FEATURE_GATE_SR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
+    "templateId": "USE_DOWNSCALING_BY_DEFAULT_FEATURE_GATE_CR",
     "data": {
       "status": 1,
       "rolloutPercentage": 100
