@@ -189875,8 +189875,8 @@
       "weightStdDev": 0.0375,
       "familyId": "FAMILY_WISHIWASHI",
       "kmBuddyDistance": 1,
-      "modelHeight": 1,
-      "modelScaleV2": 1,
+      "modelHeight": 0.4,
+      "modelScaleV2": 1.6,
       "buddyOffsetMale": [
         0,
         0,
@@ -189888,6 +189888,11 @@
         0
       ],
       "buddyScale": 19,
+      "buddyPortraitOffset": [
+        0,
+        0,
+        -100
+      ],
       "thirdMove": {
         "stardustToUnlock": 75000,
         "candyToUnlock": 75
@@ -189896,7 +189901,26 @@
       "isDeployable": true,
       "isTradable": true,
       "buddyGroupNumber": 1,
-      "ibfc": {},
+      "buddyPortraitRotation": [
+        0,
+        -70,
+        0
+      ],
+      "ibfc": {
+        "combatEnable": true,
+        "defaultForm": "WISHIWASHI_SOLO",
+        "alternateForm": "WISHIWASHI_SCHOOL",
+        "defaultToAlternateIbfcSettings": {
+          "animationDurationTurns": 5,
+          "animationPlayPoint": "BEFORE_CM_ATTACKER",
+          "ibfcVfxKey": "DEFAULT_TO_ALTERNATE"
+        },
+        "alternateToDefaultIbfcSettings": {
+          "animationDurationTurns": 5,
+          "animationPlayPoint": "BEFORE_CM_ATTACKER",
+          "ibfcVfxKey": "ALTERNATE_TO_DEFAULT"
+        }
+      },
       "breadTierGroup": "GROUP_3"
     }
   },
@@ -189906,7 +189930,7 @@
       "pokemonId": "WISHIWASHI",
       "type": "POKEMON_TYPE_WATER",
       "camera": {
-        "cylinderRadiusM": 5,
+        "cylinderRadiusM": 4.5,
         "cylinderHeightM": 5,
         "cylinderGroundM": 0.7
       },
@@ -189920,7 +189944,7 @@
         "dodgeProbability": 0.15,
         "dodgeDurationS": 1,
         "dodgeDistance": 0.5,
-        "cameraDistance": 10,
+        "cameraDistance": 6,
         "minPokemonActionFrequencyS": 0.2,
         "maxPokemonActionFrequencyS": 1.6
       },
@@ -189945,21 +189969,20 @@
       "weightStdDev": 9.825,
       "familyId": "FAMILY_WISHIWASHI",
       "kmBuddyDistance": 1,
-      "buddySize": "BUDDY_BIG",
-      "modelHeight": 1,
-      "modelScaleV2": 1,
+      "modelHeight": 3,
+      "modelScaleV2": 0.455,
       "form": "WISHIWASHI_SCHOOL",
       "buddyOffsetMale": [
-        25,
-        -50,
-        -40
+        0,
+        0,
+        0
       ],
       "buddyOffsetFemale": [
-        25,
-        -50,
-        -40
+        0,
+        0,
+        0
       ],
-      "buddyScale": 10,
+      "buddyScale": 20,
       "thirdMove": {
         "stardustToUnlock": 75000,
         "candyToUnlock": 75
@@ -189967,7 +189990,18 @@
       "isTransferable": true,
       "isDeployable": true,
       "isTradable": true,
+      "combatOpponentFocusCameraAngle": [
+        1,
+        -0.9,
+        0
+      ],
+      "combatPlayerFocusCameraAngle": [
+        -4,
+        -0.9,
+        0.8
+      ],
       "buddyGroupNumber": 3,
+      "raidBossDistanceOffset": 10,
       "ibfc": {},
       "breadTierGroup": "GROUP_3"
     }
@@ -190017,8 +190051,8 @@
       "weightStdDev": 0.0375,
       "familyId": "FAMILY_WISHIWASHI",
       "kmBuddyDistance": 1,
-      "modelHeight": 1,
-      "modelScaleV2": 1,
+      "modelHeight": 0.4,
+      "modelScaleV2": 1.6,
       "form": "WISHIWASHI_SOLO",
       "buddyOffsetMale": [
         0,
@@ -190031,6 +190065,11 @@
         0
       ],
       "buddyScale": 19,
+      "buddyPortraitOffset": [
+        0,
+        0,
+        -100
+      ],
       "thirdMove": {
         "stardustToUnlock": 75000,
         "candyToUnlock": 75
@@ -190039,6 +190078,11 @@
       "isDeployable": true,
       "isTradable": true,
       "buddyGroupNumber": 1,
+      "buddyPortraitRotation": [
+        0,
+        -70,
+        0
+      ],
       "ibfc": {},
       "breadTierGroup": "GROUP_3"
     }

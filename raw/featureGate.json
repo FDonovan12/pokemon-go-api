@@ -101,6 +101,11 @@
           "name": "ADD_DETAILS_GUI_SHORTCUT",
           "status": 72927,
           "rolloutPercentage": 100
+        },
+        {
+          "name": "CONSOLIDATE",
+          "status": 1,
+          "rolloutPercentage": 100
         }
       ]
     }
@@ -593,7 +598,7 @@
     "templateId": "GARBAGE_COLLECT_INCREMENTAL_FEATURE_GATE",
     "data": {
       "status": 1,
-      "rolloutPercentage": 100,
+      "rolloutPercentage": 1,
       "subFeatureGateList": [
         {
           "name": "GARBAGE_COLLECT_INCREMENTAL_TODAY_VIEW",
@@ -602,6 +607,11 @@
         },
         {
           "name": "GARBAGE_COLLECT_INCREMENTAL_ENCOUNTER",
+          "status": 1,
+          "rolloutPercentage": 100
+        },
+        {
+          "name": "GARBAGE_COLLECT_INCREMENTAL_MAX_FRAMES",
           "status": 1,
           "rolloutPercentage": 100
         }
@@ -682,6 +692,14 @@
     "data": {
       "status": 742019384,
       "rolloutPercentage": 100
+    }
+  },
+  {
+    "templateId": "HEALTH_CONNECT_FEATURE_GATE",
+    "data": {
+      "status": 114567190,
+      "rolloutPercentage": 100,
+      "minClientVersion": "0.439.0"
     }
   },
   {
@@ -1003,6 +1021,20 @@
     "templateId": "MICHELIN_MAP_ZYGARDE_CELL_REWARD_FEATURE_GATE",
     "data": {
       "status": 58439049,
+      "rolloutPercentage": 100
+    }
+  },
+  {
+    "templateId": "MICHELIN_NEW_WEATHER_BOOST_RING_FEATURE_GATE",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
+    "templateId": "MICHELIN_WEATHER_BOOST_QUEST_TUTORIAL_FEATURE_GATE",
+    "data": {
+      "status": 1226763021,
       "rolloutPercentage": 100
     }
   },

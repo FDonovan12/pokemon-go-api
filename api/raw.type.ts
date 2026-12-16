@@ -1902,7 +1902,7 @@ export interface FluffyPokemonDisplay {
 
 export interface Incense {
     incenseLifetimeSeconds: number;
-    spawnTableProbability:  number;
+    spawnTableProbability?: number;
 }
 
 export interface IncidentTicket {
@@ -1943,7 +1943,7 @@ export interface TimePeriodCounters {
 }
 
 export interface PlayerActivity {
-    limit?: number;
+    limit: number;
 }
 
 export interface XpBoost {
@@ -4218,10 +4218,20 @@ export interface Ibfc {
 
 export interface IbfcSettings {
     animationDurationTurns: number;
-    animationPlayPoint:     string;
-    ibfcVfxKey:             string;
+    animationPlayPoint:     AnimationPlayPoint;
+    ibfcVfxKey:             IbfcVfxKey;
     currentMove?:           string;
     replacementMove?:       string;
+}
+
+export enum AnimationPlayPoint {
+    AfterCmAttacker = "AFTER_CM_ATTACKER",
+    BeforeCmAttacker = "BEFORE_CM_ATTACKER",
+}
+
+export enum IbfcVfxKey {
+    AlternateToDefault = "ALTERNATE_TO_DEFAULT",
+    DefaultToAlternate = "DEFAULT_TO_ALTERNATE",
 }
 
 export enum IrisPhotoEmote1 {
