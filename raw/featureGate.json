@@ -434,6 +434,13 @@
     }
   },
   {
+    "templateId": "DISABLE_SHADOW_FUSE_FEATURE_GATE_SR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
     "templateId": "DISMISS_POKEDEX_ON_ADVENTURE_EFFECT_FEATURE_GATE",
     "data": {
       "status": 583920417,
@@ -1465,6 +1472,13 @@
   },
   {
     "templateId": "SKIP_ZERO_LEVEL_BADGES_FEATURE_GATE_SR",
+    "data": {
+      "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
+    "templateId": "SOFT_SFIDA_ALERT_UPDATE_FEATURE_GATE",
     "data": {
       "status": 1,
       "rolloutPercentage": 100

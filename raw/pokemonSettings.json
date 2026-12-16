@@ -98232,7 +98232,19 @@
         "shadowChargeMove": "FRUSTRATION"
       },
       "buddyGroupNumber": 2,
-      "buddyWalkedMegaEnergyAward": 15,
+      "buddyWalkedMegaEnergyAwards": [
+        {
+          "megaPokemonId": "GLALIE",
+          "megaEnergyAwardAmount": 15,
+          "tempEvoId": "TEMP_EVOLUTION_MEGA"
+        },
+        {
+          "megaPokemonId": "FROSLASS",
+          "megaEnergyAwardAmount": 15,
+          "genderRequirement": "FEMALE",
+          "tempEvoId": "TEMP_EVOLUTION_MEGA"
+        }
+      ],
       "ibfc": {},
       "breadTierGroup": "GROUP_2"
     }
@@ -98343,7 +98355,19 @@
         "shadowChargeMove": "FRUSTRATION"
       },
       "buddyGroupNumber": 2,
-      "buddyWalkedMegaEnergyAward": 15,
+      "buddyWalkedMegaEnergyAwards": [
+        {
+          "megaPokemonId": "GLALIE",
+          "megaEnergyAwardAmount": 15,
+          "tempEvoId": "TEMP_EVOLUTION_MEGA"
+        },
+        {
+          "megaPokemonId": "FROSLASS",
+          "megaEnergyAwardAmount": 15,
+          "genderRequirement": "FEMALE",
+          "tempEvoId": "TEMP_EVOLUTION_MEGA"
+        }
+      ],
       "ibfc": {},
       "breadTierGroup": "GROUP_2"
     }
@@ -98477,7 +98501,19 @@
           ]
         }
       ],
-      "buddyWalkedMegaEnergyAward": 15,
+      "buddyWalkedMegaEnergyAwards": [
+        {
+          "megaPokemonId": "GLALIE",
+          "megaEnergyAwardAmount": 15,
+          "tempEvoId": "TEMP_EVOLUTION_MEGA"
+        },
+        {
+          "megaPokemonId": "FROSLASS",
+          "megaEnergyAwardAmount": 15,
+          "genderRequirement": "FEMALE",
+          "tempEvoId": "TEMP_EVOLUTION_MEGA"
+        }
+      ],
       "raidBossDistanceOffset": 3,
       "useIrisFlyingPlacement": true,
       "irisFlyingHeightLimitMeters": 3,
@@ -98615,7 +98651,19 @@
           ]
         }
       ],
-      "buddyWalkedMegaEnergyAward": 15,
+      "buddyWalkedMegaEnergyAwards": [
+        {
+          "megaPokemonId": "GLALIE",
+          "megaEnergyAwardAmount": 15,
+          "tempEvoId": "TEMP_EVOLUTION_MEGA"
+        },
+        {
+          "megaPokemonId": "FROSLASS",
+          "megaEnergyAwardAmount": 15,
+          "genderRequirement": "FEMALE",
+          "tempEvoId": "TEMP_EVOLUTION_MEGA"
+        }
+      ],
       "raidBossDistanceOffset": 3,
       "useIrisFlyingPlacement": true,
       "irisFlyingHeightLimitMeters": 3,
@@ -124019,7 +124067,7 @@
         "dodgeProbability": 0.3,
         "dodgeDurationS": 1,
         "dodgeDistance": 0.5,
-        "cameraDistance": 2.25,
+        "cameraDistance": 3.25,
         "minPokemonActionFrequencyS": 0.2,
         "maxPokemonActionFrequencyS": 1.6,
         "bonusXlCandyCaptureReward": 1,
@@ -124062,6 +124110,13 @@
       "candyToEvolve": 25,
       "kmBuddyDistance": 3,
       "modelHeight": 1.37,
+      "evolutionBranch": [
+        {
+          "temporaryEvolution": "TEMP_EVOLUTION_MEGA",
+          "temporaryEvolutionEnergyCost": 300,
+          "temporaryEvolutionEnergyCostSubsequent": 60
+        }
+      ],
       "modelScaleV2": 1,
       "buddyOffsetMale": [
         0,
@@ -124093,7 +124148,40 @@
         "shadowChargeMove": "FRUSTRATION"
       },
       "buddyGroupNumber": 2,
-      "buddyWalkedMegaEnergyAward": 15,
+      "tempEvoOverrides": [
+        {
+          "tempEvoId": "TEMP_EVOLUTION_MEGA",
+          "stats": {
+            "baseStamina": 172,
+            "baseAttack": 289,
+            "baseDefense": 194
+          },
+          "averageHeightM": 2.6,
+          "averageWeightKg": 29.6,
+          "typeOverride1": "POKEMON_TYPE_ICE",
+          "typeOverride2": "POKEMON_TYPE_GHOST",
+          "camera": {
+            "cylinderRadiusM": 1,
+            "cylinderHeightM": 2.6
+          },
+          "modelScaleV2": 0.75,
+          "modelHeight": 2.6,
+          "specialMove": "TEMP_EVOLUTION_MEGA_V0478_POKEMON_FROSLASS"
+        }
+      ],
+      "buddyWalkedMegaEnergyAwards": [
+        {
+          "megaPokemonId": "GLALIE",
+          "megaEnergyAwardAmount": 15,
+          "tempEvoId": "TEMP_EVOLUTION_MEGA"
+        },
+        {
+          "megaPokemonId": "FROSLASS",
+          "megaEnergyAwardAmount": 15,
+          "genderRequirement": "FEMALE",
+          "tempEvoId": "TEMP_EVOLUTION_MEGA"
+        }
+      ],
       "useIrisFlyingPlacement": true,
       "irisFlyingHeightLimitMeters": 3,
       "ibfc": {},
@@ -124128,7 +124216,7 @@
         "dodgeProbability": 0.3,
         "dodgeDurationS": 1,
         "dodgeDistance": 0.5,
-        "cameraDistance": 2.25,
+        "cameraDistance": 3.25,
         "minPokemonActionFrequencyS": 0.2,
         "maxPokemonActionFrequencyS": 1.6,
         "bonusXlCandyCaptureReward": 1,
@@ -124171,6 +124259,13 @@
       "candyToEvolve": 25,
       "kmBuddyDistance": 3,
       "modelHeight": 1.37,
+      "evolutionBranch": [
+        {
+          "temporaryEvolution": "TEMP_EVOLUTION_MEGA",
+          "temporaryEvolutionEnergyCost": 300,
+          "temporaryEvolutionEnergyCostSubsequent": 60
+        }
+      ],
       "modelScaleV2": 1,
       "form": "FROSLASS_NORMAL",
       "buddyOffsetMale": [
@@ -124203,7 +124298,40 @@
         "shadowChargeMove": "FRUSTRATION"
       },
       "buddyGroupNumber": 2,
-      "buddyWalkedMegaEnergyAward": 15,
+      "tempEvoOverrides": [
+        {
+          "tempEvoId": "TEMP_EVOLUTION_MEGA",
+          "stats": {
+            "baseStamina": 172,
+            "baseAttack": 289,
+            "baseDefense": 194
+          },
+          "averageHeightM": 2.6,
+          "averageWeightKg": 29.6,
+          "typeOverride1": "POKEMON_TYPE_ICE",
+          "typeOverride2": "POKEMON_TYPE_GHOST",
+          "camera": {
+            "cylinderRadiusM": 1,
+            "cylinderHeightM": 2.6
+          },
+          "modelScaleV2": 0.75,
+          "modelHeight": 2.6,
+          "specialMove": "TEMP_EVOLUTION_MEGA_V0478_POKEMON_FROSLASS"
+        }
+      ],
+      "buddyWalkedMegaEnergyAwards": [
+        {
+          "megaPokemonId": "GLALIE",
+          "megaEnergyAwardAmount": 15,
+          "tempEvoId": "TEMP_EVOLUTION_MEGA"
+        },
+        {
+          "megaPokemonId": "FROSLASS",
+          "megaEnergyAwardAmount": 15,
+          "genderRequirement": "FEMALE",
+          "tempEvoId": "TEMP_EVOLUTION_MEGA"
+        }
+      ],
       "useIrisFlyingPlacement": true,
       "irisFlyingHeightLimitMeters": 3,
       "ibfc": {},

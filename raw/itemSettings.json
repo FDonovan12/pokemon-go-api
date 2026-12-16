@@ -308,7 +308,7 @@
       "ignoreInventorySpace": true,
       "itemCap": 999999,
       "eventPassPoint": {
-        "eventPassId": "EVENT_PASS_FALLMARATHON2026_EVENT"
+        "eventPassId": "EVENT_PASS_WINTERMARATHON2027_EVENT"
       },
       "timePeriodCounters": {
         "playerActivity": {
@@ -464,11 +464,11 @@
       "ignoreInventorySpace": true,
       "itemCap": 999999,
       "eventPassPoint": {
-        "eventPassId": "EVENT_PASS_OCTOBER2026_SEASON"
+        "eventPassId": "EVENT_PASS_JANUARY2027_SEASON"
       },
       "timePeriodCounters": {
         "playerActivity": {
-          "limit": 250
+          "limit": 300
         }
       },
       "hideItemInInventory": true
@@ -2533,6 +2533,32 @@
     }
   },
   {
+    "templateId": "ITEM_EVENT_TICKET_S25_2026_06",
+    "data": {
+      "itemId": "ITEM_EVENT_TICKET_S25_2026_06",
+      "itemType": "ITEM_TYPE_GLOBAL_EVENT_TICKET",
+      "category": "ITEM_CATEGORY_GLOBAL_EVENT_TICKET",
+      "globalEventTicket": {
+        "eventStartTime": "2027-01-09T14:00:00",
+        "eventEndTime": "2027-01-09T17:00:00",
+        "itemBagDescriptionKey": "item_event_ticket_gray_details_MegaFroslassRaidDay",
+        "giftable": true,
+        "giftItem": "ITEM_EVENT_TICKET_S25_2026_06_TO_GIFT",
+        "cnnkfighcfj": "mega_froslass_raid_day_event_name",
+        "eventBannerUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F70a95a27_PGO-MCS_Froslass_Super_Mega_Raid_Day_v3-1024x576.jpg",
+        "displayV2Enabled": true,
+        "backgroundImageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F70a95a27_PGO-MCS_Froslass_Super_Mega_Raid_Day_v3-1024x576.jpg",
+        "textRewardsKey": "mega_froslass_raid_day_2027_ticket_rewards",
+        "detailsLinkKey": "details_link_key_mega_froslass_raid_day_2027Jan9",
+        "clientEventStartTimeUtcMs": "1799503200000",
+        "clientEventEndTimeUtcMs": "1799514000000"
+      },
+      "ignoreInventorySpace": true,
+      "nameOverride": "mega_froslass_raid_day_2027_ticket_title",
+      "descriptionOverride": "mega_froslass_raid_day_2027_ticket_description"
+    }
+  },
+  {
     "templateId": "ITEM_EVENT_TICKET_S25_2026_16",
     "data": {
       "itemId": "ITEM_EVENT_TICKET_S25_2026_16",
@@ -2858,7 +2884,7 @@
       "category": "ITEM_CATEGORY_INCENSE",
       "dropTrainerLevel": 6,
       "incense": {
-        "incenseLifetimeSeconds": 900,
+        "incenseLifetimeSeconds": 1800,
         "spawnTableProbability": 0.25
       },
       "ignoreInventorySpace": true

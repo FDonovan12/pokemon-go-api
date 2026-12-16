@@ -2513,6 +2513,20 @@
     }
   },
   {
+    "templateId": "BADGE_EVENT_0256",
+    "data": {
+      "badgeType": "BADGE_EVENT_0256",
+      "badgeRank": 2,
+      "targets": [
+        100
+      ],
+      "eventBadge": true,
+      "eventBadgeSettings": {
+        "obEventBadgeSettingsNumber6": 1
+      }
+    }
+  },
+  {
     "templateId": "BADGE_EVENT_0259",
     "data": {
       "badgeType": "BADGE_EVENT_0259",
@@ -2572,6 +2586,20 @@
     "templateId": "BADGE_EVENT_0264",
     "data": {
       "badgeType": "BADGE_EVENT_0264",
+      "badgeRank": 2,
+      "targets": [
+        100
+      ],
+      "eventBadge": true,
+      "eventBadgeSettings": {
+        "obEventBadgeSettingsNumber6": 1
+      }
+    }
+  },
+  {
+    "templateId": "BADGE_EVENT_0265",
+    "data": {
+      "badgeType": "BADGE_EVENT_0265",
       "badgeRank": 2,
       "targets": [
         100

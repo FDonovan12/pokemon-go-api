@@ -660,6 +660,18 @@
     }
   },
   {
+    "templateId": "TEMPORARY_EVOLUTION_V0478_POKEMON_FROSLASS",
+    "data": {
+      "pokemonId": "FROSLASS",
+      "temporaryEvolutions": [
+        {
+          "temporaryEvolutionId": "TEMP_EVOLUTION_MEGA",
+          "assetBundleValue": 51
+        }
+      ]
+    }
+  },
+  {
     "templateId": "TEMPORARY_EVOLUTION_V0531_POKEMON_AUDINO",
     "data": {
       "pokemonId": "AUDINO",

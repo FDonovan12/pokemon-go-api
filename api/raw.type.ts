@@ -2572,8 +2572,10 @@ export interface Branch {
 
 export enum Id {
     Charizard = "CHARIZARD",
+    Froslass = "FROSLASS",
     Gallade = "GALLADE",
     Gardevoir = "GARDEVOIR",
+    Glalie = "GLALIE",
     Mewtwo = "MEWTWO",
     Raichu = "RAICHU",
 }

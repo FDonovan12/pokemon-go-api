@@ -6242,10 +6242,15 @@
       "sku": "battlepassticket.1",
       "category": "IAP_CATEGORY_FREE",
       "sortOrder": 1,
+      "hidden": true,
       "spriteId": "battlepassticket.1",
       "title": "iap_battle_pass_ticket_name",
       "description": "battle_pass_ticket_IAP_description",
-      "imageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F58392656_PGO_MCS_S25_GBL_v1-1024x576.jpg"
+      "skuEnableTime": "2023-02-27T20:00:00",
+      "skuDisableTime": "2024-06-15T13:00:00",
+      "skuEnableTimeUtcMs": "1677528000000",
+      "skuDisableTimeUtcMs": "1718456400000",
+      "imageUrl": "https://storage.googleapis.com/prod-public-images/GBL_SharedSkies_2024.jpeg"
     }
   },
   {
