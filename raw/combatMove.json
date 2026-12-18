@@ -3898,6 +3898,34 @@
     }
   },
   {
+    "templateId": "COMBAT_V0617_MOVE_ARMOR_CANNON",
+    "data": {
+      "uniqueId": 617,
+      "type": "POKEMON_TYPE_FIRE",
+      "power": 90,
+      "vfxName": "armor_cannon",
+      "energyDelta": -40,
+      "buffs": {
+        "attackerDefenseStatStageChange": -2,
+        "buffActivationChance": 1
+      }
+    }
+  },
+  {
+    "templateId": "COMBAT_V0618_MOVE_BITTER_BLADE",
+    "data": {
+      "uniqueId": 618,
+      "type": "POKEMON_TYPE_FIRE",
+      "power": 60,
+      "vfxName": "bitter_blade",
+      "energyDelta": -40,
+      "buffs": {
+        "attackerDefenseStatStageChange": 1,
+        "buffActivationChance": 1
+      }
+    }
+  },
+  {
     "templateId": "COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0015_POKEMON_BEEDRILL",
     "data": {
       "uniqueId": "TEMP_EVOLUTION_MEGA_V0015_POKEMON_BEEDRILL",

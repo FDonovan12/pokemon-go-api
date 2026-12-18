@@ -195735,6 +195735,7 @@
       "pokemonClass": "POKEMON_CLASS_LEGENDARY",
       "pokedexHeightM": 2.3,
       "pokedexWeightKg": 100.5,
+      "parentPokemonId": "TYPE_NULL",
       "heightStdDev": 0.2875,
       "weightStdDev": 12.5625,
       "familyId": "FAMILY_TYPE_NULL",

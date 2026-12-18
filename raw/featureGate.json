@@ -1046,13 +1046,6 @@
     }
   },
   {
-    "templateId": "ML_PERSONALIZED_RESEARCH_FEATURE_GATE",
-    "data": {
-      "status": 1,
-      "rolloutPercentage": 100
-    }
-  },
-  {
     "templateId": "NEARBY_MENU_RSVP_ROUTE_FIX_FEATURE_GATE_CR",
     "data": {
       "status": 1,

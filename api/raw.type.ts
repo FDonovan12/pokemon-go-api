@@ -378,14 +378,14 @@ export interface LevelUpRewardData {
     level:                       number;
     items:                       string[];
     itemsCount:                  number[];
-    featuresUnlocked?:           FeaturesUnlocked[];
+    featuresUnlocked?:           UniqueId[];
     clientOverrideDisplayOrder?: boolean;
     itemsUnlocked?:              string[];
     neutralAvatarItemTemplates?: NeutralAvatarItemTemplates;
     isBackfill?:                 boolean;
 }
 
-export type FeaturesUnlocked = number | string;
+export type UniqueId = number | string;
 
 export interface NeutralAvatarItemTemplates {
     itemTemplateId:    string;
@@ -827,8 +827,8 @@ export interface IapItemDisplayData {
     imageUrl?:               string;
     category?:               CategoryEnum;
     sale?:                   boolean;
-    maxLevel?:               number;
     useEnvironmentPrefix?:   boolean;
+    maxLevel?:               number;
     webstoreSkuId?:          string;
     webstoreSkuPriceE6?:     number;
 }
@@ -1153,7 +1153,7 @@ export interface CombatSettingData {
     shadowPokemonAttackBonusMultiplier:      number;
     shadowPokemonDefenseBonusMultiplier:     number;
     purifiedPokemonAttackMultiplierVsShadow: number;
-    combatExperiment:                        FeaturesUnlocked[];
+    combatExperiment:                        UniqueId[];
     showQuickSwapButtonsDuringCountdown:     boolean;
     clockSyncSettings:                       ClockSyncSettings;
     combatFeatureFlags:                      CombatFeatureFlags;
@@ -1187,7 +1187,7 @@ export interface CombatMove {
 }
 
 export interface CombatMoveData {
-    uniqueId:       string;
+    uniqueId:       UniqueId;
     type:           TemplateIdElement;
     power?:         number;
     vfxName:        string;
@@ -1321,8 +1321,8 @@ export interface DeepLinkingSettings {
 export interface DeepLinkingSettingData {
     minPlayerLevelForExternalLink:     number;
     minPlayerLevelForNotificationLink: number;
-    actionsThatIgnoreMinLevel:         FeaturesUnlocked[];
-    actionsThatExecuteBeforeMapLoads:  FeaturesUnlocked[];
+    actionsThatIgnoreMinLevel:         UniqueId[];
+    actionsThatExecuteBeforeMapLoads:  UniqueId[];
     iosActionButtonEnabled:            boolean;
 }
 
@@ -1481,13 +1481,11 @@ export interface ActiveBonusDisplaySettingsBonusBox {
 }
 
 export enum IconType {
-    CandyGeneral = "CANDY_GENERAL",
     EggIncubator = "EGG_INCUBATOR",
     Friendship = "FRIENDSHIP",
     Gift = "GIFT",
     Incense = "INCENSE",
     Raid = "RAID",
-    Timer = "TIMER",
 }
 
 export interface PurpleReward {
@@ -1509,7 +1507,6 @@ export interface Candy {
 export interface PlayerAttribute {
     key:          string;
     durationMins: number;
-    value?:       string;
 }
 
 export interface RewardPokemonEncounter {
@@ -2201,7 +2198,7 @@ export interface IrisSocialUxFunnelSettingData {
 
 export interface EventStep {
     stepNumber: number;
-    event:      FeaturesUnlocked;
+    event:      UniqueId;
 }
 
 export interface CodeGateProto {
@@ -2233,11 +2230,12 @@ export interface ItemExpirationSettings {
 }
 
 export interface ItemExpirationSettingData {
-    item:                     string;
-    expirationTime:           Date;
-    emergencyExpirationTime?: Date;
-    consolationItems?:        ConsolationItems;
-    itemEnablementSettings?:  ItemEnablementSettings;
+    item:                        string;
+    expirationTime:              Date;
+    emergencyExpirationTime?:    Date;
+    emergencyExpirationEnabled?: boolean;
+    consolationItems?:           ConsolationItems;
+    itemEnablementSettings?:     ItemEnablementSettings;
 }
 
 export interface ConsolationItems {
@@ -2618,7 +2616,7 @@ export interface MpSettingData {
 
 export interface BattleMpCostPerTier {
     breadBattleCatchMpCost:       number;
-    battleLevel:                  FeaturesUnlocked;
+    battleLevel:                  UniqueId;
     breadBattleRemoteCatchMpCost: number;
 }
 
@@ -3098,7 +3096,7 @@ export interface PokedexCategoriesSettingData {
 }
 
 export interface PokedexCategorySettingsInOrder {
-    pokedexCategory: FeaturesUnlocked;
+    pokedexCategory: UniqueId;
     milestoneGoal:   number;
     visuallyHidden?: boolean;
 }
@@ -3430,7 +3428,7 @@ export interface ReferralSettingData {
 }
 
 export interface RecentFeature {
-    iconType:    FeaturesUnlocked;
+    iconType:    UniqueId;
     featureName: string;
     description: string;
 }
@@ -3959,7 +3957,7 @@ export interface TutorialSettingData {
 }
 
 export interface TutorialItemReward {
-    tutorial: FeaturesUnlocked;
+    tutorial: UniqueId;
     item?:    ItemElement[];
 }
 
@@ -4295,7 +4293,7 @@ export interface MoveSettings {
 }
 
 export interface MoveSettingData {
-    movementId:           string;
+    movementId:           UniqueId;
     animationId:          number;
     pokemonType:          TemplateIdElement;
     power?:               number;

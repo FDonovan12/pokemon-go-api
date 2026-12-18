@@ -70,7 +70,9 @@
     "templateId": "ITEM_EXPIRATION_ITEM_EVENT_PASS_POINT_LIVE_OPS_04",
     "data": {
       "item": "ITEM_EVENT_PASS_POINT_LIVE_OPS_04",
-      "expirationTime": "2027-01-13T20:00:00"
+      "expirationTime": "2027-01-13T20:00:00",
+      "emergencyExpirationEnabled": true,
+      "emergencyExpirationTime": "2027-01-15T20:00:00"
     }
   },
   {

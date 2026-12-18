@@ -2533,6 +2533,57 @@
     }
   },
   {
+    "templateId": "ITEM_EVENT_TICKET_S25_2026_05",
+    "data": {
+      "itemId": "ITEM_EVENT_TICKET_S25_2026_05",
+      "itemType": "ITEM_TYPE_GLOBAL_EVENT_TICKET",
+      "category": "ITEM_CATEGORY_GLOBAL_EVENT_TICKET",
+      "globalEventTicket": {
+        "eventStartTime": "2027-01-02T14:00:00",
+        "eventEndTime": "2027-01-02T17:00:00",
+        "itemBagDescriptionKey": "item_event_ticket_pink_details_CDC_Treecko27",
+        "giftable": true,
+        "giftItem": "ITEM_EVENT_TICKET_S25_2026_05_TO_GIFT",
+        "cnnkfighcfj": "community_day_treecko_event_name_cdc",
+        "eventBannerUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Ffc026f82_PGO_MCS_CD_Classic_KeyArt_Treecko_v1-1024x576.jpg",
+        "displayV2Enabled": true,
+        "backgroundImageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Ffc026f82_PGO_MCS_CD_Classic_KeyArt_Treecko_v1-1024x576.jpg",
+        "textRewardsKey": "text_rewards_key_CDC_Treecko27",
+        "iconRewards": [
+          {
+            "type": "POKEMON_ENCOUNTER",
+            "pokemonEncounter": {
+              "pokemonId": "SCEPTILE",
+              "pokemonDisplay": {
+                "form": "SCEPTILE_NORMAL"
+              }
+            }
+          },
+          {
+            "type": "ITEM",
+            "item": {
+              "item": "ITEM_LUCKY_EGG",
+              "amount": 1
+            }
+          },
+          {
+            "type": "ITEM",
+            "item": {
+              "item": "ITEM_XL_RARE_CANDY",
+              "amount": 1
+            }
+          }
+        ],
+        "detailsLinkKey": "treecko_website_link",
+        "clientEventStartTimeUtcMs": "1798898400000",
+        "clientEventEndTimeUtcMs": "1798909200000"
+      },
+      "ignoreInventorySpace": true,
+      "nameOverride": "general1.ticket_CDC_Treecko27_title",
+      "descriptionOverride": "item_event_ticket_pink_desc_CDC_Treecko27"
+    }
+  },
+  {
     "templateId": "ITEM_EVENT_TICKET_S25_2026_06",
     "data": {
       "itemId": "ITEM_EVENT_TICKET_S25_2026_06",
@@ -2556,6 +2607,56 @@
       "ignoreInventorySpace": true,
       "nameOverride": "mega_froslass_raid_day_2027_ticket_title",
       "descriptionOverride": "mega_froslass_raid_day_2027_ticket_description"
+    }
+  },
+  {
+    "templateId": "ITEM_EVENT_TICKET_S25_2026_07",
+    "data": {
+      "itemId": "ITEM_EVENT_TICKET_S25_2026_07",
+      "itemType": "ITEM_TYPE_GLOBAL_EVENT_TICKET",
+      "category": "ITEM_CATEGORY_GLOBAL_EVENT_TICKET",
+      "globalEventTicket": {
+        "eventStartTime": "2027-01-16T14:00:00",
+        "eventEndTime": "2027-01-16T17:00:00",
+        "itemBagDescriptionKey": "charcadet_cd_2027_ticket_details",
+        "giftable": true,
+        "giftItem": "ITEM_EVENT_TICKET_S25_2026_07_TO_GIFT",
+        "cnnkfighcfj": "community_day_charcadet_event_name",
+        "eventBannerUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fa3c44524_PGO_MCS_CD_KeyArt_Charcadet_v1_1024x576-nologo.jpg",
+        "displayV2Enabled": true,
+        "backgroundImageUrl": "https://storage.googleapis.com/prod-public-images/pink-ticket-generic1024x512.jpg",
+        "textRewardsKey": "charcadet_cd_2027_ticket_rewards",
+        "iconRewards": [
+          {
+            "type": "POKEMON_ENCOUNTER",
+            "pokemonEncounter": {
+              "pokemonId": "CERULEDGE",
+              "pokemonDisplay": {
+                "form": "CERULEDGE_NORMAL"
+              }
+            }
+          },
+          {
+            "type": "ITEM",
+            "item": {
+              "item": "ITEM_LUCKY_EGG",
+              "amount": 1
+            }
+          },
+          {
+            "type": "ITEM",
+            "item": {
+              "item": "ITEM_XL_RARE_CANDY",
+              "amount": 1
+            }
+          }
+        ],
+        "detailsLinkKey": "charcadet_website_link",
+        "clientEventStartTimeUtcMs": "1800108000000",
+        "clientEventEndTimeUtcMs": "1800118800000"
+      },
+      "nameOverride": "charcadet_cd_2027_ticket_title",
+      "descriptionOverride": "charcadet_cd_2027_ticket_description"
     }
   },
   {

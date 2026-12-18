@@ -6294,6 +6294,41 @@
     }
   },
   {
+    "templateId": "V0617_MOVE_ARMOR_CANNON",
+    "data": {
+      "movementId": 617,
+      "animationId": 5,
+      "pokemonType": "POKEMON_TYPE_FIRE",
+      "power": 160,
+      "accuracyChance": 1,
+      "staminaLossScalar": 0.01,
+      "trainerLevelMin": 1,
+      "trainerLevelMax": 100,
+      "vfxName": "armor_cannon",
+      "durationMs": 1500,
+      "damageWindowStartMs": 1500,
+      "damageWindowEndMs": 1500,
+      "energyDelta": -100
+    }
+  },
+  {
+    "templateId": "V0618_MOVE_BITTER_BLADE",
+    "data": {
+      "movementId": 618,
+      "animationId": 5,
+      "pokemonType": "POKEMON_TYPE_FIRE",
+      "power": 75,
+      "accuracyChance": 1,
+      "staminaLossScalar": 0.01,
+      "trainerLevelMax": 100,
+      "vfxName": "bitter_blade",
+      "durationMs": 2000,
+      "damageWindowStartMs": 1800,
+      "damageWindowEndMs": 2400,
+      "energyDelta": -33
+    }
+  },
+  {
     "templateId": "VM_MOVE_TEMP_EVOLUTION_MEGA_V0015_POKEMON_BEEDRILL",
     "data": {
       "movementId": "TEMP_EVOLUTION_MEGA_V0015_POKEMON_BEEDRILL",

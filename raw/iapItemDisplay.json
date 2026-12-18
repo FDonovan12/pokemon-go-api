@@ -6514,6 +6514,21 @@
     }
   },
   {
+    "templateId": "bundle.armoredmewtwo.20261217.1",
+    "data": {
+      "sku": "pgorelease.bundle.armoredmewtwo.20261217.1",
+      "category": "IAP_CATEGORY_BUNDLE",
+      "sortOrder": 1,
+      "spriteId": "bundle.general.premiumbox.small.1",
+      "title": "raiding_box",
+      "skuEnableTime": "2026-12-02T00:00:00",
+      "skuDisableTime": "2026-12-20T17:00:00",
+      "skuEnableTimeUtcMs": "1796169600000",
+      "skuDisableTimeUtcMs": "1797786000000",
+      "useEnvironmentPrefix": true
+    }
+  },
+  {
     "templateId": "bundle.arraia2025.1",
     "data": {
       "sku": "bundle.arraia2025.1",
@@ -9230,52 +9245,6 @@
     }
   },
   {
-    "templateId": "december2_2026_deluxe_event_pass_track_unlock",
-    "data": {
-      "sku": "pgorelease.december2_2026_deluxe_event_pass_track_unlock",
-      "sortOrder": 1,
-      "title": "season_pass_premium_track_title_horizons_fall_2026",
-      "description": "deluxe_event_pass_track_unlock_description",
-      "skuEnableTime": "2026-09-01T00:00:00",
-      "skuDisableTime": "2026-12-14T20:00:00",
-      "skuEnableTimeUtcMs": "1788220800000",
-      "skuDisableTimeUtcMs": "1797278400000",
-      "imageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fab78670e_PGO-MCS_Poke%CC%81mon_Champions_Collab_TICKET_v1-1024x576.jpg",
-      "useEnvironmentPrefix": true
-    }
-  },
-  {
-    "templateId": "december2_2026_deluxe_event_pass_track_unlock_plus_points",
-    "data": {
-      "sku": "pgorelease.december2_2026_deluxe_event_pass_track_unlock_plus_points",
-      "sortOrder": 1,
-      "title": "season_pass_premium_track_plus_six_ranks_title_horizons_fall_2026",
-      "description": "event_pass_plus_points_6_ranks_description",
-      "skuEnableTime": "2026-09-01T00:00:00",
-      "skuDisableTime": "2026-12-14T20:00:00",
-      "skuEnableTimeUtcMs": "1788220800000",
-      "skuDisableTimeUtcMs": "1797278400000",
-      "imageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fab78670e_PGO-MCS_Poke%CC%81mon_Champions_Collab_TICKET_v1-1024x576.jpg",
-      "useEnvironmentPrefix": true
-    }
-  },
-  {
-    "templateId": "december2_2026_deluxe_event_pass_track_unlock_redirect",
-    "data": {
-      "sku": "pgorelease.december2_2026_deluxe_event_pass_track_unlock_redirect",
-      "category": "IAP_CATEGORY_GLOBAL_EVENT_TICKET",
-      "sortOrder": 1,
-      "title": "season_pass_premium_track_title_horizons_fall_2026",
-      "description": "deluxe_event_pass_track_unlock_description",
-      "skuEnableTime": "2026-09-01T00:00:00",
-      "skuDisableTime": "2026-12-14T20:00:00",
-      "skuEnableTimeUtcMs": "1788220800000",
-      "skuDisableTimeUtcMs": "1797278400000",
-      "imageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fab78670e_PGO-MCS_Poke%CC%81mon_Champions_Collab_TICKET_v1-1024x576.jpg",
-      "useEnvironmentPrefix": true
-    }
-  },
-  {
     "templateId": "diademuertos",
     "data": {
       "sku": "diademuertos",
@@ -9291,16 +9260,14 @@
       "sku": "pgorelease.general1.ticket.5",
       "category": "IAP_CATEGORY_GLOBAL_EVENT_TICKET",
       "sortOrder": 2,
-      "hidden": true,
-      "spriteId": "general1.ticket.5",
-      "title": "general1.ticket.5.ENTEI_SHADOW_RAID_DAY",
+      "spriteId": "general2.ticket.9",
+      "title": "general1.ticket.5_ArmoredMewtwoRaidDay",
+      "description": "item_event_ticket_gray_desc_ArmoredMewtwoRaidDay",
       "skuEnableTime": "2019-03-14T08:00:00",
-      "skuDisableTime": "2026-05-02T17:00:00",
+      "skuDisableTime": "2026-12-19T23:59:00",
       "skuEnableTimeUtcMs": "1552550400000",
-      "skuDisableTimeUtcMs": "1777741200000",
-      "imageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fpgo-entei-shadow-raid-day-2026-nologo.jpg",
-      "webstoreSkuId": "web-shadow-entei-raid-box-ultra",
-      "webstoreSkuPriceE6": 4990000,
+      "skuDisableTimeUtcMs": "1797724740000",
+      "imageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fa4370ef9_PGO-MCS_Armored-Mewtwo-Clones_v3-1024x576.jpg",
       "useEnvironmentPrefix": true
     }
   },

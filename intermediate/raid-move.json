@@ -986,6 +986,30 @@
     }
   },
   "chargedMove": {
+    "617": {
+      "id": "V0617_MOVE_ARMOR_CANNON",
+      "movementId": 617,
+      "pokemonType": "Feu",
+      "power": 160,
+      "durationMs": 1500,
+      "energyDelta": -100,
+      "vfxName": "armor_cannon",
+      "names": {
+        "fr": "Canon Blindé"
+      }
+    },
+    "618": {
+      "id": "V0618_MOVE_BITTER_BLADE",
+      "movementId": 618,
+      "pokemonType": "Feu",
+      "power": 75,
+      "durationMs": 2000,
+      "energyDelta": -33,
+      "vfxName": "bitter_blade",
+      "names": {
+        "fr": "Lame en Peine"
+      }
+    },
     "WRAP": {
       "id": "V0013_MOVE_WRAP",
       "movementId": "WRAP",
