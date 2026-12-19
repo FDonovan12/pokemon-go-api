@@ -2230,12 +2230,11 @@ export interface ItemExpirationSettings {
 }
 
 export interface ItemExpirationSettingData {
-    item:                        string;
-    expirationTime:              Date;
-    emergencyExpirationTime?:    Date;
-    emergencyExpirationEnabled?: boolean;
-    consolationItems?:           ConsolationItems;
-    itemEnablementSettings?:     ItemEnablementSettings;
+    item:                     string;
+    expirationTime:           Date;
+    emergencyExpirationTime?: Date;
+    consolationItems?:        ConsolationItems;
+    itemEnablementSettings?:  ItemEnablementSettings;
 }
 
 export interface ConsolationItems {
@@ -2742,9 +2741,9 @@ export interface NonCombatMoveSettingData {
     cost:                        Cost;
     bonusEffect:                 BonusEffect;
     durationMs:                  string;
-    bonusType:                   string;
+    bonusType:                   UniqueId;
     enableMultiUse:              boolean;
-    extraDurationMs:             string;
+    extraDurationMs?:            string;
     enableNonCombatMove:         boolean;
     innLobbyActivationSettings?: InnLobbyActivationSettings;
 }

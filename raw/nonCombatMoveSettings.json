@@ -238,6 +238,331 @@
     }
   },
   {
+    "templateId": "NON_COMBAT_V0597_MOVE_MULTI_ATTACK_NORMAL",
+    "data": {
+      "uniqueId": "MULTI_ATTACK_NORMAL",
+      "cost": {
+        "candyCost": 5,
+        "stardustCost": 5000
+      },
+      "bonusEffect": {},
+      "durationMs": "600000",
+      "bonusType": 12,
+      "enableMultiUse": true,
+      "enableNonCombatMove": true,
+      "innLobbyActivationSettings": {
+        "enableActivationInRaidLobby": true,
+        "enableActivationInMaxLobby": true
+      }
+    }
+  },
+  {
+    "templateId": "NON_COMBAT_V0598_MOVE_MULTI_ATTACK_FIGHTING",
+    "data": {
+      "uniqueId": "MULTI_ATTACK_FIGHTING",
+      "cost": {
+        "candyCost": 5
+      },
+      "bonusEffect": {},
+      "durationMs": "600000",
+      "bonusType": 12,
+      "enableMultiUse": true,
+      "enableNonCombatMove": true,
+      "innLobbyActivationSettings": {
+        "enableActivationInRaidLobby": true,
+        "enableActivationInMaxLobby": true
+      }
+    }
+  },
+  {
+    "templateId": "NON_COMBAT_V0599_MOVE_MULTI_ATTACK_FLYING",
+    "data": {
+      "uniqueId": "MULTI_ATTACK_FLYING",
+      "cost": {
+        "candyCost": 5
+      },
+      "bonusEffect": {},
+      "durationMs": "600000",
+      "bonusType": 12,
+      "enableMultiUse": true,
+      "enableNonCombatMove": true,
+      "innLobbyActivationSettings": {
+        "enableActivationInRaidLobby": true,
+        "enableActivationInMaxLobby": true
+      }
+    }
+  },
+  {
+    "templateId": "NON_COMBAT_V0600_MOVE_MULTI_ATTACK_POISON",
+    "data": {
+      "uniqueId": "MULTI_ATTACK_POISON",
+      "cost": {
+        "candyCost": 5
+      },
+      "bonusEffect": {},
+      "durationMs": "600000",
+      "bonusType": 12,
+      "enableMultiUse": true,
+      "enableNonCombatMove": true,
+      "innLobbyActivationSettings": {
+        "enableActivationInRaidLobby": true,
+        "enableActivationInMaxLobby": true
+      }
+    }
+  },
+  {
+    "templateId": "NON_COMBAT_V0601_MOVE_MULTI_ATTACK_GROUND",
+    "data": {
+      "uniqueId": "MULTI_ATTACK_GROUND",
+      "cost": {
+        "candyCost": 5
+      },
+      "bonusEffect": {},
+      "durationMs": "600000",
+      "bonusType": 12,
+      "enableMultiUse": true,
+      "enableNonCombatMove": true,
+      "innLobbyActivationSettings": {
+        "enableActivationInRaidLobby": true,
+        "enableActivationInMaxLobby": true
+      }
+    }
+  },
+  {
+    "templateId": "NON_COMBAT_V0602_MOVE_MULTI_ATTACK_ROCK",
+    "data": {
+      "uniqueId": "MULTI_ATTACK_ROCK",
+      "cost": {
+        "candyCost": 5
+      },
+      "bonusEffect": {},
+      "durationMs": "600000",
+      "bonusType": 12,
+      "enableMultiUse": true,
+      "enableNonCombatMove": true,
+      "innLobbyActivationSettings": {
+        "enableActivationInRaidLobby": true,
+        "enableActivationInMaxLobby": true
+      }
+    }
+  },
+  {
+    "templateId": "NON_COMBAT_V0603_MOVE_MULTI_ATTACK_BUG",
+    "data": {
+      "uniqueId": "MULTI_ATTACK_BUG",
+      "cost": {
+        "candyCost": 5
+      },
+      "bonusEffect": {},
+      "durationMs": "600000",
+      "bonusType": 12,
+      "enableMultiUse": true,
+      "enableNonCombatMove": true,
+      "innLobbyActivationSettings": {
+        "enableActivationInRaidLobby": true,
+        "enableActivationInMaxLobby": true
+      }
+    }
+  },
+  {
+    "templateId": "NON_COMBAT_V0604_MOVE_MULTI_ATTACK_GHOST",
+    "data": {
+      "uniqueId": "MULTI_ATTACK_GHOST",
+      "cost": {
+        "candyCost": 5
+      },
+      "bonusEffect": {},
+      "durationMs": "600000",
+      "bonusType": 12,
+      "enableMultiUse": true,
+      "enableNonCombatMove": true,
+      "innLobbyActivationSettings": {
+        "enableActivationInRaidLobby": true,
+        "enableActivationInMaxLobby": true
+      }
+    }
+  },
+  {
+    "templateId": "NON_COMBAT_V0605_MOVE_MULTI_ATTACK_STEEL",
+    "data": {
+      "uniqueId": "MULTI_ATTACK_STEEL",
+      "cost": {
+        "candyCost": 5
+      },
+      "bonusEffect": {},
+      "durationMs": "600000",
+      "bonusType": 12,
+      "enableMultiUse": true,
+      "enableNonCombatMove": true,
+      "innLobbyActivationSettings": {
+        "enableActivationInRaidLobby": true,
+        "enableActivationInMaxLobby": true
+      }
+    }
+  },
+  {
+    "templateId": "NON_COMBAT_V0606_MOVE_MULTI_ATTACK_FIRE",
+    "data": {
+      "uniqueId": "MULTI_ATTACK_FIRE",
+      "cost": {
+        "candyCost": 5
+      },
+      "bonusEffect": {},
+      "durationMs": "600000",
+      "bonusType": 12,
+      "enableMultiUse": true,
+      "enableNonCombatMove": true,
+      "innLobbyActivationSettings": {
+        "enableActivationInRaidLobby": true,
+        "enableActivationInMaxLobby": true
+      }
+    }
+  },
+  {
+    "templateId": "NON_COMBAT_V0607_MOVE_MULTI_ATTACK_WATER",
+    "data": {
+      "uniqueId": "MULTI_ATTACK_WATER",
+      "cost": {
+        "candyCost": 5
+      },
+      "bonusEffect": {},
+      "durationMs": "600000",
+      "bonusType": 12,
+      "enableMultiUse": true,
+      "enableNonCombatMove": true,
+      "innLobbyActivationSettings": {
+        "enableActivationInRaidLobby": true,
+        "enableActivationInMaxLobby": true
+      }
+    }
+  },
+  {
+    "templateId": "NON_COMBAT_V0608_MOVE_MULTI_ATTACK_GRASS",
+    "data": {
+      "uniqueId": "MULTI_ATTACK_GRASS",
+      "cost": {
+        "candyCost": 5
+      },
+      "bonusEffect": {},
+      "durationMs": "600000",
+      "bonusType": 12,
+      "enableMultiUse": true,
+      "enableNonCombatMove": true,
+      "innLobbyActivationSettings": {
+        "enableActivationInRaidLobby": true,
+        "enableActivationInMaxLobby": true
+      }
+    }
+  },
+  {
+    "templateId": "NON_COMBAT_V0609_MOVE_MULTI_ATTACK_ELECTRIC",
+    "data": {
+      "uniqueId": "MULTI_ATTACK_ELECTRIC",
+      "cost": {
+        "candyCost": 5
+      },
+      "bonusEffect": {},
+      "durationMs": "600000",
+      "bonusType": 12,
+      "enableMultiUse": true,
+      "enableNonCombatMove": true,
+      "innLobbyActivationSettings": {
+        "enableActivationInRaidLobby": true,
+        "enableActivationInMaxLobby": true
+      }
+    }
+  },
+  {
+    "templateId": "NON_COMBAT_V0610_MOVE_MULTI_ATTACK_PSYCHIC",
+    "data": {
+      "uniqueId": "MULTI_ATTACK_PSYCHIC",
+      "cost": {
+        "candyCost": 5
+      },
+      "bonusEffect": {},
+      "durationMs": "600000",
+      "bonusType": 12,
+      "enableMultiUse": true,
+      "enableNonCombatMove": true,
+      "innLobbyActivationSettings": {
+        "enableActivationInRaidLobby": true,
+        "enableActivationInMaxLobby": true
+      }
+    }
+  },
+  {
+    "templateId": "NON_COMBAT_V0611_MOVE_MULTI_ATTACK_ICE",
+    "data": {
+      "uniqueId": "MULTI_ATTACK_ICE",
+      "cost": {
+        "candyCost": 5
+      },
+      "bonusEffect": {},
+      "durationMs": "600000",
+      "bonusType": 12,
+      "enableMultiUse": true,
+      "enableNonCombatMove": true,
+      "innLobbyActivationSettings": {
+        "enableActivationInRaidLobby": true,
+        "enableActivationInMaxLobby": true
+      }
+    }
+  },
+  {
+    "templateId": "NON_COMBAT_V0612_MOVE_MULTI_ATTACK_DRAGON",
+    "data": {
+      "uniqueId": "MULTI_ATTACK_DRAGON",
+      "cost": {
+        "candyCost": 5
+      },
+      "bonusEffect": {},
+      "durationMs": "600000",
+      "bonusType": 12,
+      "enableMultiUse": true,
+      "enableNonCombatMove": true,
+      "innLobbyActivationSettings": {
+        "enableActivationInRaidLobby": true,
+        "enableActivationInMaxLobby": true
+      }
+    }
+  },
+  {
+    "templateId": "NON_COMBAT_V0613_MOVE_MULTI_ATTACK_DARK",
+    "data": {
+      "uniqueId": "MULTI_ATTACK_DARK",
+      "cost": {
+        "candyCost": 5
+      },
+      "bonusEffect": {},
+      "durationMs": "600000",
+      "bonusType": 12,
+      "enableMultiUse": true,
+      "enableNonCombatMove": true,
+      "innLobbyActivationSettings": {
+        "enableActivationInRaidLobby": true,
+        "enableActivationInMaxLobby": true
+      }
+    }
+  },
+  {
+    "templateId": "NON_COMBAT_V0614_MOVE_MULTI_ATTACK_FAIRY",
+    "data": {
+      "uniqueId": "MULTI_ATTACK_FAIRY",
+      "cost": {
+        "candyCost": 5
+      },
+      "bonusEffect": {},
+      "durationMs": "600000",
+      "bonusType": 12,
+      "enableMultiUse": true,
+      "enableNonCombatMove": true,
+      "innLobbyActivationSettings": {
+        "enableActivationInRaidLobby": true,
+        "enableActivationInMaxLobby": true
+      }
+    }
+  },
+  {
     "templateId": "NON_COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_X_V0150_POKEMON_MEWTWO",
     "data": {
       "uniqueId": "TEMP_EVOLUTION_MEGA_X_V0150_POKEMON_MEWTWO",

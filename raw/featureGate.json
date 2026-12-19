@@ -328,6 +328,13 @@
     }
   },
   {
+    "templateId": "COMBAT_VNEXT_USE_NON_BLOCKING_PARAM_FOR_CINEMATICS",
+    "data": {
+      "status": 1495767373,
+      "rolloutPercentage": 100
+    }
+  },
+  {
     "templateId": "COMBAT_VNEXT_USE_SYNCHRONIZED_FORM_FOR_CAMERA_SCALE_FEATURE_GATE",
     "data": {
       "status": 100821804,
@@ -720,6 +727,13 @@
     "templateId": "I18N_THROTTLE_REMOTE_LOADS_FEATURE_GATE_CR",
     "data": {
       "status": 1,
+      "rolloutPercentage": 100
+    }
+  },
+  {
+    "templateId": "IGNORE_DISPLAY_IBFC_STAT_MODIFIER_FEATURE_GATE",
+    "data": {
+      "status": 1199703899,
       "rolloutPercentage": 100
     }
   },
