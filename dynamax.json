@@ -58,6 +58,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Bulbizarre",
     "form": "base"
   },
@@ -186,6 +188,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Salamèche",
     "form": "base"
   },
@@ -289,6 +293,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Carapuce",
     "form": "base"
   },
@@ -378,552 +384,10 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Chenipan",
     "form": "base"
-  },
-  {
-    "pokemonId": "PIKACHU",
-    "name": "Pikachu",
-    "dexNumber": 25,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/25.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/25.png",
-    "slug": "pikachu-bb-2026",
-    "types": [
-      "Électrik"
-    ],
-    "stats": {
-      "baseStamina": 111,
-      "baseAttack": 112,
-      "baseDefense": 96
-    },
-    "quickMoves": {
-      "THUNDER_SHOCK_FAST": {
-        "id": "V0205_MOVE_THUNDER_SHOCK_FAST",
-        "movementId": "THUNDER_SHOCK_FAST",
-        "pokemonType": "Électrik",
-        "power": 4,
-        "durationMs": 500,
-        "energyDelta": 7,
-        "vfxName": "thunder_shock_fast",
-        "names": {
-          "fr": "Éclair"
-        }
-      },
-      "QUICK_ATTACK_FAST": {
-        "id": "V0219_MOVE_QUICK_ATTACK_FAST",
-        "movementId": "QUICK_ATTACK_FAST",
-        "pokemonType": "Normal",
-        "power": 10,
-        "durationMs": 1000,
-        "energyDelta": 13,
-        "vfxName": "quick_attack_fast",
-        "names": {
-          "fr": "Vive-Attaque"
-        }
-      }
-    },
-    "dynamaxMove": [
-      {
-        "id": "VN_BM_003",
-        "movementId": "VN_BM_003",
-        "pokemonType": "Électrik",
-        "powerLevels": [
-          250,
-          300,
-          350,
-          450
-        ],
-        "vfxName": "max_lightning",
-        "names": {
-          "fr": "Fulguromax"
-        }
-      },
-      {
-        "id": "VN_BM_004",
-        "movementId": "VN_BM_004",
-        "pokemonType": "Normal",
-        "powerLevels": [
-          250,
-          300,
-          350,
-          450
-        ],
-        "vfxName": "max_strike",
-        "names": {
-          "fr": "Normalomax"
-        }
-      }
-    ],
-    "familyId": "Pikachu",
-    "form": "PIKACHU_BB_2026"
-  },
-  {
-    "pokemonId": "PIKACHU",
-    "name": "Pikachu",
-    "dexNumber": 25,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/25.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/25.png",
-    "slug": "pikachu-costume-2020",
-    "types": [
-      "Électrik"
-    ],
-    "stats": {
-      "baseStamina": 111,
-      "baseAttack": 112,
-      "baseDefense": 96
-    },
-    "quickMoves": {
-      "THUNDER_SHOCK_FAST": {
-        "id": "V0205_MOVE_THUNDER_SHOCK_FAST",
-        "movementId": "THUNDER_SHOCK_FAST",
-        "pokemonType": "Électrik",
-        "power": 4,
-        "durationMs": 500,
-        "energyDelta": 7,
-        "vfxName": "thunder_shock_fast",
-        "names": {
-          "fr": "Éclair"
-        }
-      },
-      "QUICK_ATTACK_FAST": {
-        "id": "V0219_MOVE_QUICK_ATTACK_FAST",
-        "movementId": "QUICK_ATTACK_FAST",
-        "pokemonType": "Normal",
-        "power": 10,
-        "durationMs": 1000,
-        "energyDelta": 13,
-        "vfxName": "quick_attack_fast",
-        "names": {
-          "fr": "Vive-Attaque"
-        }
-      }
-    },
-    "dynamaxMove": [
-      {
-        "id": "VN_BM_003",
-        "movementId": "VN_BM_003",
-        "pokemonType": "Électrik",
-        "powerLevels": [
-          250,
-          300,
-          350,
-          450
-        ],
-        "vfxName": "max_lightning",
-        "names": {
-          "fr": "Fulguromax"
-        }
-      },
-      {
-        "id": "VN_BM_004",
-        "movementId": "VN_BM_004",
-        "pokemonType": "Normal",
-        "powerLevels": [
-          250,
-          300,
-          350,
-          450
-        ],
-        "vfxName": "max_strike",
-        "names": {
-          "fr": "Normalomax"
-        }
-      }
-    ],
-    "familyId": "Pikachu",
-    "form": "PIKACHU_COSTUME_2020"
-  },
-  {
-    "pokemonId": "PIKACHU",
-    "name": "Pikachu",
-    "dexNumber": 25,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/25.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/25.png",
-    "slug": "pikachu-flying-02",
-    "types": [
-      "Électrik"
-    ],
-    "stats": {
-      "baseStamina": 111,
-      "baseAttack": 112,
-      "baseDefense": 96
-    },
-    "quickMoves": {
-      "THUNDER_SHOCK_FAST": {
-        "id": "V0205_MOVE_THUNDER_SHOCK_FAST",
-        "movementId": "THUNDER_SHOCK_FAST",
-        "pokemonType": "Électrik",
-        "power": 4,
-        "durationMs": 500,
-        "energyDelta": 7,
-        "vfxName": "thunder_shock_fast",
-        "names": {
-          "fr": "Éclair"
-        }
-      },
-      "QUICK_ATTACK_FAST": {
-        "id": "V0219_MOVE_QUICK_ATTACK_FAST",
-        "movementId": "QUICK_ATTACK_FAST",
-        "pokemonType": "Normal",
-        "power": 10,
-        "durationMs": 1000,
-        "energyDelta": 13,
-        "vfxName": "quick_attack_fast",
-        "names": {
-          "fr": "Vive-Attaque"
-        }
-      },
-      "PRESENT_FAST": {
-        "id": "V0291_MOVE_PRESENT_FAST",
-        "movementId": "PRESENT_FAST",
-        "pokemonType": "Normal",
-        "power": 6,
-        "durationMs": 1500,
-        "energyDelta": 23,
-        "vfxName": "present_fast",
-        "names": {
-          "fr": "Cadeau"
-        }
-      }
-    },
-    "dynamaxMove": [
-      {
-        "id": "VN_BM_003",
-        "movementId": "VN_BM_003",
-        "pokemonType": "Électrik",
-        "powerLevels": [
-          250,
-          300,
-          350,
-          450
-        ],
-        "vfxName": "max_lightning",
-        "names": {
-          "fr": "Fulguromax"
-        }
-      },
-      {
-        "id": "VN_BM_004",
-        "movementId": "VN_BM_004",
-        "pokemonType": "Normal",
-        "powerLevels": [
-          250,
-          300,
-          350,
-          450
-        ],
-        "vfxName": "max_strike",
-        "names": {
-          "fr": "Normalomax"
-        }
-      }
-    ],
-    "familyId": "Pikachu",
-    "form": "PIKACHU_FLYING_02"
-  },
-  {
-    "pokemonId": "PIKACHU",
-    "name": "Pikachu",
-    "dexNumber": 25,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/25.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/25.png",
-    "slug": "pikachu-horizons",
-    "types": [
-      "Électrik"
-    ],
-    "stats": {
-      "baseStamina": 111,
-      "baseAttack": 112,
-      "baseDefense": 96
-    },
-    "quickMoves": {
-      "THUNDER_SHOCK_FAST": {
-        "id": "V0205_MOVE_THUNDER_SHOCK_FAST",
-        "movementId": "THUNDER_SHOCK_FAST",
-        "pokemonType": "Électrik",
-        "power": 4,
-        "durationMs": 500,
-        "energyDelta": 7,
-        "vfxName": "thunder_shock_fast",
-        "names": {
-          "fr": "Éclair"
-        }
-      },
-      "QUICK_ATTACK_FAST": {
-        "id": "V0219_MOVE_QUICK_ATTACK_FAST",
-        "movementId": "QUICK_ATTACK_FAST",
-        "pokemonType": "Normal",
-        "power": 10,
-        "durationMs": 1000,
-        "energyDelta": 13,
-        "vfxName": "quick_attack_fast",
-        "names": {
-          "fr": "Vive-Attaque"
-        }
-      }
-    },
-    "dynamaxMove": [
-      {
-        "id": "VN_BM_003",
-        "movementId": "VN_BM_003",
-        "pokemonType": "Électrik",
-        "powerLevels": [
-          250,
-          300,
-          350,
-          450
-        ],
-        "vfxName": "max_lightning",
-        "names": {
-          "fr": "Fulguromax"
-        }
-      },
-      {
-        "id": "VN_BM_004",
-        "movementId": "VN_BM_004",
-        "pokemonType": "Normal",
-        "powerLevels": [
-          250,
-          300,
-          350,
-          450
-        ],
-        "vfxName": "max_strike",
-        "names": {
-          "fr": "Normalomax"
-        }
-      }
-    ],
-    "familyId": "Pikachu",
-    "form": "PIKACHU_HORIZONS"
-  },
-  {
-    "pokemonId": "PIKACHU",
-    "name": "Pikachu Star",
-    "dexNumber": 25,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10082.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10082.png",
-    "slug": "pikachu-pop-star",
-    "types": [
-      "Électrik"
-    ],
-    "stats": {
-      "baseStamina": 111,
-      "baseAttack": 112,
-      "baseDefense": 96
-    },
-    "quickMoves": {
-      "THUNDER_SHOCK_FAST": {
-        "id": "V0205_MOVE_THUNDER_SHOCK_FAST",
-        "movementId": "THUNDER_SHOCK_FAST",
-        "pokemonType": "Électrik",
-        "power": 4,
-        "durationMs": 500,
-        "energyDelta": 7,
-        "vfxName": "thunder_shock_fast",
-        "names": {
-          "fr": "Éclair"
-        }
-      },
-      "CHARM_FAST": {
-        "id": "V0320_MOVE_CHARM_FAST",
-        "movementId": "CHARM_FAST",
-        "pokemonType": "Fée",
-        "power": 20,
-        "durationMs": 1500,
-        "energyDelta": 11,
-        "vfxName": "charm_fast",
-        "names": {
-          "fr": "Charme"
-        }
-      }
-    },
-    "dynamaxMove": [
-      {
-        "id": "VN_BM_003",
-        "movementId": "VN_BM_003",
-        "pokemonType": "Électrik",
-        "powerLevels": [
-          250,
-          300,
-          350,
-          450
-        ],
-        "vfxName": "max_lightning",
-        "names": {
-          "fr": "Fulguromax"
-        }
-      },
-      {
-        "id": "VN_BM_011",
-        "movementId": "VN_BM_011",
-        "pokemonType": "Fée",
-        "powerLevels": [
-          250,
-          300,
-          350,
-          450
-        ],
-        "vfxName": "max_starfall",
-        "names": {
-          "fr": "Enchantomax"
-        }
-      }
-    ],
-    "familyId": "Pikachu",
-    "form": "PIKACHU_POP_STAR"
-  },
-  {
-    "pokemonId": "PIKACHU",
-    "name": "Pikachu Rockeur",
-    "dexNumber": 25,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10080.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10080.png",
-    "slug": "pikachu-rock-star",
-    "types": [
-      "Électrik"
-    ],
-    "stats": {
-      "baseStamina": 111,
-      "baseAttack": 112,
-      "baseDefense": 96
-    },
-    "quickMoves": {
-      "THUNDER_SHOCK_FAST": {
-        "id": "V0205_MOVE_THUNDER_SHOCK_FAST",
-        "movementId": "THUNDER_SHOCK_FAST",
-        "pokemonType": "Électrik",
-        "power": 4,
-        "durationMs": 500,
-        "energyDelta": 7,
-        "vfxName": "thunder_shock_fast",
-        "names": {
-          "fr": "Éclair"
-        }
-      },
-      "CHARM_FAST": {
-        "id": "V0320_MOVE_CHARM_FAST",
-        "movementId": "CHARM_FAST",
-        "pokemonType": "Fée",
-        "power": 20,
-        "durationMs": 1500,
-        "energyDelta": 11,
-        "vfxName": "charm_fast",
-        "names": {
-          "fr": "Charme"
-        }
-      }
-    },
-    "dynamaxMove": [
-      {
-        "id": "VN_BM_003",
-        "movementId": "VN_BM_003",
-        "pokemonType": "Électrik",
-        "powerLevels": [
-          250,
-          300,
-          350,
-          450
-        ],
-        "vfxName": "max_lightning",
-        "names": {
-          "fr": "Fulguromax"
-        }
-      },
-      {
-        "id": "VN_BM_011",
-        "movementId": "VN_BM_011",
-        "pokemonType": "Fée",
-        "powerLevels": [
-          250,
-          300,
-          350,
-          450
-        ],
-        "vfxName": "max_starfall",
-        "names": {
-          "fr": "Enchantomax"
-        }
-      }
-    ],
-    "familyId": "Pikachu",
-    "form": "PIKACHU_ROCK_STAR"
-  },
-  {
-    "pokemonId": "PIKACHU",
-    "name": "Pikachu",
-    "dexNumber": 25,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/25.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/25.png",
-    "slug": "pikachu-vs-2019",
-    "types": [
-      "Électrik"
-    ],
-    "stats": {
-      "baseStamina": 111,
-      "baseAttack": 112,
-      "baseDefense": 96
-    },
-    "quickMoves": {
-      "THUNDER_SHOCK_FAST": {
-        "id": "V0205_MOVE_THUNDER_SHOCK_FAST",
-        "movementId": "THUNDER_SHOCK_FAST",
-        "pokemonType": "Électrik",
-        "power": 4,
-        "durationMs": 500,
-        "energyDelta": 7,
-        "vfxName": "thunder_shock_fast",
-        "names": {
-          "fr": "Éclair"
-        }
-      },
-      "CHARM_FAST": {
-        "id": "V0320_MOVE_CHARM_FAST",
-        "movementId": "CHARM_FAST",
-        "pokemonType": "Fée",
-        "power": 20,
-        "durationMs": 1500,
-        "energyDelta": 11,
-        "vfxName": "charm_fast",
-        "names": {
-          "fr": "Charme"
-        }
-      }
-    },
-    "dynamaxMove": [
-      {
-        "id": "VN_BM_003",
-        "movementId": "VN_BM_003",
-        "pokemonType": "Électrik",
-        "powerLevels": [
-          250,
-          300,
-          350,
-          450
-        ],
-        "vfxName": "max_lightning",
-        "names": {
-          "fr": "Fulguromax"
-        }
-      },
-      {
-        "id": "VN_BM_011",
-        "movementId": "VN_BM_011",
-        "pokemonType": "Fée",
-        "powerLevels": [
-          250,
-          300,
-          350,
-          450
-        ],
-        "vfxName": "max_starfall",
-        "names": {
-          "fr": "Enchantomax"
-        }
-      }
-    ],
-    "familyId": "Pikachu",
-    "form": "PIKACHU_VS_2019"
   },
   {
     "pokemonId": "RAICHU",
@@ -1022,6 +486,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Pikachu",
     "form": "base"
   },
@@ -1126,6 +592,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Sabelette",
     "form": "SANDSLASH_ALOLA"
   },
@@ -1241,6 +709,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Caninos",
     "form": "base"
   },
@@ -1329,6 +799,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Abra",
     "form": "base"
   },
@@ -1417,6 +889,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Machoc",
     "form": "base"
   },
@@ -1518,6 +992,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Fantominus",
     "form": "base"
   },
@@ -1621,6 +1097,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Krabby",
     "form": "base"
   },
@@ -1694,6 +1172,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Debugant",
     "form": "base"
   },
@@ -1782,6 +1262,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Debugant",
     "form": "base"
   },
@@ -1898,6 +1380,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Stari",
     "form": "base"
   },
@@ -2014,6 +1498,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Magicarpe",
     "form": "base"
   },
@@ -2130,6 +1616,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Lokhlass",
     "form": "base"
   },
@@ -2179,6 +1667,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Évoli",
     "form": "base"
   },
@@ -2240,6 +1730,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Évoli",
     "form": "base"
   },
@@ -2301,6 +1793,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Évoli",
     "form": "base"
   },
@@ -2405,6 +1899,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Amonita",
     "form": "base"
   },
@@ -2536,6 +2032,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Kabuto",
     "form": "base"
   },
@@ -2651,6 +2149,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Ronflex",
     "form": "base"
   },
@@ -2725,6 +2225,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Artikodin",
     "form": "base"
   },
@@ -2787,6 +2289,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Électhor",
     "form": "base"
   },
@@ -2864,6 +2368,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Sulfura",
     "form": "base"
   },
@@ -2941,6 +2447,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Hoothoot",
     "form": "base"
   },
@@ -3002,6 +2510,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Évoli",
     "form": "base"
   },
@@ -3063,6 +2573,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Évoli",
     "form": "base"
   },
@@ -3140,6 +2652,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Caratroc",
     "form": "base"
   },
@@ -3201,6 +2715,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Debugant",
     "form": "base"
   },
@@ -3277,6 +2793,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Leveinard",
     "form": "base"
   },
@@ -3338,6 +2856,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Raikou",
     "form": "base"
   },
@@ -3399,6 +2919,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Entei",
     "form": "base"
   },
@@ -3556,6 +3078,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Suicune",
     "form": "base"
   },
@@ -3633,6 +3157,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Lugia",
     "form": "base"
   },
@@ -3764,6 +3290,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Ho-Oh",
     "form": "base"
   },
@@ -3895,6 +3423,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Tarsal",
     "form": "base"
   },
@@ -3972,6 +3502,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Ténéfix",
     "form": "base"
   },
@@ -4075,6 +3607,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Wailmer",
     "form": "base"
   },
@@ -4164,6 +3698,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Kraknoix",
     "form": "base"
   },
@@ -4240,6 +3776,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Barpau",
     "form": "base"
   },
@@ -4329,6 +3867,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Obalie",
     "form": "base"
   },
@@ -4460,6 +4000,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Terhal",
     "form": "base"
   },
@@ -4563,6 +4105,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Regirock",
     "form": "base"
   },
@@ -4666,6 +4210,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Regice",
     "form": "base"
   },
@@ -4769,6 +4315,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Registeel",
     "form": "base"
   },
@@ -4873,6 +4421,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Latias",
     "form": "base"
   },
@@ -4950,6 +4500,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Latios",
     "form": "base"
   },
@@ -5066,6 +4618,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Apitrini",
     "form": "base"
   },
@@ -5155,6 +4709,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Farfuret",
     "form": "base"
   },
@@ -5232,6 +4788,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Rhinocorne",
     "form": "base"
   },
@@ -5308,6 +4866,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Élektek",
     "form": "base"
   },
@@ -5384,6 +4944,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Magmar",
     "form": "base"
   },
@@ -5472,6 +5034,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Évoli",
     "form": "base"
   },
@@ -5533,6 +5097,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Évoli",
     "form": "base"
   },
@@ -5649,6 +5215,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Tarsal",
     "form": "base"
   },
@@ -5710,6 +5278,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Créhelf",
     "form": "base"
   },
@@ -5771,6 +5341,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Créfollet",
     "form": "base"
   },
@@ -5832,6 +5404,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Créfadet",
     "form": "base"
   },
@@ -5909,6 +5483,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Dialga",
     "form": "base"
   },
@@ -5971,6 +5547,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Palkia",
     "form": "base"
   },
@@ -6048,6 +5626,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Poichigeon",
     "form": "base"
   },
@@ -6151,6 +5731,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Nodulithe",
     "form": "base"
   },
@@ -6228,6 +5810,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Chovsourir",
     "form": "base"
   },
@@ -6317,6 +5901,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Rototaupe",
     "form": "base"
   },
@@ -6406,6 +5992,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Doudouvet",
     "form": "base"
   },
@@ -6494,6 +6082,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Darumarond",
     "form": "base"
   },
@@ -6570,6 +6160,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Miamiasme",
     "form": "base"
   },
@@ -6631,6 +6223,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Hexagel",
     "form": "base"
   },
@@ -6708,6 +6302,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Solochi",
     "form": "base"
   },
@@ -6784,6 +6380,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Psystigri",
     "form": "base"
   },
@@ -6887,6 +6485,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Psystigri",
     "form": "MEOWSTIC_FEMALE"
   },
@@ -6976,6 +6576,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Sepiatop",
     "form": "base"
   },
@@ -7064,6 +6666,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Évoli",
     "form": "base"
   },
@@ -7152,6 +6756,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Croquine",
     "form": "base"
   },
@@ -7240,6 +6846,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Quartermac",
     "form": "base"
   },
@@ -7317,6 +6925,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Draïeul",
     "form": "base"
   },
@@ -7366,6 +6976,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Meltan",
     "form": "base"
   },
@@ -7442,6 +7054,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Ouistempo",
     "form": "base"
   },
@@ -7518,6 +7132,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Flambino",
     "form": "base"
   },
@@ -7594,6 +7210,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Larméléon",
     "form": "base"
   },
@@ -7724,6 +7342,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Rongourmand",
     "form": "base"
   },
@@ -7828,6 +7448,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Minisange",
     "form": "base"
   },
@@ -7916,6 +7538,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Moumouton",
     "form": "base"
   },
@@ -8005,6 +7629,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Toxizap",
     "form": "TOXTRICITY_AMPED"
   },
@@ -8082,6 +7708,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Grillepattes",
     "form": "base"
   },
@@ -8171,6 +7799,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Bibichut",
     "form": "base"
   },
@@ -8260,6 +7890,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Grimalin",
     "form": "base"
   },
@@ -8321,6 +7953,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Hexadron",
     "form": "base"
   },
@@ -8398,6 +8032,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Duralugon",
     "form": "base"
   },
@@ -8487,6 +8123,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Wushours",
     "form": "URSHIFU_SINGLE_STRIKE"
   },
@@ -8576,6 +8214,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Wushours",
     "form": "URSHIFU_RAPID_STRIKE"
   },
@@ -8652,6 +8292,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": false,
     "familyId": "Regidrago",
     "form": "base"
   },
@@ -8714,6 +8356,8 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Bulbizarre",
     "form": "base",
     "isReleased": true
@@ -8813,6 +8457,8 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Salamèche",
     "form": "base",
     "isReleased": true
@@ -8887,6 +8533,8 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Carapuce",
     "form": "base",
     "isReleased": true
@@ -8962,6 +8610,8 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Chenipan",
     "form": "base",
     "isReleased": true
@@ -9036,454 +8686,10 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Pikachu",
     "form": "base",
-    "isReleased": true
-  },
-  {
-    "pokemonId": "PIKACHU",
-    "name": "Pikachu",
-    "dexNumber": 25,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/25.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/25.png",
-    "slug": "pikachu-bb-2026",
-    "types": [
-      "Électrik"
-    ],
-    "stats": {
-      "baseStamina": 111,
-      "baseAttack": 112,
-      "baseDefense": 96
-    },
-    "quickMoves": {
-      "THUNDER_SHOCK_FAST": {
-        "id": "V0205_MOVE_THUNDER_SHOCK_FAST",
-        "movementId": "THUNDER_SHOCK_FAST",
-        "pokemonType": "Électrik",
-        "power": 4,
-        "durationMs": 500,
-        "energyDelta": 7,
-        "vfxName": "thunder_shock_fast",
-        "names": {
-          "fr": "Éclair"
-        }
-      },
-      "QUICK_ATTACK_FAST": {
-        "id": "V0219_MOVE_QUICK_ATTACK_FAST",
-        "movementId": "QUICK_ATTACK_FAST",
-        "pokemonType": "Normal",
-        "power": 10,
-        "durationMs": 1000,
-        "energyDelta": 13,
-        "vfxName": "quick_attack_fast",
-        "names": {
-          "fr": "Vive-Attaque"
-        }
-      }
-    },
-    "dynamaxMove": [
-      {
-        "id": "VN_BM_021",
-        "movementId": "VN_BM_021",
-        "pokemonType": "Électrik",
-        "powerLevels": [
-          350,
-          400,
-          450,
-          550
-        ],
-        "vfxName": "gmax_voltcrash",
-        "names": {
-          "fr": "Gmax Voltcrash"
-        }
-      }
-    ],
-    "familyId": "Pikachu",
-    "form": "PIKACHU_BB_2026",
-    "isReleased": true
-  },
-  {
-    "pokemonId": "PIKACHU",
-    "name": "Pikachu",
-    "dexNumber": 25,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/25.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/25.png",
-    "slug": "pikachu-costume-2020",
-    "types": [
-      "Électrik"
-    ],
-    "stats": {
-      "baseStamina": 111,
-      "baseAttack": 112,
-      "baseDefense": 96
-    },
-    "quickMoves": {
-      "THUNDER_SHOCK_FAST": {
-        "id": "V0205_MOVE_THUNDER_SHOCK_FAST",
-        "movementId": "THUNDER_SHOCK_FAST",
-        "pokemonType": "Électrik",
-        "power": 4,
-        "durationMs": 500,
-        "energyDelta": 7,
-        "vfxName": "thunder_shock_fast",
-        "names": {
-          "fr": "Éclair"
-        }
-      },
-      "QUICK_ATTACK_FAST": {
-        "id": "V0219_MOVE_QUICK_ATTACK_FAST",
-        "movementId": "QUICK_ATTACK_FAST",
-        "pokemonType": "Normal",
-        "power": 10,
-        "durationMs": 1000,
-        "energyDelta": 13,
-        "vfxName": "quick_attack_fast",
-        "names": {
-          "fr": "Vive-Attaque"
-        }
-      }
-    },
-    "dynamaxMove": [
-      {
-        "id": "VN_BM_021",
-        "movementId": "VN_BM_021",
-        "pokemonType": "Électrik",
-        "powerLevels": [
-          350,
-          400,
-          450,
-          550
-        ],
-        "vfxName": "gmax_voltcrash",
-        "names": {
-          "fr": "Gmax Voltcrash"
-        }
-      }
-    ],
-    "familyId": "Pikachu",
-    "form": "PIKACHU_COSTUME_2020",
-    "isReleased": true
-  },
-  {
-    "pokemonId": "PIKACHU",
-    "name": "Pikachu",
-    "dexNumber": 25,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/25.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/25.png",
-    "slug": "pikachu-flying-02",
-    "types": [
-      "Électrik"
-    ],
-    "stats": {
-      "baseStamina": 111,
-      "baseAttack": 112,
-      "baseDefense": 96
-    },
-    "quickMoves": {
-      "THUNDER_SHOCK_FAST": {
-        "id": "V0205_MOVE_THUNDER_SHOCK_FAST",
-        "movementId": "THUNDER_SHOCK_FAST",
-        "pokemonType": "Électrik",
-        "power": 4,
-        "durationMs": 500,
-        "energyDelta": 7,
-        "vfxName": "thunder_shock_fast",
-        "names": {
-          "fr": "Éclair"
-        }
-      },
-      "QUICK_ATTACK_FAST": {
-        "id": "V0219_MOVE_QUICK_ATTACK_FAST",
-        "movementId": "QUICK_ATTACK_FAST",
-        "pokemonType": "Normal",
-        "power": 10,
-        "durationMs": 1000,
-        "energyDelta": 13,
-        "vfxName": "quick_attack_fast",
-        "names": {
-          "fr": "Vive-Attaque"
-        }
-      },
-      "PRESENT_FAST": {
-        "id": "V0291_MOVE_PRESENT_FAST",
-        "movementId": "PRESENT_FAST",
-        "pokemonType": "Normal",
-        "power": 6,
-        "durationMs": 1500,
-        "energyDelta": 23,
-        "vfxName": "present_fast",
-        "names": {
-          "fr": "Cadeau"
-        }
-      }
-    },
-    "dynamaxMove": [
-      {
-        "id": "VN_BM_021",
-        "movementId": "VN_BM_021",
-        "pokemonType": "Électrik",
-        "powerLevels": [
-          350,
-          400,
-          450,
-          550
-        ],
-        "vfxName": "gmax_voltcrash",
-        "names": {
-          "fr": "Gmax Voltcrash"
-        }
-      }
-    ],
-    "familyId": "Pikachu",
-    "form": "PIKACHU_FLYING_02",
-    "isReleased": true
-  },
-  {
-    "pokemonId": "PIKACHU",
-    "name": "Pikachu",
-    "dexNumber": 25,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/25.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/25.png",
-    "slug": "pikachu-horizons",
-    "types": [
-      "Électrik"
-    ],
-    "stats": {
-      "baseStamina": 111,
-      "baseAttack": 112,
-      "baseDefense": 96
-    },
-    "quickMoves": {
-      "THUNDER_SHOCK_FAST": {
-        "id": "V0205_MOVE_THUNDER_SHOCK_FAST",
-        "movementId": "THUNDER_SHOCK_FAST",
-        "pokemonType": "Électrik",
-        "power": 4,
-        "durationMs": 500,
-        "energyDelta": 7,
-        "vfxName": "thunder_shock_fast",
-        "names": {
-          "fr": "Éclair"
-        }
-      },
-      "QUICK_ATTACK_FAST": {
-        "id": "V0219_MOVE_QUICK_ATTACK_FAST",
-        "movementId": "QUICK_ATTACK_FAST",
-        "pokemonType": "Normal",
-        "power": 10,
-        "durationMs": 1000,
-        "energyDelta": 13,
-        "vfxName": "quick_attack_fast",
-        "names": {
-          "fr": "Vive-Attaque"
-        }
-      }
-    },
-    "dynamaxMove": [
-      {
-        "id": "VN_BM_021",
-        "movementId": "VN_BM_021",
-        "pokemonType": "Électrik",
-        "powerLevels": [
-          350,
-          400,
-          450,
-          550
-        ],
-        "vfxName": "gmax_voltcrash",
-        "names": {
-          "fr": "Gmax Voltcrash"
-        }
-      }
-    ],
-    "familyId": "Pikachu",
-    "form": "PIKACHU_HORIZONS",
-    "isReleased": true
-  },
-  {
-    "pokemonId": "PIKACHU",
-    "name": "Pikachu Star",
-    "dexNumber": 25,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/25.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/25.png",
-    "slug": "pikachu-pop-star",
-    "types": [
-      "Électrik"
-    ],
-    "stats": {
-      "baseStamina": 111,
-      "baseAttack": 112,
-      "baseDefense": 96
-    },
-    "quickMoves": {
-      "THUNDER_SHOCK_FAST": {
-        "id": "V0205_MOVE_THUNDER_SHOCK_FAST",
-        "movementId": "THUNDER_SHOCK_FAST",
-        "pokemonType": "Électrik",
-        "power": 4,
-        "durationMs": 500,
-        "energyDelta": 7,
-        "vfxName": "thunder_shock_fast",
-        "names": {
-          "fr": "Éclair"
-        }
-      },
-      "CHARM_FAST": {
-        "id": "V0320_MOVE_CHARM_FAST",
-        "movementId": "CHARM_FAST",
-        "pokemonType": "Fée",
-        "power": 20,
-        "durationMs": 1500,
-        "energyDelta": 11,
-        "vfxName": "charm_fast",
-        "names": {
-          "fr": "Charme"
-        }
-      }
-    },
-    "dynamaxMove": [
-      {
-        "id": "VN_BM_021",
-        "movementId": "VN_BM_021",
-        "pokemonType": "Électrik",
-        "powerLevels": [
-          350,
-          400,
-          450,
-          550
-        ],
-        "vfxName": "gmax_voltcrash",
-        "names": {
-          "fr": "Gmax Voltcrash"
-        }
-      }
-    ],
-    "familyId": "Pikachu",
-    "form": "PIKACHU_POP_STAR",
-    "isReleased": true
-  },
-  {
-    "pokemonId": "PIKACHU",
-    "name": "Pikachu Rockeur",
-    "dexNumber": 25,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/25.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/25.png",
-    "slug": "pikachu-rock-star",
-    "types": [
-      "Électrik"
-    ],
-    "stats": {
-      "baseStamina": 111,
-      "baseAttack": 112,
-      "baseDefense": 96
-    },
-    "quickMoves": {
-      "THUNDER_SHOCK_FAST": {
-        "id": "V0205_MOVE_THUNDER_SHOCK_FAST",
-        "movementId": "THUNDER_SHOCK_FAST",
-        "pokemonType": "Électrik",
-        "power": 4,
-        "durationMs": 500,
-        "energyDelta": 7,
-        "vfxName": "thunder_shock_fast",
-        "names": {
-          "fr": "Éclair"
-        }
-      },
-      "CHARM_FAST": {
-        "id": "V0320_MOVE_CHARM_FAST",
-        "movementId": "CHARM_FAST",
-        "pokemonType": "Fée",
-        "power": 20,
-        "durationMs": 1500,
-        "energyDelta": 11,
-        "vfxName": "charm_fast",
-        "names": {
-          "fr": "Charme"
-        }
-      }
-    },
-    "dynamaxMove": [
-      {
-        "id": "VN_BM_021",
-        "movementId": "VN_BM_021",
-        "pokemonType": "Électrik",
-        "powerLevels": [
-          350,
-          400,
-          450,
-          550
-        ],
-        "vfxName": "gmax_voltcrash",
-        "names": {
-          "fr": "Gmax Voltcrash"
-        }
-      }
-    ],
-    "familyId": "Pikachu",
-    "form": "PIKACHU_ROCK_STAR",
-    "isReleased": true
-  },
-  {
-    "pokemonId": "PIKACHU",
-    "name": "Pikachu",
-    "dexNumber": 25,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/25.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/25.png",
-    "slug": "pikachu-vs-2019",
-    "types": [
-      "Électrik"
-    ],
-    "stats": {
-      "baseStamina": 111,
-      "baseAttack": 112,
-      "baseDefense": 96
-    },
-    "quickMoves": {
-      "THUNDER_SHOCK_FAST": {
-        "id": "V0205_MOVE_THUNDER_SHOCK_FAST",
-        "movementId": "THUNDER_SHOCK_FAST",
-        "pokemonType": "Électrik",
-        "power": 4,
-        "durationMs": 500,
-        "energyDelta": 7,
-        "vfxName": "thunder_shock_fast",
-        "names": {
-          "fr": "Éclair"
-        }
-      },
-      "CHARM_FAST": {
-        "id": "V0320_MOVE_CHARM_FAST",
-        "movementId": "CHARM_FAST",
-        "pokemonType": "Fée",
-        "power": 20,
-        "durationMs": 1500,
-        "energyDelta": 11,
-        "vfxName": "charm_fast",
-        "names": {
-          "fr": "Charme"
-        }
-      }
-    },
-    "dynamaxMove": [
-      {
-        "id": "VN_BM_021",
-        "movementId": "VN_BM_021",
-        "pokemonType": "Électrik",
-        "powerLevels": [
-          350,
-          400,
-          450,
-          550
-        ],
-        "vfxName": "gmax_voltcrash",
-        "names": {
-          "fr": "Gmax Voltcrash"
-        }
-      }
-    ],
-    "familyId": "Pikachu",
-    "form": "PIKACHU_VS_2019",
     "isReleased": true
   },
   {
@@ -9544,6 +8750,8 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Miaouss",
     "form": "base",
     "isReleased": true
@@ -9618,6 +8826,8 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Machoc",
     "form": "base",
     "isReleased": true
@@ -9705,6 +8915,8 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Fantominus",
     "form": "base",
     "isReleased": true
@@ -9779,6 +8991,8 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Krabby",
     "form": "base",
     "isReleased": true
@@ -9866,6 +9080,8 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Lokhlass",
     "form": "base",
     "isReleased": true
@@ -9952,6 +9168,8 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Ronflex",
     "form": "base",
     "isReleased": true
@@ -10014,6 +9232,8 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Miamiasme",
     "form": "base",
     "isReleased": true
@@ -10076,6 +9296,8 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Ouistempo",
     "form": "base",
     "isReleased": true
@@ -10138,6 +9360,8 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Flambino",
     "form": "base",
     "isReleased": true
@@ -10200,6 +9424,8 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Larméléon",
     "form": "base",
     "isReleased": true
@@ -10275,6 +9501,8 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Toxizap",
     "form": "TOXTRICITY_AMPED",
     "isReleased": true
@@ -10350,6 +9578,8 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Grimalin",
     "form": "base",
     "isReleased": true
@@ -10413,6 +9643,8 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Duralugon",
     "form": "base",
     "isReleased": true
@@ -10476,6 +9708,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Zacian",
     "form": "ZACIAN_CROWNED",
     "isReleased": true
@@ -10539,6 +9773,8 @@
         }
       }
     ],
+    "isGigamax": false,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Zamazenta",
     "form": "ZAMAZENTA_CROWNED",
     "isReleased": true
@@ -10602,6 +9838,8 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Éthernatos",
     "form": "base",
     "isReleased": true
@@ -10652,6 +9890,8 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Meltan",
     "form": "base",
     "isReleased": false
@@ -10727,6 +9967,8 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Minisange",
     "form": "base",
     "isReleased": false
@@ -10802,6 +10044,8 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Larvadar",
     "form": "base",
     "isReleased": false
@@ -10865,6 +10109,8 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Khélocrok",
     "form": "base",
     "isReleased": false
@@ -10928,6 +10174,8 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Charbi",
     "form": "base",
     "isReleased": false
@@ -10991,6 +10239,8 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Verpom",
     "form": "base",
     "isReleased": false
@@ -11054,6 +10304,8 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Verpom",
     "form": "base",
     "isReleased": false
@@ -11116,6 +10368,8 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Dunaja",
     "form": "base",
     "isReleased": false
@@ -11179,6 +10433,8 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Grillepattes",
     "form": "base",
     "isReleased": false
@@ -11254,6 +10510,8 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Bibichut",
     "form": "base",
     "isReleased": false
@@ -11316,6 +10574,8 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Crèmy",
     "form": "base",
     "isReleased": false
@@ -11378,6 +10638,8 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Charibari",
     "form": "base",
     "isReleased": false
@@ -11453,6 +10715,8 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Wushours",
     "form": "URSHIFU_SINGLE_STRIKE",
     "isReleased": false
@@ -11528,6 +10792,8 @@
         }
       }
     ],
+    "isGigamax": true,
+    "hasOnlyPokemonBasedMoves": true,
     "familyId": "Wushours",
     "form": "URSHIFU_RAPID_STRIKE",
     "isReleased": false

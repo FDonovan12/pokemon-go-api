@@ -501,19 +501,21 @@ export interface PokemonCpMultiplier {
 }
 
 export interface Dynamax {
-    pokemonId:   string;
-    name:        string;
-    dexNumber:   number;
-    image:       string;
-    imageShiny:  string;
-    slug:        string;
-    types:       PokemonTypeElement[];
-    stats:       Stats;
-    quickMoves:  { [key: string]: AcidSpray };
-    dynamaxMove: VnBm001[];
-    familyId:    string;
-    form:        string;
-    isReleased?: boolean;
+    pokemonId:                string;
+    name:                     string;
+    dexNumber:                number;
+    image:                    string;
+    imageShiny:               string;
+    slug:                     string;
+    types:                    PokemonTypeElement[];
+    stats:                    Stats;
+    quickMoves:               { [key: string]: AcidSpray };
+    dynamaxMove:              VnBm001[];
+    isGigamax:                boolean;
+    hasOnlyPokemonBasedMoves: boolean;
+    familyId:                 string;
+    form:                     Form;
+    isReleased?:              boolean;
 }
 
 export interface VnBm001 {
@@ -523,6 +525,17 @@ export interface VnBm001 {
     powerLevels: number[];
     vfxName:     string;
     names:       Names;
+}
+
+export enum Form {
+    Base = "base",
+    MeowsticFemale = "MEOWSTIC_FEMALE",
+    SandslashAlola = "SANDSLASH_ALOLA",
+    ToxtricityAmped = "TOXTRICITY_AMPED",
+    UrshifuRapidStrike = "URSHIFU_RAPID_STRIKE",
+    UrshifuSingleStrike = "URSHIFU_SINGLE_STRIKE",
+    ZacianCrowned = "ZACIAN_CROWNED",
+    ZamazentaCrowned = "ZAMAZENTA_CROWNED",
 }
 
 export interface Stats {
