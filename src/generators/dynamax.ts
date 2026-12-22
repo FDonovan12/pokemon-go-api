@@ -169,6 +169,7 @@ export default class PokemonSettingGenerator extends FileGenerator {
         // Dynamax : formes sans évolution
         const dynamax = Promise.all(
             idsWithBreadMode('BREAD_MODE')
+                .filter((pokemon) => pokemon.uniqueId !== 'LAPRAS') // remove of LAPRAS become dynamax pokemon
                 .flatMap(resolveSettings)
                 .filter(isNotCostume)
                 .filter((pokemon) => pokemon.base.evolutionIds.length === 0)
