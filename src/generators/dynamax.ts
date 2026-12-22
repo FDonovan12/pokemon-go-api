@@ -23,6 +23,19 @@ const GIGAMAX_NOT_RELEASED = [
 const OTHER_FORM_IDS = ['zacian', 'zamazenta', 'eternatus'];
 
 type DynamaxMove = RaidMove['dynamaxMove'][string];
+
+// Les attaques Dynamax génériques par type ont un id <= 18 ; au-delà, elles sont propres au Pokémon
+const TYPE_MOVE_MAX_ID = 18;
+
+const isPokemonBasedMove = (move: DynamaxMove | undefined) =>
+    !!move && +move.movementId.split('_')[2] > TYPE_MOVE_MAX_ID;
+
+// `length > 0` : `every` renvoie true sur un tableau vide
+const hasOnlyPokemonBasedMoves = (moves: DynamaxMove[]) =>
+    moves.length > 0 && moves.every(isPokemonBasedMove);
+
+const isNotCostume = (pokemon: PokemonSetting) => !pokemon.base.isCostume;
+
 export default class PokemonSettingGenerator extends FileGenerator {
     getFileName(): string {
         return 'dynamax.json';
@@ -129,12 +142,11 @@ export default class PokemonSettingGenerator extends FileGenerator {
             (dynamaxMove[0]?.powerLevels?.[0] ?? NORMAL_MOVE_POWER) !== NORMAL_MOVE_POWER;
         const toOutput = async (
             pokemon: PokemonSetting,
-            dynamaxMove: DynamaxMove[],
+            dynamaxMoves: DynamaxMove[],
             isReleased?: boolean,
         ) => {
-            const imageId = isGigamaxMove(dynamaxMove)
-                ? await getIdGigamax(pokemon)
-                : pokemon.base.imageId;
+            const isGigamax = isGigamaxMove(dynamaxMoves);
+            const imageId = isGigamax ? await getIdGigamax(pokemon) : pokemon.base.imageId;
             return {
                 pokemonId: pokemon.base.pokemonId,
                 name: pokemon.base.name,
@@ -145,7 +157,9 @@ export default class PokemonSettingGenerator extends FileGenerator {
                 types: pokemon.base.types,
                 stats: pokemon.base.stats,
                 quickMoves: quickMoves(pokemon).toObject((move) => move.movementId),
-                dynamaxMove,
+                dynamaxMove: dynamaxMoves,
+                isGigamax,
+                hasOnlyPokemonBasedMoves: hasOnlyPokemonBasedMoves(dynamaxMoves),
                 familyId: pokemon.base.family,
                 form: pokemon.base.form,
                 ...(isReleased !== undefined && { isReleased }),
@@ -156,6 +170,7 @@ export default class PokemonSettingGenerator extends FileGenerator {
         const dynamax = Promise.all(
             idsWithBreadMode('BREAD_MODE')
                 .flatMap(resolveSettings)
+                .filter(isNotCostume)
                 .filter((pokemon) => pokemon.base.evolutionIds.length === 0)
                 .map((pokemon) => toOutput(pokemon, dynamaxMoveByType(pokemon))),
         );
@@ -166,6 +181,7 @@ export default class PokemonSettingGenerator extends FileGenerator {
         const gigamaxNotReleased = Promise.all(
             GIGAMAX_NOT_RELEASED.map((gigamax) => ({ uniqueId: gigamax, form: undefined }))
                 .flatMap(resolveSettings)
+                .filter(isNotCostume)
                 .map((pokemon) => toOutput(pokemon, dynamaxMoveByMapping(pokemon), false)),
         );
 
@@ -174,6 +190,7 @@ export default class PokemonSettingGenerator extends FileGenerator {
             gigamaxIds
                 .filter((pokemon) => pokemon.uniqueId !== 'URSHIFU') // TODO: retirer quand sorti
                 .flatMap(resolveSettings)
+                .filter(isNotCostume)
                 .concat(otherForms)
                 .map((pokemon) => toOutput(pokemon, dynamaxMoveByMapping(pokemon), true)),
         );
