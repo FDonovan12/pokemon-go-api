@@ -402,6 +402,10 @@ class PokemonSettingGeneratorService {
             if (templateId.includes('DIALGA')) pokemon.data.nonTmCinematicMoves = ['ROAR_OF_TIME'];
             if (templateId.includes('PALKIA')) pokemon.data.nonTmCinematicMoves = ['SPACIAL_REND'];
         }
+        if (formField.includes('KYUREM')) {
+            if (templateId.includes('BLACK')) pokemon.data.nonTmCinematicMoves = ['FREEZE_SHOCK'];
+            if (templateId.includes('WHITE')) pokemon.data.nonTmCinematicMoves = ['ICE_BURN'];
+        }
 
         if (formField.includes('NECROZMA_DUSK')) {
             pokemon.data.cinematicMoves = [
