@@ -4046,6 +4046,16 @@
     }
   },
   {
+    "templateId": "COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0362_POKEMON_GLALIE",
+    "data": {
+      "uniqueId": "TEMP_EVOLUTION_MEGA_V0362_POKEMON_GLALIE",
+      "type": "POKEMON_TYPE_ICE",
+      "power": 80,
+      "vfxName": "ice_beam",
+      "energyDelta": -50
+    }
+  },
+  {
     "templateId": "COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0398_POKEMON_STARAPTOR",
     "data": {
       "uniqueId": "TEMP_EVOLUTION_MEGA_V0398_POKEMON_STARAPTOR",

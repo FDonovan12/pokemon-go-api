@@ -102,6 +102,7 @@ export enum TypeElement {
     Candy = "CANDY",
     Experience = "EXPERIENCE",
     Item = "ITEM",
+    MegaResource = "MEGA_RESOURCE",
     PlayerAttribute = "PLAYER_ATTRIBUTE",
     PokemonEncounter = "POKEMON_ENCOUNTER",
     Stardust = "STARDUST",
@@ -378,16 +379,16 @@ export interface LevelUpRewardData {
     level:                       number;
     items:                       string[];
     itemsCount:                  number[];
-    featuresUnlocked?:           UniqueId[];
+    featuresUnlocked?:           BadgeTypeElement[];
     clientOverrideDisplayOrder?: boolean;
     itemsUnlocked?:              string[];
-    neutralAvatarItemTemplates?: NeutralAvatarItemTemplates;
+    neutralAvatarItemTemplates?: NeutralAvatarItemTemplate;
     isBackfill?:                 boolean;
 }
 
-export type UniqueId = number | string;
+export type BadgeTypeElement = number | string;
 
-export interface NeutralAvatarItemTemplates {
+export interface NeutralAvatarItemTemplate {
     itemTemplateId:    string;
     displayTemplateId: string;
 }
@@ -411,7 +412,7 @@ export interface BadgeSettings {
 }
 
 export interface BadgeSettingData {
-    badgeType:           string;
+    badgeType:           BadgeTypeElement;
     badgeRank:           number;
     targets:             number[];
     eventBadge?:         boolean;
@@ -1153,7 +1154,7 @@ export interface CombatSettingData {
     shadowPokemonAttackBonusMultiplier:      number;
     shadowPokemonDefenseBonusMultiplier:     number;
     purifiedPokemonAttackMultiplierVsShadow: number;
-    combatExperiment:                        UniqueId[];
+    combatExperiment:                        BadgeTypeElement[];
     showQuickSwapButtonsDuringCountdown:     boolean;
     clockSyncSettings:                       ClockSyncSettings;
     combatFeatureFlags:                      CombatFeatureFlags;
@@ -1187,7 +1188,7 @@ export interface CombatMove {
 }
 
 export interface CombatMoveData {
-    uniqueId:       UniqueId;
+    uniqueId:       BadgeTypeElement;
     type:           TemplateIdElement;
     power?:         number;
     vfxName:        string;
@@ -1321,8 +1322,8 @@ export interface DeepLinkingSettings {
 export interface DeepLinkingSettingData {
     minPlayerLevelForExternalLink:     number;
     minPlayerLevelForNotificationLink: number;
-    actionsThatIgnoreMinLevel:         UniqueId[];
-    actionsThatExecuteBeforeMapLoads:  UniqueId[];
+    actionsThatIgnoreMinLevel:         BadgeTypeElement[];
+    actionsThatExecuteBeforeMapLoads:  BadgeTypeElement[];
     iosActionButtonEnabled:            boolean;
 }
 
@@ -1421,7 +1422,7 @@ export interface EventPassDisplaySettings {
     premiumRewardBannerBottom:         string;
     premiumRewardBannerImageUrl:       string;
     premiumRewardsDescription:         string;
-    todayViewSection:                  string;
+    todayViewSection?:                 string;
     sectionDisplayPriority:            number;
 }
 
@@ -1486,17 +1487,20 @@ export enum IconType {
     Gift = "GIFT",
     Incense = "INCENSE",
     Raid = "RAID",
+    RaidPass = "RAID_PASS",
 }
 
 export interface PurpleReward {
-    type:              TypeElement;
-    pokemonEncounter?: RewardPokemonEncounter;
-    exp?:              number;
-    stardust?:         number;
-    item?:             RewardDatumItem;
-    candy?:            Candy;
-    xlCandy?:          Candy;
-    playerAttribute?:  PlayerAttribute;
+    type:                       TypeElement;
+    pokemonEncounter?:          RewardPokemonEncounter;
+    exp?:                       number;
+    stardust?:                  number;
+    item?:                      RewardDatumItem;
+    candy?:                     Candy;
+    xlCandy?:                   Candy;
+    playerAttribute?:           PlayerAttribute;
+    neutralAvatarItemTemplate?: NeutralAvatarItemTemplate;
+    megaResource?:              Candy;
 }
 
 export interface Candy {
@@ -1507,6 +1511,7 @@ export interface Candy {
 export interface PlayerAttribute {
     key:          string;
     durationMins: number;
+    value?:       string;
 }
 
 export interface RewardPokemonEncounter {
@@ -1519,6 +1524,7 @@ export interface RewardPokemonEncounter {
 export interface PurplePokemonDisplay {
     form:           string;
     breadModeEnum?: BreadMode;
+    costume?:       string;
 }
 
 export interface StatsLimitsOverride {
@@ -1878,10 +1884,10 @@ export interface IconReward {
     pokemonEncounter?:          IconRewardPokemonEncounter;
     item?:                      RewardDatumItem;
     candy?:                     Candy;
-    neutralAvatarItemTemplate?: NeutralAvatarItemTemplate;
+    neutralAvatarItemTemplate?: IconRewardNeutralAvatarItemTemplate;
 }
 
-export interface NeutralAvatarItemTemplate {
+export interface IconRewardNeutralAvatarItemTemplate {
     displayTemplateId: string;
 }
 
@@ -2198,7 +2204,7 @@ export interface IrisSocialUxFunnelSettingData {
 
 export interface EventStep {
     stepNumber: number;
-    event:      UniqueId;
+    event:      BadgeTypeElement;
 }
 
 export interface CodeGateProto {
@@ -2477,6 +2483,7 @@ export interface MapDisplaySettings {
 
 export interface MapDisplaySettingData {
     showEnhancedSky: boolean;
+    eventThemeName:  string;
 }
 
 export interface MapObjectsInteractionRangeSettings {
@@ -2615,7 +2622,7 @@ export interface MpSettingData {
 
 export interface BattleMpCostPerTier {
     breadBattleCatchMpCost:       number;
-    battleLevel:                  UniqueId;
+    battleLevel:                  BadgeTypeElement;
     breadBattleRemoteCatchMpCost: number;
 }
 
@@ -2741,7 +2748,7 @@ export interface NonCombatMoveSettingData {
     cost:                        Cost;
     bonusEffect:                 BonusEffect;
     durationMs:                  string;
-    bonusType:                   UniqueId;
+    bonusType:                   BadgeTypeElement;
     enableMultiUse:              boolean;
     extraDurationMs?:            string;
     enableNonCombatMove:         boolean;
@@ -3095,7 +3102,7 @@ export interface PokedexCategoriesSettingData {
 }
 
 export interface PokedexCategorySettingsInOrder {
-    pokedexCategory: UniqueId;
+    pokedexCategory: BadgeTypeElement;
     milestoneGoal:   number;
     visuallyHidden?: boolean;
 }
@@ -3427,7 +3434,7 @@ export interface ReferralSettingData {
 }
 
 export interface RecentFeature {
-    iconType:    UniqueId;
+    iconType:    BadgeTypeElement;
     featureName: string;
     description: string;
 }
@@ -3956,7 +3963,7 @@ export interface TutorialSettingData {
 }
 
 export interface TutorialItemReward {
-    tutorial: UniqueId;
+    tutorial: BadgeTypeElement;
     item?:    ItemElement[];
 }
 
@@ -4292,7 +4299,7 @@ export interface MoveSettings {
 }
 
 export interface MoveSettingData {
-    movementId:           UniqueId;
+    movementId:           BadgeTypeElement;
     animationId:          number;
     pokemonType:          TemplateIdElement;
     power?:               number;
@@ -4361,6 +4368,8 @@ export interface VistaGeneralSettingData {
     isVistaEncounterEnabled: boolean;
     isVistaMapEnabled:       boolean;
     isVistaSpawnsEnabled:    boolean;
+    themeOverride:           string;
+    environmentSeason:       string;
 }
 
 export interface BattleAnimationSettings {

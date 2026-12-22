@@ -98498,7 +98498,8 @@
             -250,
             0,
             2000
-          ]
+          ],
+          "specialMove": "TEMP_EVOLUTION_MEGA_V0362_POKEMON_GLALIE"
         }
       ],
       "buddyWalkedMegaEnergyAwards": [
@@ -98648,7 +98649,8 @@
             -250,
             0,
             2000
-          ]
+          ],
+          "specialMove": "TEMP_EVOLUTION_MEGA_V0362_POKEMON_GLALIE"
         }
       ],
       "buddyWalkedMegaEnergyAwards": [
@@ -194851,15 +194853,32 @@
         "baseDefense": 198
       },
       "quickMoves": [
-        "TACKLE_FAST",
+        "SHADOW_CLAW_FAST",
+        "BITE_FAST",
+        "AIR_SLASH_FAST",
+        "SNARL_FAST",
+        "ICE_FANG_FAST",
+        "THUNDER_FANG_FAST",
+        "FIRE_FANG_FAST",
         "TAKE_DOWN_FAST",
-        "BITE_FAST"
+        "METAL_SOUND_FAST"
       ],
       "cinematicMoves": [
-        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
         "IRON_HEAD",
+        "X_SCISSOR",
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "CRUNCH",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "MULTI_ATTACK_NORMAL"
       ],
       "pokemonClass": "POKEMON_CLASS_LEGENDARY",
       "pokedexHeightM": 2.3,
@@ -195243,15 +195262,32 @@
         "baseDefense": 198
       },
       "quickMoves": [
-        "TACKLE_FAST",
+        "SHADOW_CLAW_FAST",
+        "BITE_FAST",
+        "AIR_SLASH_FAST",
+        "SNARL_FAST",
+        "ICE_FANG_FAST",
+        "THUNDER_FANG_FAST",
+        "FIRE_FANG_FAST",
         "TAKE_DOWN_FAST",
-        "BITE_FAST"
+        "METAL_SOUND_FAST"
       ],
       "cinematicMoves": [
-        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
         "IRON_HEAD",
+        "X_SCISSOR",
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "CRUNCH",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "MULTI_ATTACK_BUG"
       ],
       "pokemonClass": "POKEMON_CLASS_LEGENDARY",
       "pokedexHeightM": 2.3,
@@ -195634,15 +195670,32 @@
         "baseDefense": 198
       },
       "quickMoves": [
-        "TACKLE_FAST",
+        "SHADOW_CLAW_FAST",
+        "BITE_FAST",
+        "AIR_SLASH_FAST",
+        "SNARL_FAST",
+        "ICE_FANG_FAST",
+        "THUNDER_FANG_FAST",
+        "FIRE_FANG_FAST",
         "TAKE_DOWN_FAST",
-        "BITE_FAST"
+        "METAL_SOUND_FAST"
       ],
       "cinematicMoves": [
-        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
         "IRON_HEAD",
+        "X_SCISSOR",
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "CRUNCH",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "MULTI_ATTACK_DARK"
       ],
       "pokemonClass": "POKEMON_CLASS_LEGENDARY",
       "pokedexHeightM": 2.3,
@@ -196025,15 +196078,32 @@
         "baseDefense": 198
       },
       "quickMoves": [
-        "TACKLE_FAST",
+        "SHADOW_CLAW_FAST",
+        "BITE_FAST",
+        "AIR_SLASH_FAST",
+        "SNARL_FAST",
+        "ICE_FANG_FAST",
+        "THUNDER_FANG_FAST",
+        "FIRE_FANG_FAST",
         "TAKE_DOWN_FAST",
-        "BITE_FAST"
+        "METAL_SOUND_FAST"
       ],
       "cinematicMoves": [
-        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
         "IRON_HEAD",
+        "X_SCISSOR",
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "CRUNCH",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "MULTI_ATTACK_DRAGON"
       ],
       "pokemonClass": "POKEMON_CLASS_LEGENDARY",
       "pokedexHeightM": 2.3,
@@ -196416,15 +196486,32 @@
         "baseDefense": 198
       },
       "quickMoves": [
-        "TACKLE_FAST",
+        "SHADOW_CLAW_FAST",
+        "BITE_FAST",
+        "AIR_SLASH_FAST",
+        "SNARL_FAST",
+        "ICE_FANG_FAST",
+        "THUNDER_FANG_FAST",
+        "FIRE_FANG_FAST",
         "TAKE_DOWN_FAST",
-        "BITE_FAST"
+        "METAL_SOUND_FAST"
       ],
       "cinematicMoves": [
-        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
         "IRON_HEAD",
+        "X_SCISSOR",
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "CRUNCH",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "MULTI_ATTACK_ELECTRIC"
       ],
       "pokemonClass": "POKEMON_CLASS_LEGENDARY",
       "pokedexHeightM": 2.3,
@@ -196807,15 +196894,32 @@
         "baseDefense": 198
       },
       "quickMoves": [
-        "TACKLE_FAST",
+        "SHADOW_CLAW_FAST",
+        "BITE_FAST",
+        "AIR_SLASH_FAST",
+        "SNARL_FAST",
+        "ICE_FANG_FAST",
+        "THUNDER_FANG_FAST",
+        "FIRE_FANG_FAST",
         "TAKE_DOWN_FAST",
-        "BITE_FAST"
+        "METAL_SOUND_FAST"
       ],
       "cinematicMoves": [
-        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
         "IRON_HEAD",
+        "X_SCISSOR",
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "CRUNCH",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "MULTI_ATTACK_FAIRY"
       ],
       "pokemonClass": "POKEMON_CLASS_LEGENDARY",
       "pokedexHeightM": 2.3,
@@ -197198,15 +197302,32 @@
         "baseDefense": 198
       },
       "quickMoves": [
-        "TACKLE_FAST",
+        "SHADOW_CLAW_FAST",
+        "BITE_FAST",
+        "AIR_SLASH_FAST",
+        "SNARL_FAST",
+        "ICE_FANG_FAST",
+        "THUNDER_FANG_FAST",
+        "FIRE_FANG_FAST",
         "TAKE_DOWN_FAST",
-        "BITE_FAST"
+        "METAL_SOUND_FAST"
       ],
       "cinematicMoves": [
-        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
         "IRON_HEAD",
+        "X_SCISSOR",
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "CRUNCH",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "MULTI_ATTACK_FIGHTING"
       ],
       "pokemonClass": "POKEMON_CLASS_LEGENDARY",
       "pokedexHeightM": 2.3,
@@ -197589,15 +197710,32 @@
         "baseDefense": 198
       },
       "quickMoves": [
-        "TACKLE_FAST",
+        "SHADOW_CLAW_FAST",
+        "BITE_FAST",
+        "AIR_SLASH_FAST",
+        "SNARL_FAST",
+        "ICE_FANG_FAST",
+        "THUNDER_FANG_FAST",
+        "FIRE_FANG_FAST",
         "TAKE_DOWN_FAST",
-        "BITE_FAST"
+        "METAL_SOUND_FAST"
       ],
       "cinematicMoves": [
-        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
         "IRON_HEAD",
+        "X_SCISSOR",
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "CRUNCH",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "MULTI_ATTACK_FIRE"
       ],
       "pokemonClass": "POKEMON_CLASS_LEGENDARY",
       "pokedexHeightM": 2.3,
@@ -197980,15 +198118,32 @@
         "baseDefense": 198
       },
       "quickMoves": [
-        "TACKLE_FAST",
+        "SHADOW_CLAW_FAST",
+        "BITE_FAST",
+        "AIR_SLASH_FAST",
+        "SNARL_FAST",
+        "ICE_FANG_FAST",
+        "THUNDER_FANG_FAST",
+        "FIRE_FANG_FAST",
         "TAKE_DOWN_FAST",
-        "BITE_FAST"
+        "METAL_SOUND_FAST"
       ],
       "cinematicMoves": [
-        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
         "IRON_HEAD",
+        "X_SCISSOR",
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "CRUNCH",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "MULTI_ATTACK_FLYING"
       ],
       "pokemonClass": "POKEMON_CLASS_LEGENDARY",
       "pokedexHeightM": 2.3,
@@ -198371,15 +198526,32 @@
         "baseDefense": 198
       },
       "quickMoves": [
-        "TACKLE_FAST",
+        "SHADOW_CLAW_FAST",
+        "BITE_FAST",
+        "AIR_SLASH_FAST",
+        "SNARL_FAST",
+        "ICE_FANG_FAST",
+        "THUNDER_FANG_FAST",
+        "FIRE_FANG_FAST",
         "TAKE_DOWN_FAST",
-        "BITE_FAST"
+        "METAL_SOUND_FAST"
       ],
       "cinematicMoves": [
-        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
         "IRON_HEAD",
+        "X_SCISSOR",
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "CRUNCH",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "MULTI_ATTACK_GHOST"
       ],
       "pokemonClass": "POKEMON_CLASS_LEGENDARY",
       "pokedexHeightM": 2.3,
@@ -198762,15 +198934,32 @@
         "baseDefense": 198
       },
       "quickMoves": [
-        "TACKLE_FAST",
+        "SHADOW_CLAW_FAST",
+        "BITE_FAST",
+        "AIR_SLASH_FAST",
+        "SNARL_FAST",
+        "ICE_FANG_FAST",
+        "THUNDER_FANG_FAST",
+        "FIRE_FANG_FAST",
         "TAKE_DOWN_FAST",
-        "BITE_FAST"
+        "METAL_SOUND_FAST"
       ],
       "cinematicMoves": [
-        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
         "IRON_HEAD",
+        "X_SCISSOR",
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "CRUNCH",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "MULTI_ATTACK_GRASS"
       ],
       "pokemonClass": "POKEMON_CLASS_LEGENDARY",
       "pokedexHeightM": 2.3,
@@ -199153,15 +199342,32 @@
         "baseDefense": 198
       },
       "quickMoves": [
-        "TACKLE_FAST",
+        "SHADOW_CLAW_FAST",
+        "BITE_FAST",
+        "AIR_SLASH_FAST",
+        "SNARL_FAST",
+        "ICE_FANG_FAST",
+        "THUNDER_FANG_FAST",
+        "FIRE_FANG_FAST",
         "TAKE_DOWN_FAST",
-        "BITE_FAST"
+        "METAL_SOUND_FAST"
       ],
       "cinematicMoves": [
-        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
         "IRON_HEAD",
+        "X_SCISSOR",
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "CRUNCH",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "MULTI_ATTACK_GROUND"
       ],
       "pokemonClass": "POKEMON_CLASS_LEGENDARY",
       "pokedexHeightM": 2.3,
@@ -199544,15 +199750,32 @@
         "baseDefense": 198
       },
       "quickMoves": [
-        "TACKLE_FAST",
+        "SHADOW_CLAW_FAST",
+        "BITE_FAST",
+        "AIR_SLASH_FAST",
+        "SNARL_FAST",
+        "ICE_FANG_FAST",
+        "THUNDER_FANG_FAST",
+        "FIRE_FANG_FAST",
         "TAKE_DOWN_FAST",
-        "BITE_FAST"
+        "METAL_SOUND_FAST"
       ],
       "cinematicMoves": [
-        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
         "IRON_HEAD",
+        "X_SCISSOR",
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "CRUNCH",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "MULTI_ATTACK_ICE"
       ],
       "pokemonClass": "POKEMON_CLASS_LEGENDARY",
       "pokedexHeightM": 2.3,
@@ -199935,15 +200158,32 @@
         "baseDefense": 198
       },
       "quickMoves": [
-        "TACKLE_FAST",
+        "SHADOW_CLAW_FAST",
+        "BITE_FAST",
+        "AIR_SLASH_FAST",
+        "SNARL_FAST",
+        "ICE_FANG_FAST",
+        "THUNDER_FANG_FAST",
+        "FIRE_FANG_FAST",
         "TAKE_DOWN_FAST",
-        "BITE_FAST"
+        "METAL_SOUND_FAST"
       ],
       "cinematicMoves": [
-        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
         "IRON_HEAD",
+        "X_SCISSOR",
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "CRUNCH",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "MULTI_ATTACK_NORMAL"
       ],
       "pokemonClass": "POKEMON_CLASS_LEGENDARY",
       "pokedexHeightM": 2.3,
@@ -200328,15 +200568,32 @@
         "baseDefense": 198
       },
       "quickMoves": [
-        "TACKLE_FAST",
+        "SHADOW_CLAW_FAST",
+        "BITE_FAST",
+        "AIR_SLASH_FAST",
+        "SNARL_FAST",
+        "ICE_FANG_FAST",
+        "THUNDER_FANG_FAST",
+        "FIRE_FANG_FAST",
         "TAKE_DOWN_FAST",
-        "BITE_FAST"
+        "METAL_SOUND_FAST"
       ],
       "cinematicMoves": [
-        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
         "IRON_HEAD",
+        "X_SCISSOR",
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "CRUNCH",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "MULTI_ATTACK_POISON"
       ],
       "pokemonClass": "POKEMON_CLASS_LEGENDARY",
       "pokedexHeightM": 2.3,
@@ -200719,15 +200976,32 @@
         "baseDefense": 198
       },
       "quickMoves": [
-        "TACKLE_FAST",
+        "SHADOW_CLAW_FAST",
+        "BITE_FAST",
+        "AIR_SLASH_FAST",
+        "SNARL_FAST",
+        "ICE_FANG_FAST",
+        "THUNDER_FANG_FAST",
+        "FIRE_FANG_FAST",
         "TAKE_DOWN_FAST",
-        "BITE_FAST"
+        "METAL_SOUND_FAST"
       ],
       "cinematicMoves": [
-        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
         "IRON_HEAD",
+        "X_SCISSOR",
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "CRUNCH",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "MULTI_ATTACK_PSYCHIC"
       ],
       "pokemonClass": "POKEMON_CLASS_LEGENDARY",
       "pokedexHeightM": 2.3,
@@ -201110,15 +201384,32 @@
         "baseDefense": 198
       },
       "quickMoves": [
-        "TACKLE_FAST",
+        "SHADOW_CLAW_FAST",
+        "BITE_FAST",
+        "AIR_SLASH_FAST",
+        "SNARL_FAST",
+        "ICE_FANG_FAST",
+        "THUNDER_FANG_FAST",
+        "FIRE_FANG_FAST",
         "TAKE_DOWN_FAST",
-        "BITE_FAST"
+        "METAL_SOUND_FAST"
       ],
       "cinematicMoves": [
-        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
         "IRON_HEAD",
+        "X_SCISSOR",
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "CRUNCH",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "MULTI_ATTACK_ROCK"
       ],
       "pokemonClass": "POKEMON_CLASS_LEGENDARY",
       "pokedexHeightM": 2.3,
@@ -201501,15 +201792,32 @@
         "baseDefense": 198
       },
       "quickMoves": [
-        "TACKLE_FAST",
+        "SHADOW_CLAW_FAST",
+        "BITE_FAST",
+        "AIR_SLASH_FAST",
+        "SNARL_FAST",
+        "ICE_FANG_FAST",
+        "THUNDER_FANG_FAST",
+        "FIRE_FANG_FAST",
         "TAKE_DOWN_FAST",
-        "BITE_FAST"
+        "METAL_SOUND_FAST"
       ],
       "cinematicMoves": [
-        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
         "IRON_HEAD",
+        "X_SCISSOR",
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "CRUNCH",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "MULTI_ATTACK_STEEL"
       ],
       "pokemonClass": "POKEMON_CLASS_LEGENDARY",
       "pokedexHeightM": 2.3,
@@ -201892,15 +202200,32 @@
         "baseDefense": 198
       },
       "quickMoves": [
-        "TACKLE_FAST",
+        "SHADOW_CLAW_FAST",
+        "BITE_FAST",
+        "AIR_SLASH_FAST",
+        "SNARL_FAST",
+        "ICE_FANG_FAST",
+        "THUNDER_FANG_FAST",
+        "FIRE_FANG_FAST",
         "TAKE_DOWN_FAST",
-        "BITE_FAST"
+        "METAL_SOUND_FAST"
       ],
       "cinematicMoves": [
-        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
         "IRON_HEAD",
+        "X_SCISSOR",
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "CRUNCH",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "MULTI_ATTACK_WATER"
       ],
       "pokemonClass": "POKEMON_CLASS_LEGENDARY",
       "pokedexHeightM": 2.3,

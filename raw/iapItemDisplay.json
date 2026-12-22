@@ -6514,21 +6514,6 @@
     }
   },
   {
-    "templateId": "bundle.armoredmewtwo.20261217.1",
-    "data": {
-      "sku": "pgorelease.bundle.armoredmewtwo.20261217.1",
-      "category": "IAP_CATEGORY_BUNDLE",
-      "sortOrder": 1,
-      "spriteId": "bundle.general.premiumbox.small.1",
-      "title": "raiding_box",
-      "skuEnableTime": "2026-12-02T00:00:00",
-      "skuDisableTime": "2026-12-20T17:00:00",
-      "skuEnableTimeUtcMs": "1796169600000",
-      "skuDisableTimeUtcMs": "1797786000000",
-      "useEnvironmentPrefix": true
-    }
-  },
-  {
     "templateId": "bundle.arraia2025.1",
     "data": {
       "sku": "bundle.arraia2025.1",
@@ -6710,6 +6695,21 @@
       "sale": true,
       "spriteId": "bundle.general.adventure.1",
       "title": "sticker_box"
+    }
+  },
+  {
+    "templateId": "bundle.chingling.20261222.1",
+    "data": {
+      "sku": "pgorelease.bundle.chingling.20261222.1",
+      "category": "IAP_CATEGORY_BUNDLE",
+      "sortOrder": 1,
+      "spriteId": "bundle.general.adventure.1",
+      "title": "hatch_box",
+      "skuEnableTime": "2026-12-02T00:00:00",
+      "skuDisableTime": "2026-12-28T20:00:00",
+      "skuEnableTimeUtcMs": "1796169600000",
+      "skuDisableTimeUtcMs": "1798488000000",
+      "useEnvironmentPrefix": true
     }
   },
   {
@@ -9177,6 +9177,21 @@
     }
   },
   {
+    "templateId": "bundle.winterholiday.20261222.1",
+    "data": {
+      "sku": "pgorelease.bundle.winterholiday.20261222.1",
+      "category": "IAP_CATEGORY_BUNDLE",
+      "sortOrder": 1,
+      "spriteId": "bundle.general2.large.1",
+      "title": "bundle.xmas.small.1_title",
+      "skuEnableTime": "2026-12-15T00:00:00",
+      "skuDisableTime": "2027-01-04T20:00:00",
+      "skuEnableTimeUtcMs": "1797292800000",
+      "skuDisableTimeUtcMs": "1799092800000",
+      "useEnvironmentPrefix": true
+    }
+  },
+  {
     "templateId": "bundle.winterholiday2023.1",
     "data": {
       "sku": "bundle.winterholiday2023.1",
@@ -9245,6 +9260,52 @@
     }
   },
   {
+    "templateId": "december3_2026_deluxe_event_pass_track_unlock",
+    "data": {
+      "sku": "pgorelease.december3_2026_deluxe_event_pass_track_unlock",
+      "sortOrder": 2,
+      "title": "live_ops_event_pass_winter_holiday_deluxe_track_title",
+      "description": "deluxe_event_pass_track_unlock_description",
+      "skuEnableTime": "2026-09-01T00:00:00",
+      "skuDisableTime": "2026-12-30T20:00:00",
+      "skuEnableTimeUtcMs": "1788220800000",
+      "skuDisableTimeUtcMs": "1798660800000",
+      "imageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F316946c0_PGO-MCS_Winter_Holiday_2026_TICKET_v2_1024x576.jpg",
+      "useEnvironmentPrefix": true
+    }
+  },
+  {
+    "templateId": "december3_2026_deluxe_event_pass_track_unlock_plus_points",
+    "data": {
+      "sku": "pgorelease.december3_2026_deluxe_event_pass_track_unlock_plus_points",
+      "sortOrder": 3,
+      "title": "live_ops_event_pass_winter_holiday_deluxe_plus_6_ranks_title",
+      "description": "event_pass_plus_points_6_ranks_description",
+      "skuEnableTime": "2026-09-01T00:00:00",
+      "skuDisableTime": "2026-12-30T20:00:00",
+      "skuEnableTimeUtcMs": "1788220800000",
+      "skuDisableTimeUtcMs": "1798660800000",
+      "imageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F316946c0_PGO-MCS_Winter_Holiday_2026_TICKET_v2_1024x576.jpg",
+      "useEnvironmentPrefix": true
+    }
+  },
+  {
+    "templateId": "december3_2026_deluxe_event_pass_track_unlock_redirect",
+    "data": {
+      "sku": "pgorelease.december3_2026_deluxe_event_pass_track_unlock_redirect",
+      "category": "IAP_CATEGORY_GLOBAL_EVENT_TICKET",
+      "sortOrder": 1,
+      "title": "live_ops_event_pass_winter_holiday_base_track_title",
+      "description": "deluxe_event_pass_track_unlock_description",
+      "skuEnableTime": "2026-09-01T00:00:00",
+      "skuDisableTime": "2026-12-30T20:00:00",
+      "skuEnableTimeUtcMs": "1788220800000",
+      "skuDisableTimeUtcMs": "1798660800000",
+      "imageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F316946c0_PGO-MCS_Winter_Holiday_2026_TICKET_v2_1024x576.jpg",
+      "useEnvironmentPrefix": true
+    }
+  },
+  {
     "templateId": "diademuertos",
     "data": {
       "sku": "diademuertos",
@@ -9260,14 +9321,16 @@
       "sku": "pgorelease.general1.ticket.5",
       "category": "IAP_CATEGORY_GLOBAL_EVENT_TICKET",
       "sortOrder": 2,
-      "spriteId": "general2.ticket.9",
-      "title": "general1.ticket.5_ArmoredMewtwoRaidDay",
-      "description": "item_event_ticket_gray_desc_ArmoredMewtwoRaidDay",
+      "hidden": true,
+      "spriteId": "general1.ticket.5",
+      "title": "general1.ticket.5.ENTEI_SHADOW_RAID_DAY",
       "skuEnableTime": "2019-03-14T08:00:00",
-      "skuDisableTime": "2026-12-19T23:59:00",
+      "skuDisableTime": "2026-05-02T17:00:00",
       "skuEnableTimeUtcMs": "1552550400000",
-      "skuDisableTimeUtcMs": "1797724740000",
-      "imageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fa4370ef9_PGO-MCS_Armored-Mewtwo-Clones_v3-1024x576.jpg",
+      "skuDisableTimeUtcMs": "1777741200000",
+      "imageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fpgo-entei-shadow-raid-day-2026-nologo.jpg",
+      "webstoreSkuId": "web-shadow-entei-raid-box-ultra",
+      "webstoreSkuPriceE6": 4990000,
       "useEnvironmentPrefix": true
     }
   },

@@ -3631,6 +3631,32 @@
     }
   },
   {
+    "templateId": "MEGA_EVOLUTION_LEVEL_4_V0362_POKEMON_GLALIE",
+    "data": {
+      "level": 4,
+      "pokemonId": "GLALIE",
+      "progression": {
+        "pointsRequired": 30,
+        "pointsLimitPerPeriod": 40,
+        "pointsPerMegaEvoAction": 1
+      },
+      "cooldown": {
+        "durationMs": "86400000",
+        "bypassCostInitial": 10,
+        "bypassCostRoundingValue": 1
+      },
+      "effects": {
+        "differentTypeAttackBoost": 1.1,
+        "sameTypeAttackBoost": 1.3,
+        "sameTypeExtraCatchCandy": 3,
+        "sameTypeExtraCatchXp": 200,
+        "sameTypeExtraCatchCandyXlChance": 0.3,
+        "selfCpBoostAdditionalLevel": 4
+      },
+      "megaEnergyCostToUnlock": 5000
+    }
+  },
+  {
     "templateId": "MEGA_EVOLUTION_LEVEL_4_V0398_POKEMON_STARAPTOR",
     "data": {
       "level": 4,

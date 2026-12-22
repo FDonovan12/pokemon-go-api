@@ -2992,6 +2992,13 @@
     }
   },
   {
+    "templateId": "N_DISPLAY_n_hat_nflhelmet-indianapoliscolts",
+    "data": {
+      "iconAddress": "n_hat_nflhelmet-indianapoliscolts_icon",
+      "displayStringId": "avatar_hat_nflhelmet-indianapoliscolts"
+    }
+  },
+  {
     "templateId": "N_DISPLAY_n_hat_nihilegoitems_0",
     "data": {
       "iconAddress": "n_hat_nihilegoitems_0_icon",
@@ -5271,6 +5278,13 @@
     "data": {
       "iconAddress": "n_pose_fashionweek2025_icon",
       "displayStringId": "avatar_pose_runway"
+    }
+  },
+  {
+    "templateId": "N_DISPLAY_n_pose_fishing",
+    "data": {
+      "iconAddress": "n_pose_fishing_icon",
+      "displayStringId": "avatar_pose_fishing"
     }
   },
   {

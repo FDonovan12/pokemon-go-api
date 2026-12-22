@@ -66,5 +66,72 @@
       },
       "gracePeriodEndTime": "2027-01-07T10:00:00"
     }
+  },
+  {
+    "templateId": "EVENT_PASS_LIVE_OPS_2026_WINTER_HOLIDAYS",
+    "data": {
+      "prefix": "EVENT_PASS_LIVE_OPS_2026_WINTER_HOLIDAYS",
+      "pointsItemId": "ITEM_EVENT_PASS_POINT_LIVE_OPS_03",
+      "trackConditions": [
+        {
+          "track": "FREE",
+          "trackTitleKey": "live_ops_event_pass_winter_holiday_base_track_title"
+        },
+        {
+          "track": "PREMIUM",
+          "badge": "BADGE_EVENT_0264",
+          "trackTitleKey": "live_ops_event_pass_winter_holiday_deluxe_track_title"
+        }
+      ],
+      "expirationTime": "2026-12-28T20:00:00",
+      "maxTierLevel": 60,
+      "additionalBonusTiersLevel": 31,
+      "eventPassDisplaySettings": {
+        "bonusBoxes": [
+          {
+            "text": "quest_catch_pokemon_singular",
+            "iconType": "SPAWN_UNKNOWN",
+            "quantity": 5
+          },
+          {
+            "text": "quest_hatch_egg_singular",
+            "iconType": "EGG",
+            "quantity": 40
+          },
+          {
+            "text": "quest_win_raid_singular",
+            "iconType": "RAID",
+            "quantity": 100
+          }
+        ],
+        "eventPassTrackUpgradeDescriptions": [
+          {
+            "passTrackUpgradeHeaderDescription": "live_ops_event_pass_2026_winter_holidays_track_upgrade_header_description",
+            "eventPassTrackToUpgradeTo": "PREMIUM",
+            "trackUnlockSkuId": "pgorelease.december3_2026_deluxe_event_pass_track_unlock",
+            "trackUnlockPlusPointsSkuId": "pgorelease.december3_2026_deluxe_event_pass_track_unlock_plus_points",
+            "eventDurationKey": "live_ops_event_pass_2026_winter_holidays_event_duration",
+            "upgradeDescriptionKey": "live_ops_event_pass_2026_winter_holidays_upgrade_description",
+            "ranksToHighlightRewards": [
+              6,
+              15,
+              30
+            ],
+            "detailsLinkKey": "live_ops_event_pass_2026_winter_holidays_details_link",
+            "trackUnlockImageUrl": "https://storage.googleapis.com/prod-public-images/ic_eventpass_deluxe.png",
+            "trackUnlockPlusPointsImageUrl": "https://storage.googleapis.com/prod-public-images/ic_eventpass_deluxe_plus.png"
+          }
+        ],
+        "eventPassTitleKey": "live_ops_event_pass_winter_holiday_base_track_title",
+        "headerIconUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Ff1297c70_PGO_S25_Logo_512x512.png",
+        "premiumRewardBannerTop": "event_pass_premium_reward_banner_top_text",
+        "premiumRewardBannerMiddle": "live_ops_event_pass_2026_winter_holidays_premium_banner_middle",
+        "premiumRewardBannerBottom": "live_ops_event_pass_2026_winter_holidays_premium_banner_bottom",
+        "premiumRewardBannerImageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Ff1297c70_PGO_S25_Logo_512x512.png",
+        "premiumRewardsDescription": "season_pass_premium_rewards_desc_monthly_no_disclaimer",
+        "sectionDisplayPriority": 50
+      },
+      "gracePeriodEndTime": "2026-12-30T20:00:00"
+    }
   }
 ]

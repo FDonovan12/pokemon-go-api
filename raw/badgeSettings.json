@@ -9352,6 +9352,20 @@
     }
   },
   {
+    "templateId": "BADGE_GO_TOUR_2027_GLOBAL_EVENT_PASS_DELUXE",
+    "data": {
+      "badgeType": 6449,
+      "badgeRank": 2,
+      "targets": [
+        100
+      ],
+      "eventBadge": true,
+      "eventBadgeSettings": {
+        "obEventBadgeSettingsNumber6": 1
+      }
+    }
+  },
+  {
     "templateId": "BADGE_GO_TOUR_2027_GLOBAL_MOON_VERSION",
     "data": {
       "badgeType": "BADGE_GO_TOUR_2027_GLOBAL_MOON_VERSION",
