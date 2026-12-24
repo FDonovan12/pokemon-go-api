@@ -9353,6 +9353,23 @@
     }
   },
   {
+    "templateId": "general2.ticket.2",
+    "data": {
+      "sku": "pgorelease.general2.ticket.2",
+      "category": "IAP_CATEGORY_GLOBAL_EVENT_TICKET",
+      "sortOrder": 2,
+      "spriteId": "general1.ticket.2",
+      "title": "chingling_hatch_day_ticket_title",
+      "description": "chingling_hatch_day_ticket_description",
+      "skuEnableTime": "2025-12-24T10:00:00",
+      "skuDisableTime": "2026-12-26T17:00:00",
+      "skuEnableTimeUtcMs": "1766570400000",
+      "skuDisableTimeUtcMs": "1798304400000",
+      "imageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F22d3d834_PGO-MCS_Chingling_Hatch_Day_v3_1024x576.jpg",
+      "useEnvironmentPrefix": true
+    }
+  },
+  {
     "templateId": "general2.ticket.3",
     "data": {
       "sku": "pgorelease.general2.ticket.3",

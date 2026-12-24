@@ -45,7 +45,8 @@
           "pokemonId": "TANDEMAUS",
           "pokemonDisplay": {
             "form": "TANDEMAUS_NORMAL"
-          }
+          },
+          "shinyProbability": 0.015625
         }
       },
       {
@@ -84,7 +85,8 @@
           "pokemonId": "TANDEMAUS",
           "pokemonDisplay": {
             "form": "TANDEMAUS_NORMAL"
-          }
+          },
+          "shinyProbability": 0.015625
         }
       },
       {
@@ -123,7 +125,8 @@
           "pokemonId": "TANDEMAUS",
           "pokemonDisplay": {
             "form": "TANDEMAUS_NORMAL"
-          }
+          },
+          "shinyProbability": 0.015625
         }
       },
       {
@@ -170,7 +173,8 @@
           "pokemonId": "TANDEMAUS",
           "pokemonDisplay": {
             "form": "TANDEMAUS_NORMAL"
-          }
+          },
+          "shinyProbability": 0.015625
         }
       },
       {
@@ -209,7 +213,8 @@
           "pokemonId": "TANDEMAUS",
           "pokemonDisplay": {
             "form": "TANDEMAUS_NORMAL"
-          }
+          },
+          "shinyProbability": 0.015625
         }
       },
       {
@@ -253,7 +258,8 @@
           "pokemonId": "TANDEMAUS",
           "pokemonDisplay": {
             "form": "TANDEMAUS_NORMAL"
-          }
+          },
+          "shinyProbability": 0.015625
         }
       },
       {
@@ -297,7 +303,8 @@
           "pokemonId": "TANDEMAUS",
           "pokemonDisplay": {
             "form": "TANDEMAUS_NORMAL"
-          }
+          },
+          "shinyProbability": 0.015625
         }
       },
       {

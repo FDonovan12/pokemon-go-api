@@ -327,7 +327,7 @@
       "ignoreInventorySpace": true,
       "itemCap": 999999,
       "eventPassPoint": {
-        "eventPassId": "EVENT_PASS_HALLOWEEN_2026_EVENT"
+        "eventPassId": "EVENT_PASS_LIVE_OPS_2027_GONE_FISHING"
       },
       "timePeriodCounters": {
         "playerActivity": {
@@ -2600,6 +2600,19 @@
         "displayV2Enabled": true,
         "backgroundImageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F70a95a27_PGO-MCS_Froslass_Super_Mega_Raid_Day_v3-1024x576.jpg",
         "textRewardsKey": "mega_froslass_raid_day_2027_ticket_rewards",
+        "iconRewards": [
+          {
+            "type": "ITEM",
+            "item": {
+              "item": "ITEM_FREE_RAID_TICKET",
+              "amount": 8
+            }
+          },
+          {
+            "type": "STARDUST",
+            "stardust": 5000
+          }
+        ],
         "detailsLinkKey": "details_link_key_mega_froslass_raid_day_2027Jan9",
         "clientEventStartTimeUtcMs": "1799503200000",
         "clientEventEndTimeUtcMs": "1799514000000"
@@ -3055,7 +3068,7 @@
       "eggIncubator": {
         "incubatorType": "INCUBATOR_DISTANCE",
         "uses": 3,
-        "distanceMultiplier": 1
+        "distanceMultiplier": 0.5
       }
     }
   },
@@ -3068,7 +3081,7 @@
       "dropTrainerLevel": 100,
       "eggIncubator": {
         "incubatorType": "INCUBATOR_DISTANCE",
-        "distanceMultiplier": 1
+        "distanceMultiplier": 0.5
       }
     }
   },
@@ -3097,7 +3110,7 @@
       "eggIncubator": {
         "incubatorType": "INCUBATOR_DISTANCE",
         "uses": 3,
-        "distanceMultiplier": 0.6666667
+        "distanceMultiplier": 0.33333334
       }
     }
   },
@@ -3110,7 +3123,7 @@
       "dropTrainerLevel": 100,
       "eggIncubator": {
         "incubatorType": "INCUBATOR_DISTANCE",
-        "distanceMultiplier": 1,
+        "distanceMultiplier": 0.5,
         "expiredIncubatorReplacement": {
           "incubatorReplacement": "ITEM_INCUBATOR_BASIC",
           "usesCountOverride": 1

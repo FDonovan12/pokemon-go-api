@@ -982,7 +982,6 @@ export interface CombatLeagueData {
     removeTempEvoSelfCpBoostAdditionalLevels?: boolean;
     unlockCondition?:                          UnlockCondition[];
     battlePartyCombatLeagueTemplateId?:        CombatLeagueTemplateId;
-    allowTempEvoCpDownscaling?:                boolean;
 }
 
 export enum BadgeType {
@@ -2426,8 +2425,9 @@ export interface QuestReward {
 }
 
 export interface PokemonEncounterClass {
-    pokemonId:      string;
-    pokemonDisplay: PokemonPokemonDisplay;
+    pokemonId:         string;
+    pokemonDisplay:    PokemonPokemonDisplay;
+    shinyProbability?: number;
 }
 
 export interface PokemonPokemonDisplay {
@@ -4504,7 +4504,7 @@ export interface FluffyAvailablePokemon {
     attackIvOverride:                IvOverride;
     defenseIvOverride:               IvOverride;
     staminaIvOverride:               IvOverride;
-    pokemon?:                        AvailablePokemonPokemon;
+    pokemon?:                        PokemonEncounterClass;
 }
 
 export interface IvOverride {
@@ -4517,16 +4517,15 @@ export interface Range {
 }
 
 export interface GuaranteedLimitedPokemonReward {
-    pokemon:                             PokemonEncounterClass;
+    pokemon:                             GuaranteedLimitedPokemonRewardPokemon;
     identifier:                          string;
     lifetimeMaxCount?:                   number;
     perCompetitiveCombatSeasonMaxCount?: number;
 }
 
-export interface AvailablePokemonPokemon {
-    pokemonId:         string;
-    pokemonDisplay:    PokemonPokemonDisplay;
-    shinyProbability?: number;
+export interface GuaranteedLimitedPokemonRewardPokemon {
+    pokemonId:      string;
+    pokemonDisplay: PokemonPokemonDisplay;
 }
 
 export interface VsSeekerScheduleSettings {

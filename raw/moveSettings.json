@@ -6320,6 +6320,7 @@
       "power": 75,
       "accuracyChance": 1,
       "staminaLossScalar": 0.01,
+      "trainerLevelMin": 1,
       "trainerLevelMax": 100,
       "vfxName": "bitter_blade",
       "durationMs": 2000,

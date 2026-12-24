@@ -884,8 +884,9 @@ export interface Item {
 }
 
 export interface PokemonEncounter {
-    pokemonId:      string;
-    pokemonDisplay: PokemonDisplay;
+    pokemonId:        string;
+    pokemonDisplay:   PokemonDisplay;
+    shinyProbability: number;
 }
 
 export interface PokemonDisplay {
