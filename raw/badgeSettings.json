@@ -9368,7 +9368,7 @@
   {
     "templateId": "BADGE_GO_TOUR_2027_GLOBAL_EVENT_PASS_DELUXE",
     "data": {
-      "badgeType": 6449,
+      "badgeType": "BADGE_GO_TOUR_2027_GLOBAL_EVENT_PASS_DELUXE",
       "badgeRank": 2,
       "targets": [
         100

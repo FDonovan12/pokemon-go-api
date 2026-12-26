@@ -379,14 +379,14 @@ export interface LevelUpRewardData {
     level:                       number;
     items:                       string[];
     itemsCount:                  number[];
-    featuresUnlocked?:           BadgeTypeElement[];
+    featuresUnlocked?:           BonusType[];
     clientOverrideDisplayOrder?: boolean;
     itemsUnlocked?:              string[];
     neutralAvatarItemTemplates?: NeutralAvatarItemTemplate;
     isBackfill?:                 boolean;
 }
 
-export type BadgeTypeElement = number | string;
+export type BonusType = number | string;
 
 export interface NeutralAvatarItemTemplate {
     itemTemplateId:    string;
@@ -412,7 +412,7 @@ export interface BadgeSettings {
 }
 
 export interface BadgeSettingData {
-    badgeType:           BadgeTypeElement;
+    badgeType:           string;
     badgeRank:           number;
     targets:             number[];
     eventBadge?:         boolean;
@@ -1153,7 +1153,7 @@ export interface CombatSettingData {
     shadowPokemonAttackBonusMultiplier:      number;
     shadowPokemonDefenseBonusMultiplier:     number;
     purifiedPokemonAttackMultiplierVsShadow: number;
-    combatExperiment:                        BadgeTypeElement[];
+    combatExperiment:                        BonusType[];
     showQuickSwapButtonsDuringCountdown:     boolean;
     clockSyncSettings:                       ClockSyncSettings;
     combatFeatureFlags:                      CombatFeatureFlags;
@@ -1187,7 +1187,7 @@ export interface CombatMove {
 }
 
 export interface CombatMoveData {
-    uniqueId:       BadgeTypeElement;
+    uniqueId:       string;
     type:           TemplateIdElement;
     power?:         number;
     vfxName:        string;
@@ -1321,8 +1321,8 @@ export interface DeepLinkingSettings {
 export interface DeepLinkingSettingData {
     minPlayerLevelForExternalLink:     number;
     minPlayerLevelForNotificationLink: number;
-    actionsThatIgnoreMinLevel:         BadgeTypeElement[];
-    actionsThatExecuteBeforeMapLoads:  BadgeTypeElement[];
+    actionsThatIgnoreMinLevel:         BonusType[];
+    actionsThatExecuteBeforeMapLoads:  BonusType[];
     iosActionButtonEnabled:            boolean;
 }
 
@@ -2203,7 +2203,7 @@ export interface IrisSocialUxFunnelSettingData {
 
 export interface EventStep {
     stepNumber: number;
-    event:      BadgeTypeElement;
+    event:      BonusType;
 }
 
 export interface CodeGateProto {
@@ -2622,7 +2622,7 @@ export interface MpSettingData {
 
 export interface BattleMpCostPerTier {
     breadBattleCatchMpCost:       number;
-    battleLevel:                  BadgeTypeElement;
+    battleLevel:                  BonusType;
     breadBattleRemoteCatchMpCost: number;
 }
 
@@ -2748,7 +2748,7 @@ export interface NonCombatMoveSettingData {
     cost:                        Cost;
     bonusEffect:                 BonusEffect;
     durationMs:                  string;
-    bonusType:                   BadgeTypeElement;
+    bonusType:                   BonusType;
     enableMultiUse:              boolean;
     extraDurationMs?:            string;
     enableNonCombatMove:         boolean;
@@ -3102,7 +3102,7 @@ export interface PokedexCategoriesSettingData {
 }
 
 export interface PokedexCategorySettingsInOrder {
-    pokedexCategory: BadgeTypeElement;
+    pokedexCategory: BonusType;
     milestoneGoal:   number;
     visuallyHidden?: boolean;
 }
@@ -3434,7 +3434,7 @@ export interface ReferralSettingData {
 }
 
 export interface RecentFeature {
-    iconType:    BadgeTypeElement;
+    iconType:    BonusType;
     featureName: string;
     description: string;
 }
@@ -3963,7 +3963,7 @@ export interface TutorialSettingData {
 }
 
 export interface TutorialItemReward {
-    tutorial: BadgeTypeElement;
+    tutorial: BonusType;
     item?:    ItemElement[];
 }
 
@@ -4299,7 +4299,7 @@ export interface MoveSettings {
 }
 
 export interface MoveSettingData {
-    movementId:           BadgeTypeElement;
+    movementId:           string;
     animationId:          number;
     pokemonType:          TemplateIdElement;
     power?:               number;

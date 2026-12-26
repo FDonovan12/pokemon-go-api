@@ -1,6 +1,4 @@
 export interface RaidMoveChargedMove {
-    "617":                                        The617;
-    "618":                                        The617;
     WRAP:                                         AcidSpray;
     HYPER_BEAM:                                   AcidSpray;
     DARK_PULSE:                                   AcidSpray;
@@ -267,6 +265,8 @@ export interface RaidMoveChargedMove {
     MULTI_ATTACK_DARK:                            AcidSpray;
     MULTI_ATTACK_FAIRY:                           AcidSpray;
     KOWTOW_CLEAVE:                                AcidSpray;
+    ARMOR_CANNON:                                 AcidSpray;
+    BITTER_BLADE:                                 AcidSpray;
     TEMP_EVOLUTION_MEGA_V0015_POKEMON_BEEDRILL:   AcidSpray;
     TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE:   AcidSpray;
     TEMP_EVOLUTION_MEGA_V0071_POKEMON_VICTREEBEL: AcidSpray;
@@ -292,9 +292,9 @@ export interface RaidMoveChargedMove {
     TEMP_EVOLUTION_MEGA_Y_V0150_POKEMON_MEWTWO:   AcidSpray;
 }
 
-export interface The617 {
+export interface AcidSpray {
     id:          string;
-    movementId:  number;
+    movementId:  string;
     pokemonType: PokemonTypeElement;
     power:       number;
     durationMs:  number;
@@ -326,17 +326,6 @@ export enum PokemonTypeElement {
     Ténèbres = "Ténèbres",
     Vol = "Vol",
     Électrik = "Électrik",
-}
-
-export interface AcidSpray {
-    id:          string;
-    movementId:  string;
-    pokemonType: PokemonTypeElement;
-    power:       number;
-    durationMs:  number;
-    energyDelta: number;
-    vfxName:     string;
-    names:       Names;
 }
 
 export interface PokemonCpMultiplier {
