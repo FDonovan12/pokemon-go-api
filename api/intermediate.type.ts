@@ -189,7 +189,7 @@ export interface DifferentSame {
     key:                 string;
     pokemonId:           PokemonId;
     dexNumber:           number;
-    name:                Family;
+    name:                string;
     names:               Names;
     speciesNames:        Names;
     formOrder:           number;
