@@ -504,7 +504,7 @@ export interface Dynamax {
     isGigamax:                boolean;
     hasOnlyPokemonBasedMoves: boolean;
     familyId:                 string;
-    form:                     Form;
+    form:                     string;
     isReleased?:              boolean;
 }
 
@@ -515,17 +515,6 @@ export interface VnBm001 {
     powerLevels: number[];
     vfxName:     string;
     names:       Names;
-}
-
-export enum Form {
-    Base = "base",
-    MeowsticFemale = "MEOWSTIC_FEMALE",
-    SandslashAlola = "SANDSLASH_ALOLA",
-    ToxtricityAmped = "TOXTRICITY_AMPED",
-    UrshifuRapidStrike = "URSHIFU_RAPID_STRIKE",
-    UrshifuSingleStrike = "URSHIFU_SINGLE_STRIKE",
-    ZacianCrowned = "ZACIAN_CROWNED",
-    ZamazentaCrowned = "ZAMAZENTA_CROWNED",
 }
 
 export interface Stats {
@@ -601,20 +590,26 @@ export interface RaidMoveDynamaxMove {
 
 export interface PokemonSetting {
     base:      BaseElement;
-    same:      BaseElement[];
+    same:      Same[];
     different: Different[];
 }
 
 export interface BaseElement {
     id:                  string;
+    key:                 string;
     pokemonId:           string;
     dexNumber:           number;
     name:                string;
+    names:               Names;
+    speciesNames:        Names;
+    formOrder:           number;
+    isBattleOnly:        boolean;
     generation:          number;
     slug:                string;
     imageId:             number;
     image:               string;
     imageShiny:          string;
+    hasOwnImage:         boolean;
     types:               PokemonTypeElement[];
     stats:               Stats;
     quickMoves:          string[];
@@ -629,11 +624,13 @@ export interface BaseElement {
     isMythical:          boolean;
     isUltraBeast:        boolean;
     form:                string;
+    isDefault:           boolean;
     isCostume:           boolean;
     encounter:           Encounter;
     mega?:               Mega[];
     parentPokemonId?:    string;
     tempEvoOverrides?:   SameTempEvoOverride[];
+    variantNames?:       Names;
 }
 
 export interface Encounter {
@@ -693,14 +690,21 @@ export interface Different {
 
 export interface PurpleBase {
     id:                  string;
+    key:                 string;
     pokemonId:           string;
     dexNumber:           number;
     name:                string;
+    names:               Names;
+    speciesNames:        Names;
+    variantNames?:       Names;
+    formOrder:           number;
+    isBattleOnly:        boolean;
     generation:          number;
     slug:                string;
-    imageId:             number;
+    imageId:             ImageId;
     image:               string;
     imageShiny:          string;
+    hasOwnImage:         boolean;
     types:               PokemonTypeElement[];
     stats:               Stats;
     quickMoves:          string[];
@@ -715,14 +719,55 @@ export interface PurpleBase {
     isMythical:          boolean;
     isUltraBeast:        boolean;
     form:                string;
+    isDefault:           boolean;
     isCostume:           boolean;
     encounter:           Encounter;
     parentPokemonId?:    string;
     tempEvoOverrides?:   PurpleTempEvoOverride[];
 }
 
+export type ImageId = number | string;
+
 export interface PurpleTempEvoOverride {
     raidBossDistanceOffset: number;
+}
+
+export interface Same {
+    id:                  string;
+    key:                 string;
+    pokemonId:           string;
+    dexNumber:           number;
+    name:                string;
+    names:               Names;
+    speciesNames:        Names;
+    formOrder:           number;
+    isBattleOnly:        boolean;
+    generation:          number;
+    slug:                string;
+    imageId:             ImageId;
+    image:               string;
+    imageShiny:          string;
+    hasOwnImage:         boolean;
+    types:               PokemonTypeElement[];
+    stats:               Stats;
+    quickMoves:          string[];
+    cinematicMoves:      string[];
+    eliteQuickMove:      string[];
+    eliteCinematicMove:  string[];
+    nonTmCinematicMoves: any[];
+    hasMega:             boolean;
+    evolutionIds:        EvolutionId[];
+    family:              string;
+    isLegendary:         boolean;
+    isMythical:          boolean;
+    isUltraBeast:        boolean;
+    form:                string;
+    isDefault:           boolean;
+    isCostume:           boolean;
+    encounter:           Encounter;
+    parentPokemonId?:    string;
+    tempEvoOverrides?:   SameTempEvoOverride[];
+    variantNames?:       Names;
 }
 
 export interface Pokestop {

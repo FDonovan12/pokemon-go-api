@@ -671,36 +671,6 @@
       }
     ]
   },
-  "pikachu-flying-01": {
-    "super": [
-      {
-        "attack": 15,
-        "defense": 15,
-        "stamina": 14,
-        "level": 50
-      },
-      {
-        "attack": 15,
-        "defense": 15,
-        "stamina": 15,
-        "level": 50
-      }
-    ],
-    "hyper": [
-      {
-        "attack": 15,
-        "defense": 15,
-        "stamina": 14,
-        "level": 50
-      },
-      {
-        "attack": 15,
-        "defense": 15,
-        "stamina": 15,
-        "level": 50
-      }
-    ]
-  },
   "pikachu-costume-2020": {
     "super": [
       {
@@ -732,6 +702,36 @@
     ]
   },
   "pikachu-phd": {
+    "super": [
+      {
+        "attack": 15,
+        "defense": 15,
+        "stamina": 14,
+        "level": 50
+      },
+      {
+        "attack": 15,
+        "defense": 15,
+        "stamina": 15,
+        "level": 50
+      }
+    ],
+    "hyper": [
+      {
+        "attack": 15,
+        "defense": 15,
+        "stamina": 14,
+        "level": 50
+      },
+      {
+        "attack": 15,
+        "defense": 15,
+        "stamina": 15,
+        "level": 50
+      }
+    ]
+  },
+  "pikachu-flying-01": {
     "super": [
       {
         "attack": 15,
@@ -821,7 +821,7 @@
       }
     ]
   },
-  "pikachu-vs-2019": {
+  "pikachu-rock-star": {
     "super": [
       {
         "attack": 15,
@@ -851,7 +851,7 @@
       }
     ]
   },
-  "pikachu-rock-star": {
+  "pikachu-vs-2019": {
     "super": [
       {
         "attack": 15,
@@ -1581,8 +1581,8 @@
     "super": [
       {
         "attack": 0,
-        "defense": 14,
-        "stamina": 15,
+        "defense": 15,
+        "stamina": 13,
         "level": 44
       }
     ],
@@ -5195,7 +5195,7 @@
       }
     ]
   },
-  "axoloto-paldea-winter-2026-01": {
+  "axoloto-paldea": {
     "super": [
       {
         "attack": 15,
@@ -8759,7 +8759,7 @@
       }
     ]
   },
-  "morpheo-sunny": {
+  "morpheo-rainy": {
     "super": [
       {
         "attack": 0,
@@ -8795,7 +8795,7 @@
       }
     ]
   },
-  "morpheo-rainy": {
+  "morpheo-sunny": {
     "super": [
       {
         "attack": 0,
@@ -9695,24 +9695,6 @@
       }
     ]
   },
-  "deoxys-speed": {
-    "super": [
-      {
-        "attack": 0,
-        "defense": 14,
-        "stamina": 14,
-        "level": 19.5
-      }
-    ],
-    "hyper": [
-      {
-        "attack": 1,
-        "defense": 14,
-        "stamina": 15,
-        "level": 34.5
-      }
-    ]
-  },
   "deoxys-attack": {
     "super": [
       {
@@ -9746,6 +9728,24 @@
         "defense": 13,
         "stamina": 15,
         "level": 49.5
+      }
+    ]
+  },
+  "deoxys-speed": {
+    "super": [
+      {
+        "attack": 0,
+        "defense": 14,
+        "stamina": 14,
+        "level": 19.5
+      }
+    ],
+    "hyper": [
+      {
+        "attack": 1,
+        "defense": 14,
+        "stamina": 15,
+        "level": 34.5
       }
     ]
   },
@@ -10266,36 +10266,6 @@
     ]
   },
   "cheniselle": {
-    "super": [
-      {
-        "attack": 0,
-        "defense": 15,
-        "stamina": 14,
-        "level": 35.5
-      },
-      {
-        "attack": 0,
-        "defense": 15,
-        "stamina": 15,
-        "level": 35.5
-      }
-    ],
-    "hyper": [
-      {
-        "attack": 15,
-        "defense": 15,
-        "stamina": 14,
-        "level": 50
-      },
-      {
-        "attack": 15,
-        "defense": 15,
-        "stamina": 15,
-        "level": 50
-      }
-    ]
-  },
-  "cheniselle-plant": {
     "super": [
       {
         "attack": 0,
@@ -11783,7 +11753,7 @@
       }
     ]
   },
-  "motisma-mow": {
+  "motisma-heat": {
     "super": [
       {
         "attack": 0,
@@ -11801,7 +11771,7 @@
       }
     ]
   },
-  "motisma-heat": {
+  "motisma-mow": {
     "super": [
       {
         "attack": 0,
@@ -12161,6 +12131,60 @@
       }
     ]
   },
+  "arceus-bug": {
+    "super": [
+      {
+        "attack": 0,
+        "defense": 15,
+        "stamina": 14,
+        "level": 14
+      }
+    ],
+    "hyper": [
+      {
+        "attack": 0,
+        "defense": 11,
+        "stamina": 15,
+        "level": 23.5
+      }
+    ]
+  },
+  "arceus-dark": {
+    "super": [
+      {
+        "attack": 0,
+        "defense": 15,
+        "stamina": 14,
+        "level": 14
+      }
+    ],
+    "hyper": [
+      {
+        "attack": 0,
+        "defense": 11,
+        "stamina": 15,
+        "level": 23.5
+      }
+    ]
+  },
+  "arceus-dragon": {
+    "super": [
+      {
+        "attack": 0,
+        "defense": 15,
+        "stamina": 14,
+        "level": 14
+      }
+    ],
+    "hyper": [
+      {
+        "attack": 0,
+        "defense": 11,
+        "stamina": 15,
+        "level": 23.5
+      }
+    ]
+  },
   "arceus-electric": {
     "super": [
       {
@@ -12197,43 +12221,7 @@
       }
     ]
   },
-  "arceus-dark": {
-    "super": [
-      {
-        "attack": 0,
-        "defense": 15,
-        "stamina": 14,
-        "level": 14
-      }
-    ],
-    "hyper": [
-      {
-        "attack": 0,
-        "defense": 11,
-        "stamina": 15,
-        "level": 23.5
-      }
-    ]
-  },
-  "arceus-bug": {
-    "super": [
-      {
-        "attack": 0,
-        "defense": 15,
-        "stamina": 14,
-        "level": 14
-      }
-    ],
-    "hyper": [
-      {
-        "attack": 0,
-        "defense": 11,
-        "stamina": 15,
-        "level": 23.5
-      }
-    ]
-  },
-  "arceus-dragon": {
+  "arceus-fighting": {
     "super": [
       {
         "attack": 0,
@@ -12287,61 +12275,7 @@
       }
     ]
   },
-  "arceus-poison": {
-    "super": [
-      {
-        "attack": 0,
-        "defense": 15,
-        "stamina": 14,
-        "level": 14
-      }
-    ],
-    "hyper": [
-      {
-        "attack": 0,
-        "defense": 11,
-        "stamina": 15,
-        "level": 23.5
-      }
-    ]
-  },
-  "arceus-ice": {
-    "super": [
-      {
-        "attack": 0,
-        "defense": 15,
-        "stamina": 14,
-        "level": 14
-      }
-    ],
-    "hyper": [
-      {
-        "attack": 0,
-        "defense": 11,
-        "stamina": 15,
-        "level": 23.5
-      }
-    ]
-  },
   "arceus-ghost": {
-    "super": [
-      {
-        "attack": 0,
-        "defense": 15,
-        "stamina": 14,
-        "level": 14
-      }
-    ],
-    "hyper": [
-      {
-        "attack": 0,
-        "defense": 11,
-        "stamina": 15,
-        "level": 23.5
-      }
-    ]
-  },
-  "arceus-steel": {
     "super": [
       {
         "attack": 0,
@@ -12377,7 +12311,7 @@
       }
     ]
   },
-  "arceus-psychic": {
+  "arceus-ground": {
     "super": [
       {
         "attack": 0,
@@ -12395,7 +12329,43 @@
       }
     ]
   },
-  "arceus-fighting": {
+  "arceus-ice": {
+    "super": [
+      {
+        "attack": 0,
+        "defense": 15,
+        "stamina": 14,
+        "level": 14
+      }
+    ],
+    "hyper": [
+      {
+        "attack": 0,
+        "defense": 11,
+        "stamina": 15,
+        "level": 23.5
+      }
+    ]
+  },
+  "arceus-poison": {
+    "super": [
+      {
+        "attack": 0,
+        "defense": 15,
+        "stamina": 14,
+        "level": 14
+      }
+    ],
+    "hyper": [
+      {
+        "attack": 0,
+        "defense": 11,
+        "stamina": 15,
+        "level": 23.5
+      }
+    ]
+  },
+  "arceus-psychic": {
     "super": [
       {
         "attack": 0,
@@ -12431,7 +12401,7 @@
       }
     ]
   },
-  "arceus-water": {
+  "arceus-steel": {
     "super": [
       {
         "attack": 0,
@@ -12449,7 +12419,7 @@
       }
     ]
   },
-  "arceus-ground": {
+  "arceus-water": {
     "super": [
       {
         "attack": 0,
@@ -13727,6 +13697,24 @@
       }
     ]
   },
+  "darumacho-galar-standard": {
+    "super": [
+      {
+        "attack": 0,
+        "defense": 15,
+        "stamina": 11,
+        "level": 18
+      }
+    ],
+    "hyper": [
+      {
+        "attack": 0,
+        "defense": 13,
+        "stamina": 15,
+        "level": 30
+      }
+    ]
+  },
   "darumacho-galar-zen": {
     "super": [
       {
@@ -13748,24 +13736,6 @@
         "defense": 15,
         "stamina": 14,
         "level": 23.5
-      }
-    ]
-  },
-  "darumacho-galar-standard": {
-    "super": [
-      {
-        "attack": 0,
-        "defense": 15,
-        "stamina": 11,
-        "level": 18
-      }
-    ],
-    "hyper": [
-      {
-        "attack": 0,
-        "defense": 13,
-        "stamina": 15,
-        "level": 30
       }
     ]
   },
@@ -15869,24 +15839,6 @@
       }
     ]
   },
-  "genesect-douse": {
-    "super": [
-      {
-        "attack": 2,
-        "defense": 15,
-        "stamina": 14,
-        "level": 16.5
-      }
-    ],
-    "hyper": [
-      {
-        "attack": 1,
-        "defense": 15,
-        "stamina": 15,
-        "level": 27.5
-      }
-    ]
-  },
   "genesect-burn": {
     "super": [
       {
@@ -15906,6 +15858,24 @@
     ]
   },
   "genesect-chill": {
+    "super": [
+      {
+        "attack": 2,
+        "defense": 15,
+        "stamina": 14,
+        "level": 16.5
+      }
+    ],
+    "hyper": [
+      {
+        "attack": 1,
+        "defense": 15,
+        "stamina": 15,
+        "level": 27.5
+      }
+    ]
+  },
+  "genesect-douse": {
     "super": [
       {
         "attack": 2,
@@ -17285,7 +17255,7 @@
       }
     ]
   },
-  "pitrouille-average": {
+  "pitrouille-large": {
     "super": [
       {
         "attack": 15,
@@ -17303,7 +17273,7 @@
       }
     ]
   },
-  "pitrouille-large": {
+  "pitrouille-small": {
     "super": [
       {
         "attack": 15,
@@ -17343,24 +17313,6 @@
     "super": [
       {
         "attack": 0,
-        "defense": 15,
-        "stamina": 13,
-        "level": 25.5
-      }
-    ],
-    "hyper": [
-      {
-        "attack": 11,
-        "defense": 15,
-        "stamina": 15,
-        "level": 50
-      }
-    ]
-  },
-  "banshitrouye-average": {
-    "super": [
-      {
-        "attack": 0,
         "defense": 14,
         "stamina": 13,
         "level": 24
@@ -17370,6 +17322,42 @@
       {
         "attack": 1,
         "defense": 14,
+        "stamina": 15,
+        "level": 50
+      }
+    ]
+  },
+  "banshitrouye-large": {
+    "super": [
+      {
+        "attack": 1,
+        "defense": 14,
+        "stamina": 15,
+        "level": 22.5
+      }
+    ],
+    "hyper": [
+      {
+        "attack": 1,
+        "defense": 14,
+        "stamina": 15,
+        "level": 45.5
+      }
+    ]
+  },
+  "banshitrouye-small": {
+    "super": [
+      {
+        "attack": 0,
+        "defense": 15,
+        "stamina": 13,
+        "level": 25.5
+      }
+    ],
+    "hyper": [
+      {
+        "attack": 11,
+        "defense": 15,
         "stamina": 15,
         "level": 50
       }
@@ -17390,24 +17378,6 @@
         "defense": 14,
         "stamina": 14,
         "level": 42.5
-      }
-    ]
-  },
-  "banshitrouye-large": {
-    "super": [
-      {
-        "attack": 1,
-        "defense": 14,
-        "stamina": 15,
-        "level": 22.5
-      }
-    ],
-    "hyper": [
-      {
-        "attack": 1,
-        "defense": 14,
-        "stamina": 15,
-        "level": 45.5
       }
     ]
   },
@@ -18089,6 +18059,24 @@
       }
     ]
   },
+  "plumeline-pau": {
+    "super": [
+      {
+        "attack": 0,
+        "defense": 13,
+        "stamina": 13,
+        "level": 24.5
+      }
+    ],
+    "hyper": [
+      {
+        "attack": 4,
+        "defense": 15,
+        "stamina": 15,
+        "level": 50
+      }
+    ]
+  },
   "plumeline-pom-pom": {
     "super": [
       {
@@ -18108,24 +18096,6 @@
     ]
   },
   "plumeline-sensu": {
-    "super": [
-      {
-        "attack": 0,
-        "defense": 13,
-        "stamina": 13,
-        "level": 24.5
-      }
-    ],
-    "hyper": [
-      {
-        "attack": 4,
-        "defense": 15,
-        "stamina": 15,
-        "level": 50
-      }
-    ]
-  },
-  "plumeline-pau": {
     "super": [
       {
         "attack": 0,
@@ -18227,24 +18197,6 @@
       }
     ]
   },
-  "lougaroc-midnight": {
-    "super": [
-      {
-        "attack": 0,
-        "defense": 15,
-        "stamina": 14,
-        "level": 20.5
-      }
-    ],
-    "hyper": [
-      {
-        "attack": 1,
-        "defense": 15,
-        "stamina": 14,
-        "level": 38
-      }
-    ]
-  },
   "lougaroc-dusk": {
     "super": [
       {
@@ -18260,6 +18212,24 @@
         "defense": 15,
         "stamina": 14,
         "level": 39
+      }
+    ]
+  },
+  "lougaroc-midnight": {
+    "super": [
+      {
+        "attack": 0,
+        "defense": 15,
+        "stamina": 14,
+        "level": 20.5
+      }
+    ],
+    "hyper": [
+      {
+        "attack": 1,
+        "defense": 15,
+        "stamina": 14,
+        "level": 38
       }
     ]
   },
@@ -18809,6 +18779,24 @@
       }
     ]
   },
+  "silvallie-bug": {
+    "super": [
+      {
+        "attack": 2,
+        "defense": 14,
+        "stamina": 15,
+        "level": 19
+      }
+    ],
+    "hyper": [
+      {
+        "attack": 0,
+        "defense": 15,
+        "stamina": 13,
+        "level": 34
+      }
+    ]
+  },
   "silvallie-dark": {
     "super": [
       {
@@ -18828,6 +18816,24 @@
     ]
   },
   "silvallie-dragon": {
+    "super": [
+      {
+        "attack": 2,
+        "defense": 14,
+        "stamina": 15,
+        "level": 19
+      }
+    ],
+    "hyper": [
+      {
+        "attack": 0,
+        "defense": 15,
+        "stamina": 13,
+        "level": 34
+      }
+    ]
+  },
+  "silvallie-electric": {
     "super": [
       {
         "attack": 2,
@@ -18881,43 +18887,7 @@
       }
     ]
   },
-  "silvallie-electric": {
-    "super": [
-      {
-        "attack": 2,
-        "defense": 14,
-        "stamina": 15,
-        "level": 19
-      }
-    ],
-    "hyper": [
-      {
-        "attack": 0,
-        "defense": 15,
-        "stamina": 13,
-        "level": 34
-      }
-    ]
-  },
   "silvallie-fire": {
-    "super": [
-      {
-        "attack": 2,
-        "defense": 14,
-        "stamina": 15,
-        "level": 19
-      }
-    ],
-    "hyper": [
-      {
-        "attack": 0,
-        "defense": 15,
-        "stamina": 13,
-        "level": 34
-      }
-    ]
-  },
-  "silvallie-bug": {
     "super": [
       {
         "attack": 2,
@@ -18953,43 +18923,7 @@
       }
     ]
   },
-  "silvallie-poison": {
-    "super": [
-      {
-        "attack": 2,
-        "defense": 14,
-        "stamina": 15,
-        "level": 19
-      }
-    ],
-    "hyper": [
-      {
-        "attack": 0,
-        "defense": 15,
-        "stamina": 13,
-        "level": 34
-      }
-    ]
-  },
-  "silvallie-water": {
-    "super": [
-      {
-        "attack": 2,
-        "defense": 14,
-        "stamina": 15,
-        "level": 19
-      }
-    ],
-    "hyper": [
-      {
-        "attack": 0,
-        "defense": 15,
-        "stamina": 13,
-        "level": 34
-      }
-    ]
-  },
-  "silvallie-psychic": {
+  "silvallie-ghost": {
     "super": [
       {
         "attack": 2,
@@ -19043,7 +18977,43 @@
       }
     ]
   },
-  "silvallie-steel": {
+  "silvallie-ice": {
+    "super": [
+      {
+        "attack": 2,
+        "defense": 14,
+        "stamina": 15,
+        "level": 19
+      }
+    ],
+    "hyper": [
+      {
+        "attack": 0,
+        "defense": 15,
+        "stamina": 13,
+        "level": 34
+      }
+    ]
+  },
+  "silvallie-poison": {
+    "super": [
+      {
+        "attack": 2,
+        "defense": 14,
+        "stamina": 15,
+        "level": 19
+      }
+    ],
+    "hyper": [
+      {
+        "attack": 0,
+        "defense": 15,
+        "stamina": 13,
+        "level": 34
+      }
+    ]
+  },
+  "silvallie-psychic": {
     "super": [
       {
         "attack": 2,
@@ -19079,7 +19049,7 @@
       }
     ]
   },
-  "silvallie-ghost": {
+  "silvallie-steel": {
     "super": [
       {
         "attack": 2,
@@ -19097,7 +19067,7 @@
       }
     ]
   },
-  "silvallie-ice": {
+  "silvallie-water": {
     "super": [
       {
         "attack": 2,
@@ -19133,7 +19103,7 @@
       }
     ]
   },
-  "meteno-meteor-red": {
+  "meteno-meteor": {
     "super": [
       {
         "attack": 0,
@@ -20615,7 +20585,7 @@
       }
     ]
   },
-  "salarsen-amped": {
+  "salarsen": {
     "super": [
       {
         "attack": 0,
@@ -21546,24 +21516,6 @@
     ]
   },
   "shifours": {
-    "super": [
-      {
-        "attack": 0,
-        "defense": 13,
-        "stamina": 15,
-        "level": 15.5
-      }
-    ],
-    "hyper": [
-      {
-        "attack": 0,
-        "defense": 12,
-        "stamina": 13,
-        "level": 26
-      }
-    ]
-  },
-  "shifours-single-strike": {
     "super": [
       {
         "attack": 0,

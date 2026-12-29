@@ -61,7 +61,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Bulbizarre",
-    "form": "base"
+    "form": "VENUSAUR_NORMAL"
   },
   {
     "pokemonId": "CHARIZARD",
@@ -191,7 +191,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Salamèche",
-    "form": "base"
+    "form": "CHARIZARD_NORMAL"
   },
   {
     "pokemonId": "BLASTOISE",
@@ -296,7 +296,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Carapuce",
-    "form": "base"
+    "form": "BLASTOISE_NORMAL"
   },
   {
     "pokemonId": "BUTTERFREE",
@@ -387,7 +387,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Chenipan",
-    "form": "base"
+    "form": "BUTTERFREE_NORMAL"
   },
   {
     "pokemonId": "RAICHU",
@@ -489,7 +489,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Pikachu",
-    "form": "base"
+    "form": "RAICHU_NORMAL"
   },
   {
     "pokemonId": "SANDSLASH",
@@ -712,7 +712,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Caninos",
-    "form": "base"
+    "form": "ARCANINE_NORMAL"
   },
   {
     "pokemonId": "ALAKAZAM",
@@ -802,7 +802,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Abra",
-    "form": "base"
+    "form": "ALAKAZAM_NORMAL"
   },
   {
     "pokemonId": "MACHAMP",
@@ -892,7 +892,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Machoc",
-    "form": "base"
+    "form": "MACHAMP_NORMAL"
   },
   {
     "pokemonId": "GENGAR",
@@ -995,7 +995,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Fantominus",
-    "form": "base"
+    "form": "GENGAR_NORMAL"
   },
   {
     "pokemonId": "KINGLER",
@@ -1100,7 +1100,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Krabby",
-    "form": "base"
+    "form": "KINGLER_NORMAL"
   },
   {
     "pokemonId": "HITMONLEE",
@@ -1175,7 +1175,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Debugant",
-    "form": "base"
+    "form": "HITMONLEE_NORMAL"
   },
   {
     "pokemonId": "HITMONCHAN",
@@ -1265,7 +1265,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Debugant",
-    "form": "base"
+    "form": "HITMONCHAN_NORMAL"
   },
   {
     "pokemonId": "STARMIE",
@@ -1383,7 +1383,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Stari",
-    "form": "base"
+    "form": "STARMIE_NORMAL"
   },
   {
     "pokemonId": "GYARADOS",
@@ -1501,7 +1501,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Magicarpe",
-    "form": "base"
+    "form": "GYARADOS_NORMAL"
   },
   {
     "pokemonId": "VAPOREON",
@@ -1552,7 +1552,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Évoli",
-    "form": "base"
+    "form": "VAPOREON_NORMAL"
   },
   {
     "pokemonId": "JOLTEON",
@@ -1615,7 +1615,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Évoli",
-    "form": "base"
+    "form": "JOLTEON_NORMAL"
   },
   {
     "pokemonId": "FLAREON",
@@ -1678,7 +1678,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Évoli",
-    "form": "base"
+    "form": "FLAREON_NORMAL"
   },
   {
     "pokemonId": "OMASTAR",
@@ -1784,7 +1784,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Amonita",
-    "form": "base"
+    "form": "OMASTAR_NORMAL"
   },
   {
     "pokemonId": "KABUTOPS",
@@ -1917,7 +1917,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Kabuto",
-    "form": "base"
+    "form": "KABUTOPS_NORMAL"
   },
   {
     "pokemonId": "SNORLAX",
@@ -2034,7 +2034,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Ronflex",
-    "form": "base"
+    "form": "SNORLAX_NORMAL"
   },
   {
     "pokemonId": "ARTICUNO",
@@ -2110,7 +2110,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Artikodin",
-    "form": "base"
+    "form": "ARTICUNO_NORMAL"
   },
   {
     "pokemonId": "ZAPDOS",
@@ -2174,7 +2174,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Électhor",
-    "form": "base"
+    "form": "ZAPDOS_NORMAL"
   },
   {
     "pokemonId": "MOLTRES",
@@ -2253,7 +2253,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Sulfura",
-    "form": "base"
+    "form": "MOLTRES_NORMAL"
   },
   {
     "pokemonId": "NOCTOWL",
@@ -2332,7 +2332,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Hoothoot",
-    "form": "base"
+    "form": "NOCTOWL_NORMAL"
   },
   {
     "pokemonId": "ESPEON",
@@ -2395,7 +2395,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Évoli",
-    "form": "base"
+    "form": "ESPEON_NORMAL"
   },
   {
     "pokemonId": "UMBREON",
@@ -2458,7 +2458,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Évoli",
-    "form": "base"
+    "form": "UMBREON_NORMAL"
   },
   {
     "pokemonId": "SHUCKLE",
@@ -2537,7 +2537,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Caratroc",
-    "form": "base"
+    "form": "SHUCKLE_NORMAL"
   },
   {
     "pokemonId": "HITMONTOP",
@@ -2600,7 +2600,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Debugant",
-    "form": "base"
+    "form": "HITMONTOP_NORMAL"
   },
   {
     "pokemonId": "BLISSEY",
@@ -2678,7 +2678,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Leveinard",
-    "form": "base"
+    "form": "BLISSEY_NORMAL"
   },
   {
     "pokemonId": "RAIKOU",
@@ -2741,7 +2741,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Raikou",
-    "form": "base"
+    "form": "RAIKOU_NORMAL"
   },
   {
     "pokemonId": "ENTEI",
@@ -2804,7 +2804,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Entei",
-    "form": "base"
+    "form": "ENTEI_NORMAL"
   },
   {
     "pokemonId": "SUICUNE",
@@ -2963,7 +2963,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Suicune",
-    "form": "base"
+    "form": "SUICUNE_NORMAL"
   },
   {
     "pokemonId": "LUGIA",
@@ -3042,7 +3042,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Lugia",
-    "form": "base"
+    "form": "LUGIA_NORMAL"
   },
   {
     "pokemonId": "HO_OH",
@@ -3175,7 +3175,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Ho-Oh",
-    "form": "base"
+    "form": "HO_OH_NORMAL"
   },
   {
     "pokemonId": "GARDEVOIR",
@@ -3308,7 +3308,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Tarsal",
-    "form": "base"
+    "form": "GARDEVOIR_NORMAL"
   },
   {
     "pokemonId": "SABLEYE",
@@ -3387,7 +3387,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Ténéfix",
-    "form": "base"
+    "form": "SABLEYE_NORMAL"
   },
   {
     "pokemonId": "WAILORD",
@@ -3492,7 +3492,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Wailmer",
-    "form": "base"
+    "form": "WAILORD_NORMAL"
   },
   {
     "pokemonId": "FLYGON",
@@ -3583,7 +3583,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Kraknoix",
-    "form": "base"
+    "form": "FLYGON_NORMAL"
   },
   {
     "pokemonId": "MILOTIC",
@@ -3661,7 +3661,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Barpau",
-    "form": "base"
+    "form": "MILOTIC_NORMAL"
   },
   {
     "pokemonId": "WALREIN",
@@ -3752,7 +3752,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Obalie",
-    "form": "base"
+    "form": "WALREIN_NORMAL"
   },
   {
     "pokemonId": "METAGROSS",
@@ -3885,7 +3885,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Terhal",
-    "form": "base"
+    "form": "METAGROSS_NORMAL"
   },
   {
     "pokemonId": "REGIROCK",
@@ -3990,7 +3990,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Regirock",
-    "form": "base"
+    "form": "REGIROCK_NORMAL"
   },
   {
     "pokemonId": "REGICE",
@@ -4095,7 +4095,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Regice",
-    "form": "base"
+    "form": "REGICE_NORMAL"
   },
   {
     "pokemonId": "REGISTEEL",
@@ -4200,7 +4200,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Registeel",
-    "form": "base"
+    "form": "REGISTEEL_NORMAL"
   },
   {
     "pokemonId": "LATIAS",
@@ -4306,7 +4306,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Latias",
-    "form": "base"
+    "form": "LATIAS_NORMAL"
   },
   {
     "pokemonId": "LATIOS",
@@ -4385,7 +4385,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Latios",
-    "form": "base"
+    "form": "LATIOS_NORMAL"
   },
   {
     "pokemonId": "VESPIQUEN",
@@ -4503,7 +4503,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Apitrini",
-    "form": "base"
+    "form": "VESPIQUEN_NORMAL"
   },
   {
     "pokemonId": "WEAVILE",
@@ -4594,7 +4594,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Farfuret",
-    "form": "base"
+    "form": "WEAVILE_NORMAL"
   },
   {
     "pokemonId": "RHYPERIOR",
@@ -4673,7 +4673,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Rhinocorne",
-    "form": "base"
+    "form": "RHYPERIOR_NORMAL"
   },
   {
     "pokemonId": "ELECTIVIRE",
@@ -4751,7 +4751,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Élektek",
-    "form": "base"
+    "form": "ELECTIVIRE_NORMAL"
   },
   {
     "pokemonId": "MAGMORTAR",
@@ -4829,7 +4829,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Magmar",
-    "form": "base"
+    "form": "MAGMORTAR_NORMAL"
   },
   {
     "pokemonId": "LEAFEON",
@@ -4919,7 +4919,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Évoli",
-    "form": "base"
+    "form": "LEAFEON_NORMAL"
   },
   {
     "pokemonId": "GLACEON",
@@ -4982,7 +4982,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Évoli",
-    "form": "base"
+    "form": "GLACEON_NORMAL"
   },
   {
     "pokemonId": "GALLADE",
@@ -5100,7 +5100,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Tarsal",
-    "form": "base"
+    "form": "GALLADE_NORMAL"
   },
   {
     "pokemonId": "UXIE",
@@ -5163,7 +5163,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Créhelf",
-    "form": "base"
+    "form": "UXIE_NORMAL"
   },
   {
     "pokemonId": "MESPRIT",
@@ -5226,7 +5226,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Créfollet",
-    "form": "base"
+    "form": "MESPRIT_NORMAL"
   },
   {
     "pokemonId": "AZELF",
@@ -5289,7 +5289,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Créfadet",
-    "form": "base"
+    "form": "AZELF_NORMAL"
   },
   {
     "pokemonId": "DIALGA",
@@ -5368,7 +5368,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Dialga",
-    "form": "base"
+    "form": "DIALGA_NORMAL"
   },
   {
     "pokemonId": "PALKIA",
@@ -5432,7 +5432,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Palkia",
-    "form": "base"
+    "form": "PALKIA_NORMAL"
   },
   {
     "pokemonId": "UNFEZANT",
@@ -5511,7 +5511,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Poichigeon",
-    "form": "base"
+    "form": "UNFEZANT_NORMAL"
   },
   {
     "pokemonId": "GIGALITH",
@@ -5616,7 +5616,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Nodulithe",
-    "form": "base"
+    "form": "GIGALITH_NORMAL"
   },
   {
     "pokemonId": "SWOOBAT",
@@ -5695,7 +5695,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Chovsourir",
-    "form": "base"
+    "form": "SWOOBAT_NORMAL"
   },
   {
     "pokemonId": "EXCADRILL",
@@ -5786,7 +5786,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Rototaupe",
-    "form": "base"
+    "form": "EXCADRILL_NORMAL"
   },
   {
     "pokemonId": "WHIMSICOTT",
@@ -5877,7 +5877,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Doudouvet",
-    "form": "base"
+    "form": "WHIMSICOTT_NORMAL"
   },
   {
     "pokemonId": "DARMANITAN",
@@ -5967,7 +5967,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Darumarond",
-    "form": "base"
+    "form": "DARMANITAN_STANDARD"
   },
   {
     "pokemonId": "GARBODOR",
@@ -6045,7 +6045,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Miamiasme",
-    "form": "base"
+    "form": "GARBODOR_NORMAL"
   },
   {
     "pokemonId": "CRYOGONAL",
@@ -6108,7 +6108,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Hexagel",
-    "form": "base"
+    "form": "CRYOGONAL_NORMAL"
   },
   {
     "pokemonId": "HYDREIGON",
@@ -6187,7 +6187,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Solochi",
-    "form": "base"
+    "form": "HYDREIGON_NORMAL"
   },
   {
     "pokemonId": "MEOWSTIC",
@@ -6265,7 +6265,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Psystigri",
-    "form": "base"
+    "form": "MEOWSTIC_NORMAL"
   },
   {
     "pokemonId": "MEOWSTIC",
@@ -6461,7 +6461,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Sepiatop",
-    "form": "base"
+    "form": "MALAMAR_NORMAL"
   },
   {
     "pokemonId": "SYLVEON",
@@ -6551,7 +6551,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Évoli",
-    "form": "base"
+    "form": "SYLVEON_NORMAL"
   },
   {
     "pokemonId": "TSAREENA",
@@ -6641,7 +6641,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Croquine",
-    "form": "base"
+    "form": "TSAREENA_NORMAL"
   },
   {
     "pokemonId": "PASSIMIAN",
@@ -6731,7 +6731,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Quartermac",
-    "form": "base"
+    "form": "PASSIMIAN_NORMAL"
   },
   {
     "pokemonId": "DRAMPA",
@@ -6810,7 +6810,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Draïeul",
-    "form": "base"
+    "form": "DRAMPA_NORMAL"
   },
   {
     "pokemonId": "MELMETAL",
@@ -6861,7 +6861,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Meltan",
-    "form": "base"
+    "form": "MELMETAL_NORMAL"
   },
   {
     "pokemonId": "RILLABOOM",
@@ -6939,7 +6939,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Ouistempo",
-    "form": "base"
+    "form": "RILLABOOM_NORMAL"
   },
   {
     "pokemonId": "CINDERACE",
@@ -7017,7 +7017,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Flambino",
-    "form": "base"
+    "form": "CINDERACE_NORMAL"
   },
   {
     "pokemonId": "INTELEON",
@@ -7095,7 +7095,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Larméléon",
-    "form": "base"
+    "form": "INTELEON_NORMAL"
   },
   {
     "pokemonId": "GREEDENT",
@@ -7227,7 +7227,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Rongourmand",
-    "form": "base"
+    "form": "GREEDENT_NORMAL"
   },
   {
     "pokemonId": "CORVIKNIGHT",
@@ -7333,7 +7333,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Minisange",
-    "form": "base"
+    "form": "CORVIKNIGHT_NORMAL"
   },
   {
     "pokemonId": "DUBWOOL",
@@ -7423,7 +7423,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Moumouton",
-    "form": "base"
+    "form": "DUBWOOL_NORMAL"
   },
   {
     "pokemonId": "TOXTRICITY",
@@ -7431,7 +7431,7 @@
     "dexNumber": 849,
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/849.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/849.png",
-    "slug": "salarsen-amped",
+    "slug": "salarsen",
     "types": [
       "Électrik",
       "Poison"
@@ -7593,7 +7593,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Grillepattes",
-    "form": "base"
+    "form": "CENTISKORCH_NORMAL"
   },
   {
     "pokemonId": "HATTERENE",
@@ -7684,7 +7684,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Bibichut",
-    "form": "base"
+    "form": "HATTERENE_NORMAL"
   },
   {
     "pokemonId": "GRIMMSNARL",
@@ -7775,7 +7775,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Grimalin",
-    "form": "base"
+    "form": "GRIMMSNARL_NORMAL"
   },
   {
     "pokemonId": "FALINKS",
@@ -7838,7 +7838,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Hexadron",
-    "form": "base"
+    "form": "FALINKS_NORMAL"
   },
   {
     "pokemonId": "DURALUDON",
@@ -7917,98 +7917,7 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Duralugon",
-    "form": "base"
-  },
-  {
-    "pokemonId": "URSHIFU",
-    "name": "Shifours",
-    "dexNumber": 892,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/892.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/892.png",
-    "slug": "shifours-single-strike",
-    "types": [
-      "Combat",
-      "Ténèbres"
-    ],
-    "stats": {
-      "baseStamina": 225,
-      "baseAttack": 254,
-      "baseDefense": 177
-    },
-    "quickMoves": {
-      "ROCK_SMASH_FAST": {
-        "id": "V0241_MOVE_ROCK_SMASH_FAST",
-        "movementId": "ROCK_SMASH_FAST",
-        "pokemonType": "Combat",
-        "power": 17,
-        "durationMs": 1500,
-        "energyDelta": 12,
-        "vfxName": "rock_smash_fast",
-        "names": {
-          "fr": "Éclate-Roc"
-        }
-      },
-      "COUNTER_FAST": {
-        "id": "V0243_MOVE_COUNTER_FAST",
-        "movementId": "COUNTER_FAST",
-        "pokemonType": "Combat",
-        "power": 13,
-        "durationMs": 1000,
-        "energyDelta": 9,
-        "vfxName": "counter_fast",
-        "names": {
-          "fr": "Riposte"
-        }
-      },
-      "SUCKER_PUNCH_FAST": {
-        "id": "V0203_MOVE_SUCKER_PUNCH_FAST",
-        "movementId": "SUCKER_PUNCH_FAST",
-        "pokemonType": "Ténèbres",
-        "power": 5,
-        "durationMs": 500,
-        "energyDelta": 6,
-        "vfxName": "sucker_punch_fast",
-        "names": {
-          "fr": "Coup Bas"
-        }
-      }
-    },
-    "dynamaxMove": [
-      {
-        "id": "VN_BM_005",
-        "movementId": "VN_BM_005",
-        "pokemonType": "Combat",
-        "powerLevels": [
-          250,
-          300,
-          350,
-          450
-        ],
-        "vfxName": "max_knuckle",
-        "names": {
-          "fr": "Pugilomax"
-        }
-      },
-      {
-        "id": "VN_BM_016",
-        "movementId": "VN_BM_016",
-        "pokemonType": "Ténèbres",
-        "powerLevels": [
-          250,
-          300,
-          350,
-          450
-        ],
-        "vfxName": "max_darkness",
-        "names": {
-          "fr": "Sinistromax"
-        }
-      }
-    ],
-    "isGigamax": false,
-    "hasOnlyPokemonBasedMoves": false,
-    "familyId": "Wushours",
-    "form": "URSHIFU_SINGLE_STRIKE"
+    "form": "DURALUDON_NORMAL"
   },
   {
     "pokemonId": "URSHIFU",
@@ -8177,14 +8086,14 @@
     "isGigamax": false,
     "hasOnlyPokemonBasedMoves": false,
     "familyId": "Regidrago",
-    "form": "base"
+    "form": "REGIDRAGO_NORMAL"
   },
   {
     "pokemonId": "VENUSAUR",
     "name": "Florizarre",
     "dexNumber": 3,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10195.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10195.png",
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/3.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/3.png",
     "slug": "florizarre",
     "types": [
       "Plante",
@@ -8241,15 +8150,15 @@
     "isGigamax": true,
     "hasOnlyPokemonBasedMoves": true,
     "familyId": "Bulbizarre",
-    "form": "base",
+    "form": "VENUSAUR_NORMAL",
     "isReleased": true
   },
   {
     "pokemonId": "CHARIZARD",
     "name": "Dracaufeu",
     "dexNumber": 6,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10196.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10196.png",
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/6.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/6.png",
     "slug": "dracaufeu",
     "types": [
       "Feu",
@@ -8342,15 +8251,15 @@
     "isGigamax": true,
     "hasOnlyPokemonBasedMoves": true,
     "familyId": "Salamèche",
-    "form": "base",
+    "form": "CHARIZARD_NORMAL",
     "isReleased": true
   },
   {
     "pokemonId": "BLASTOISE",
     "name": "Tortank",
     "dexNumber": 9,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10197.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10197.png",
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/9.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/9.png",
     "slug": "tortank",
     "types": [
       "Eau"
@@ -8418,15 +8327,15 @@
     "isGigamax": true,
     "hasOnlyPokemonBasedMoves": true,
     "familyId": "Carapuce",
-    "form": "base",
+    "form": "BLASTOISE_NORMAL",
     "isReleased": true
   },
   {
     "pokemonId": "BUTTERFREE",
     "name": "Papilusion",
     "dexNumber": 12,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10198.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10198.png",
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/12.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/12.png",
     "slug": "papilusion",
     "types": [
       "Insecte",
@@ -8495,15 +8404,15 @@
     "isGigamax": true,
     "hasOnlyPokemonBasedMoves": true,
     "familyId": "Chenipan",
-    "form": "base",
+    "form": "BUTTERFREE_NORMAL",
     "isReleased": true
   },
   {
     "pokemonId": "PIKACHU",
     "name": "Pikachu",
     "dexNumber": 25,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10199.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10199.png",
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/25.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/25.png",
     "slug": "pikachu",
     "types": [
       "Électrik"
@@ -8571,15 +8480,15 @@
     "isGigamax": true,
     "hasOnlyPokemonBasedMoves": true,
     "familyId": "Pikachu",
-    "form": "base",
+    "form": "PIKACHU_NORMAL",
     "isReleased": true
   },
   {
     "pokemonId": "MEOWTH",
     "name": "Miaouss",
     "dexNumber": 52,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10200.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10200.png",
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/52.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/52.png",
     "slug": "miaouss",
     "types": [
       "Normal"
@@ -8635,15 +8544,15 @@
     "isGigamax": true,
     "hasOnlyPokemonBasedMoves": true,
     "familyId": "Miaouss",
-    "form": "base",
+    "form": "MEOWTH_NORMAL",
     "isReleased": true
   },
   {
     "pokemonId": "MACHAMP",
     "name": "Mackogneur",
     "dexNumber": 68,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10201.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10201.png",
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/68.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/68.png",
     "slug": "mackogneur",
     "types": [
       "Combat"
@@ -8711,15 +8620,15 @@
     "isGigamax": true,
     "hasOnlyPokemonBasedMoves": true,
     "familyId": "Machoc",
-    "form": "base",
+    "form": "MACHAMP_NORMAL",
     "isReleased": true
   },
   {
     "pokemonId": "GENGAR",
     "name": "Ectoplasma",
     "dexNumber": 94,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10202.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10202.png",
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/94.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/94.png",
     "slug": "ectoplasma",
     "types": [
       "Spectre",
@@ -8800,15 +8709,15 @@
     "isGigamax": true,
     "hasOnlyPokemonBasedMoves": true,
     "familyId": "Fantominus",
-    "form": "base",
+    "form": "GENGAR_NORMAL",
     "isReleased": true
   },
   {
     "pokemonId": "KINGLER",
     "name": "Krabboss",
     "dexNumber": 99,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10203.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10203.png",
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/99.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/99.png",
     "slug": "krabboss",
     "types": [
       "Eau"
@@ -8876,15 +8785,15 @@
     "isGigamax": true,
     "hasOnlyPokemonBasedMoves": true,
     "familyId": "Krabby",
-    "form": "base",
+    "form": "KINGLER_NORMAL",
     "isReleased": true
   },
   {
     "pokemonId": "LAPRAS",
     "name": "Lokhlass",
     "dexNumber": 131,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10204.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10204.png",
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/131.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/131.png",
     "slug": "lokhlass",
     "types": [
       "Eau",
@@ -8965,15 +8874,15 @@
     "isGigamax": true,
     "hasOnlyPokemonBasedMoves": true,
     "familyId": "Lokhlass",
-    "form": "base",
+    "form": "LAPRAS_NORMAL",
     "isReleased": true
   },
   {
     "pokemonId": "SNORLAX",
     "name": "Ronflex",
     "dexNumber": 143,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10206.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10206.png",
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/143.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/143.png",
     "slug": "ronflex",
     "types": [
       "Normal"
@@ -9053,15 +8962,15 @@
     "isGigamax": true,
     "hasOnlyPokemonBasedMoves": true,
     "familyId": "Ronflex",
-    "form": "base",
+    "form": "SNORLAX_NORMAL",
     "isReleased": true
   },
   {
     "pokemonId": "GARBODOR",
     "name": "Miasmax",
     "dexNumber": 569,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10207.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10207.png",
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/569.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/569.png",
     "slug": "miasmax",
     "types": [
       "Poison"
@@ -9117,15 +9026,15 @@
     "isGigamax": true,
     "hasOnlyPokemonBasedMoves": true,
     "familyId": "Miamiasme",
-    "form": "base",
+    "form": "GARBODOR_NORMAL",
     "isReleased": true
   },
   {
     "pokemonId": "RILLABOOM",
     "name": "Gorythmic",
     "dexNumber": 812,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10209.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10209.png",
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/812.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/812.png",
     "slug": "gorythmic",
     "types": [
       "Plante"
@@ -9181,15 +9090,15 @@
     "isGigamax": true,
     "hasOnlyPokemonBasedMoves": true,
     "familyId": "Ouistempo",
-    "form": "base",
+    "form": "RILLABOOM_NORMAL",
     "isReleased": true
   },
   {
     "pokemonId": "CINDERACE",
     "name": "Pyrobut",
     "dexNumber": 815,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10210.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10210.png",
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/815.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/815.png",
     "slug": "pyrobut",
     "types": [
       "Feu"
@@ -9245,15 +9154,15 @@
     "isGigamax": true,
     "hasOnlyPokemonBasedMoves": true,
     "familyId": "Flambino",
-    "form": "base",
+    "form": "CINDERACE_NORMAL",
     "isReleased": true
   },
   {
     "pokemonId": "INTELEON",
     "name": "Lézargus",
     "dexNumber": 818,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10211.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10211.png",
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/818.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/818.png",
     "slug": "lezargus",
     "types": [
       "Eau"
@@ -9309,7 +9218,7 @@
     "isGigamax": true,
     "hasOnlyPokemonBasedMoves": true,
     "familyId": "Larméléon",
-    "form": "base",
+    "form": "INTELEON_NORMAL",
     "isReleased": true
   },
   {
@@ -9318,7 +9227,7 @@
     "dexNumber": 849,
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10219.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10219.png",
-    "slug": "salarsen-amped",
+    "slug": "salarsen",
     "types": [
       "Électrik",
       "Poison"
@@ -9393,8 +9302,8 @@
     "pokemonId": "GRIMMSNARL",
     "name": "Angoliath",
     "dexNumber": 861,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10222.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10222.png",
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/861.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/861.png",
     "slug": "angoliath",
     "types": [
       "Ténèbres",
@@ -9463,15 +9372,15 @@
     "isGigamax": true,
     "hasOnlyPokemonBasedMoves": true,
     "familyId": "Grimalin",
-    "form": "base",
+    "form": "GRIMMSNARL_NORMAL",
     "isReleased": true
   },
   {
     "pokemonId": "DURALUDON",
     "name": "Duralugon",
     "dexNumber": 884,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10225.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10225.png",
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/884.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/884.png",
     "slug": "duralugon",
     "types": [
       "Acier",
@@ -9528,7 +9437,7 @@
     "isGigamax": true,
     "hasOnlyPokemonBasedMoves": true,
     "familyId": "Duralugon",
-    "form": "base",
+    "form": "DURALUDON_NORMAL",
     "isReleased": true
   },
   {
@@ -9723,15 +9632,15 @@
     "isGigamax": true,
     "hasOnlyPokemonBasedMoves": true,
     "familyId": "Éthernatos",
-    "form": "base",
+    "form": "ETERNATUS_NORMAL",
     "isReleased": true
   },
   {
     "pokemonId": "MELMETAL",
     "name": "Melmetal",
     "dexNumber": 809,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10208.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10208.png",
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/809.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/809.png",
     "slug": "melmetal",
     "types": [
       "Acier"
@@ -9775,15 +9684,15 @@
     "isGigamax": true,
     "hasOnlyPokemonBasedMoves": true,
     "familyId": "Meltan",
-    "form": "base",
+    "form": "MELMETAL_NORMAL",
     "isReleased": false
   },
   {
     "pokemonId": "CORVIKNIGHT",
     "name": "Corvaillus",
     "dexNumber": 823,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10212.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10212.png",
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/823.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/823.png",
     "slug": "corvaillus",
     "types": [
       "Vol",
@@ -9852,15 +9761,15 @@
     "isGigamax": true,
     "hasOnlyPokemonBasedMoves": true,
     "familyId": "Minisange",
-    "form": "base",
+    "form": "CORVIKNIGHT_NORMAL",
     "isReleased": false
   },
   {
     "pokemonId": "ORBEETLE",
     "name": "Astronelle",
     "dexNumber": 826,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10213.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10213.png",
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/826.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/826.png",
     "slug": "astronelle",
     "types": [
       "Insecte",
@@ -9929,15 +9838,15 @@
     "isGigamax": true,
     "hasOnlyPokemonBasedMoves": true,
     "familyId": "Larvadar",
-    "form": "base",
+    "form": "ORBEETLE_NORMAL",
     "isReleased": false
   },
   {
     "pokemonId": "DREDNAW",
     "name": "Torgamord",
     "dexNumber": 834,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10214.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10214.png",
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/834.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/834.png",
     "slug": "torgamord",
     "types": [
       "Eau",
@@ -9994,15 +9903,15 @@
     "isGigamax": true,
     "hasOnlyPokemonBasedMoves": true,
     "familyId": "Khélocrok",
-    "form": "base",
+    "form": "DREDNAW_NORMAL",
     "isReleased": false
   },
   {
     "pokemonId": "COALOSSAL",
     "name": "Monthracite",
     "dexNumber": 839,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10215.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10215.png",
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/839.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/839.png",
     "slug": "monthracite",
     "types": [
       "Roche",
@@ -10059,15 +9968,15 @@
     "isGigamax": true,
     "hasOnlyPokemonBasedMoves": true,
     "familyId": "Charbi",
-    "form": "base",
+    "form": "COALOSSAL_NORMAL",
     "isReleased": false
   },
   {
     "pokemonId": "FLAPPLE",
     "name": "Pomdrapi",
     "dexNumber": 841,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10216.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10216.png",
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/841.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/841.png",
     "slug": "pomdrapi",
     "types": [
       "Plante",
@@ -10124,15 +10033,15 @@
     "isGigamax": true,
     "hasOnlyPokemonBasedMoves": true,
     "familyId": "Verpom",
-    "form": "base",
+    "form": "FLAPPLE_NORMAL",
     "isReleased": false
   },
   {
     "pokemonId": "APPLETUN",
     "name": "Dratatin",
     "dexNumber": 842,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10217.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10217.png",
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/842.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/842.png",
     "slug": "dratatin",
     "types": [
       "Plante",
@@ -10189,15 +10098,15 @@
     "isGigamax": true,
     "hasOnlyPokemonBasedMoves": true,
     "familyId": "Verpom",
-    "form": "base",
+    "form": "APPLETUN_NORMAL",
     "isReleased": false
   },
   {
     "pokemonId": "SANDACONDA",
     "name": "Dunaconda",
     "dexNumber": 844,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10218.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10218.png",
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/844.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/844.png",
     "slug": "dunaconda",
     "types": [
       "Sol"
@@ -10253,15 +10162,15 @@
     "isGigamax": true,
     "hasOnlyPokemonBasedMoves": true,
     "familyId": "Dunaja",
-    "form": "base",
+    "form": "SANDACONDA_NORMAL",
     "isReleased": false
   },
   {
     "pokemonId": "CENTISKORCH",
     "name": "Scolocendre",
     "dexNumber": 851,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10220.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10220.png",
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/851.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/851.png",
     "slug": "scolocendre",
     "types": [
       "Feu",
@@ -10318,15 +10227,15 @@
     "isGigamax": true,
     "hasOnlyPokemonBasedMoves": true,
     "familyId": "Grillepattes",
-    "form": "base",
+    "form": "CENTISKORCH_NORMAL",
     "isReleased": false
   },
   {
     "pokemonId": "HATTERENE",
     "name": "Sorcilence",
     "dexNumber": 858,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10221.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10221.png",
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/858.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/858.png",
     "slug": "sorcilence",
     "types": [
       "Psy",
@@ -10395,15 +10304,15 @@
     "isGigamax": true,
     "hasOnlyPokemonBasedMoves": true,
     "familyId": "Bibichut",
-    "form": "base",
+    "form": "HATTERENE_NORMAL",
     "isReleased": false
   },
   {
     "pokemonId": "ALCREMIE",
     "name": "Charmilly",
     "dexNumber": 869,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10223.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10223.png",
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/869.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/869.png",
     "slug": "charmilly",
     "types": [
       "Fée"
@@ -10459,15 +10368,15 @@
     "isGigamax": true,
     "hasOnlyPokemonBasedMoves": true,
     "familyId": "Crèmy",
-    "form": "base",
+    "form": "ALCREMIE_NORMAL",
     "isReleased": false
   },
   {
     "pokemonId": "COPPERAJAH",
     "name": "Pachyradjah",
     "dexNumber": 879,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10224.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10224.png",
+    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/879.png",
+    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/879.png",
     "slug": "pachyradjah",
     "types": [
       "Acier"
@@ -10523,84 +10432,7 @@
     "isGigamax": true,
     "hasOnlyPokemonBasedMoves": true,
     "familyId": "Charibari",
-    "form": "base",
-    "isReleased": false
-  },
-  {
-    "pokemonId": "URSHIFU",
-    "name": "Shifours",
-    "dexNumber": 892,
-    "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10226.png",
-    "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10226.png",
-    "slug": "shifours-single-strike",
-    "types": [
-      "Combat",
-      "Ténèbres"
-    ],
-    "stats": {
-      "baseStamina": 225,
-      "baseAttack": 254,
-      "baseDefense": 177
-    },
-    "quickMoves": {
-      "ROCK_SMASH_FAST": {
-        "id": "V0241_MOVE_ROCK_SMASH_FAST",
-        "movementId": "ROCK_SMASH_FAST",
-        "pokemonType": "Combat",
-        "power": 17,
-        "durationMs": 1500,
-        "energyDelta": 12,
-        "vfxName": "rock_smash_fast",
-        "names": {
-          "fr": "Éclate-Roc"
-        }
-      },
-      "COUNTER_FAST": {
-        "id": "V0243_MOVE_COUNTER_FAST",
-        "movementId": "COUNTER_FAST",
-        "pokemonType": "Combat",
-        "power": 13,
-        "durationMs": 1000,
-        "energyDelta": 9,
-        "vfxName": "counter_fast",
-        "names": {
-          "fr": "Riposte"
-        }
-      },
-      "SUCKER_PUNCH_FAST": {
-        "id": "V0203_MOVE_SUCKER_PUNCH_FAST",
-        "movementId": "SUCKER_PUNCH_FAST",
-        "pokemonType": "Ténèbres",
-        "power": 5,
-        "durationMs": 500,
-        "energyDelta": 6,
-        "vfxName": "sucker_punch_fast",
-        "names": {
-          "fr": "Coup Bas"
-        }
-      }
-    },
-    "dynamaxMove": [
-      {
-        "id": "VN_BM_050",
-        "movementId": "VN_BM_050",
-        "pokemonType": "Ténèbres",
-        "powerLevels": [
-          350,
-          400,
-          450,
-          550
-        ],
-        "vfxName": "gmax_oneblow",
-        "names": {
-          "fr": "Gmax Oneblow"
-        }
-      }
-    ],
-    "isGigamax": true,
-    "hasOnlyPokemonBasedMoves": true,
-    "familyId": "Wushours",
-    "form": "URSHIFU_SINGLE_STRIKE",
+    "form": "COPPERAJAH_NORMAL",
     "isReleased": false
   },
   {
