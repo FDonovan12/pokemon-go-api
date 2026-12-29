@@ -44,12 +44,19 @@ export interface PokeApiPokemon {
 }
 
 export interface PokeApiPokemonForm {
+    id: number;
+    name: string;
+    is_default: boolean;
+    is_battle_only: boolean;
+    form_order: number;
     names: { name: string; language: { name: string } }[];
+    sprites: { other: { 'official-artwork': { front_shiny: string; front_default: string } } };
 }
 
 export interface PokeApiPokemonSpecies {
     names: { name: string; language: { name: string } }[];
     varieties: {
+        is_default: boolean;
         pokemon: {
             name: string;
             url: string;

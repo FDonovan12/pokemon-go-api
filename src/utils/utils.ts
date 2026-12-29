@@ -24,7 +24,7 @@ export const POKEMON_TYPE_TO_FRENCH: Record<string, string | undefined> = {
     POKEMON_TYPE_WATER: 'Eau',
 };
 
-export function getImage(imageId: number, isShiny: boolean = false): string {
+export function getImage(imageId: number | string, isShiny: boolean = false): string {
     if (isShiny)
         return `https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/${imageId}.png`;
     return `https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/${imageId}.png`;
