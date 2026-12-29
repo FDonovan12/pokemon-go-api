@@ -281,12 +281,14 @@ async function enrichForm(
     const hasOwnImage = isDefault || String(imageId) !== String(dexNumber);
 
     const slug = isDefault ? speciesName.slugify() : form.replace(pokemonId, speciesName).slugify();
+    const isCostume = isCostumeForm(pokemonId, entry.rawForm) || isCostumeForm(pokemonId, form);
     const formName =
         !isDefault && hasOwnImage
             ? ((await fetchFormFrenchName(form.slugify())) ?? slug.titleCase())
-            : speciesName;
+            : isCostume
+              ? slug.titleCase()
+              : speciesName;
 
-    const isCostume = isCostumeForm(pokemonId, entry.rawForm) || isCostumeForm(pokemonId, form);
     const rawDataForm = await pokeApiClient.fetchPokemonForm(form.slugify());
     if (!rawDataForm && !isSpeciesForm && !isCostume) {
         console.log(form.slugify());
