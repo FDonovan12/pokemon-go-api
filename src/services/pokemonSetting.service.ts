@@ -252,11 +252,22 @@ async function fetchFormImageId(formSlug: string): Promise<number | string | nul
     }
 }
 
+const customeCostumeFormList = [
+    'charmander-goggles-2026',
+    'venusaur-copy-2019',
+    'charizard-copy-2019',
+    'charmeleon-goggles-2026',
+    'blastoise-copy-2019',
+    'charizard-goggles-2026',
+    'pikachu-copy-2019',
+    'psyduck-swim-2025',
+];
 function indexCostumes(rawForms: FormSettings[]) {
     const costumes = new Set<string>();
     for (const settings of rawForms) {
         for (const form of settings.data.forms ?? []) {
-            if (form.isCostume) costumes.add(`${settings.data.pokemon}|${form.form}`);
+            if (form.isCostume || customeCostumeFormList.slugifyIncludes(form.form))
+                costumes.add(`${settings.data.pokemon}|${form.form}`);
         }
     }
     return (pokemonId: string, form: string) => costumes.has(`${pokemonId}|${form}`);
