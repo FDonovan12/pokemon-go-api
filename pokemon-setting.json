@@ -285,9 +285,9 @@
         "key": "VENUSAUR:VENUSAUR_COPY_2019",
         "pokemonId": "VENUSAUR",
         "dexNumber": 3,
-        "name": "Florizarre",
+        "name": "Florizarre Copy 2019",
         "names": {
-          "fr": "Florizarre"
+          "fr": "Florizarre Copy 2019"
         },
         "speciesNames": {
           "fr": "Florizarre"
@@ -332,7 +332,7 @@
         "isUltraBeast": false,
         "form": "VENUSAUR_COPY_2019",
         "isDefault": false,
-        "isCostume": false,
+        "isCostume": true,
         "parentPokemonId": "IVYSAUR",
         "encounter": {
           "stardustCaptureReward": 500
@@ -460,9 +460,9 @@
         "key": "CHARMANDER:CHARMANDER_GOGGLES_2026",
         "pokemonId": "CHARMANDER",
         "dexNumber": 4,
-        "name": "Salamèche",
+        "name": "Salameche Goggles 2026",
         "names": {
-          "fr": "Salamèche"
+          "fr": "Salameche Goggles 2026"
         },
         "speciesNames": {
           "fr": "Salamèche"
@@ -508,7 +508,7 @@
         "isUltraBeast": false,
         "form": "CHARMANDER_GOGGLES_2026",
         "isDefault": false,
-        "isCostume": false,
+        "isCostume": true,
         "encounter": {
           "stardustCaptureReward": 100
         }
@@ -585,9 +585,9 @@
         "key": "CHARMELEON:CHARMELEON_GOGGLES_2026",
         "pokemonId": "CHARMELEON",
         "dexNumber": 5,
-        "name": "Reptincel",
+        "name": "Reptincel Goggles 2026",
         "names": {
-          "fr": "Reptincel"
+          "fr": "Reptincel Goggles 2026"
         },
         "speciesNames": {
           "fr": "Reptincel"
@@ -635,7 +635,7 @@
         "isUltraBeast": false,
         "form": "CHARMELEON_GOGGLES_2026",
         "isDefault": false,
-        "isCostume": false,
+        "isCostume": true,
         "parentPokemonId": "CHARMANDER",
         "encounter": {
           "stardustCaptureReward": 300
@@ -796,9 +796,9 @@
         "key": "CHARIZARD:CHARIZARD_COPY_2019",
         "pokemonId": "CHARIZARD",
         "dexNumber": 6,
-        "name": "Dracaufeu",
+        "name": "Dracaufeu Copy 2019",
         "names": {
-          "fr": "Dracaufeu"
+          "fr": "Dracaufeu Copy 2019"
         },
         "speciesNames": {
           "fr": "Dracaufeu"
@@ -848,7 +848,7 @@
         "isUltraBeast": false,
         "form": "CHARIZARD_COPY_2019",
         "isDefault": false,
-        "isCostume": false,
+        "isCostume": true,
         "parentPokemonId": "CHARMELEON",
         "encounter": {
           "stardustCaptureReward": 500
@@ -859,9 +859,9 @@
         "key": "CHARIZARD:CHARIZARD_GOGGLES_2026",
         "pokemonId": "CHARIZARD",
         "dexNumber": 6,
-        "name": "Dracaufeu",
+        "name": "Dracaufeu Goggles 2026",
         "names": {
-          "fr": "Dracaufeu"
+          "fr": "Dracaufeu Goggles 2026"
         },
         "speciesNames": {
           "fr": "Dracaufeu"
@@ -937,7 +937,7 @@
         "isUltraBeast": false,
         "form": "CHARIZARD_GOGGLES_2026",
         "isDefault": false,
-        "isCostume": false,
+        "isCostume": true,
         "parentPokemonId": "CHARMELEON",
         "encounter": {
           "stardustCaptureReward": 500
@@ -1238,9 +1238,9 @@
         "key": "BLASTOISE:BLASTOISE_COPY_2019",
         "pokemonId": "BLASTOISE",
         "dexNumber": 9,
-        "name": "Tortank",
+        "name": "Tortank Copy 2019",
         "names": {
-          "fr": "Tortank"
+          "fr": "Tortank Copy 2019"
         },
         "speciesNames": {
           "fr": "Tortank"
@@ -1295,7 +1295,7 @@
         "isUltraBeast": false,
         "form": "BLASTOISE_COPY_2019",
         "isDefault": false,
-        "isCostume": false,
+        "isCostume": true,
         "parentPokemonId": "WARTORTLE",
         "encounter": {
           "stardustCaptureReward": 500
@@ -2961,9 +2961,9 @@
         "key": "PIKACHU:PIKACHU_COPY_2019",
         "pokemonId": "PIKACHU",
         "dexNumber": 25,
-        "name": "Pikachu",
+        "name": "Pikachu Copy 2019",
         "names": {
-          "fr": "Pikachu"
+          "fr": "Pikachu Copy 2019"
         },
         "speciesNames": {
           "fr": "Pikachu"
@@ -3009,7 +3009,7 @@
         "isUltraBeast": false,
         "form": "PIKACHU_COPY_2019",
         "isDefault": false,
-        "isCostume": false,
+        "isCostume": true,
         "parentPokemonId": "PICHU",
         "encounter": {
           "stardustCaptureReward": 100
@@ -9703,9 +9703,9 @@
         "key": "PSYDUCK:PSYDUCK_SWIM_2025",
         "pokemonId": "PSYDUCK",
         "dexNumber": 54,
-        "name": "Psykokwak",
+        "name": "Psykokwak Swim 2025",
         "names": {
-          "fr": "Psykokwak"
+          "fr": "Psykokwak Swim 2025"
         },
         "speciesNames": {
           "fr": "Psykokwak"
@@ -9746,7 +9746,7 @@
         "isUltraBeast": false,
         "form": "PSYDUCK_SWIM_2025",
         "isDefault": false,
-        "isCostume": false,
+        "isCostume": true,
         "encounter": {
           "stardustCaptureReward": 100
         }
