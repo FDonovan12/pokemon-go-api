@@ -828,8 +828,8 @@ export interface IapItemDisplayData {
     imageUrl?:               string;
     category?:               CategoryEnum;
     sale?:                   boolean;
-    useEnvironmentPrefix?:   boolean;
     maxLevel?:               number;
+    useEnvironmentPrefix?:   boolean;
     webstoreSkuId?:          string;
     webstoreSkuPriceE6?:     number;
 }
@@ -2483,7 +2483,7 @@ export interface MapDisplaySettings {
 
 export interface MapDisplaySettingData {
     showEnhancedSky: boolean;
-    eventThemeName:  string;
+    mapEffectName:   string;
 }
 
 export interface MapObjectsInteractionRangeSettings {
@@ -4368,8 +4368,6 @@ export interface VistaGeneralSettingData {
     isVistaEncounterEnabled: boolean;
     isVistaMapEnabled:       boolean;
     isVistaSpawnsEnabled:    boolean;
-    themeOverride:           string;
-    environmentSeason:       string;
 }
 
 export interface BattleAnimationSettings {

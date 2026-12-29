@@ -589,12 +589,12 @@ export interface RaidMoveDynamaxMove {
 }
 
 export interface PokemonSetting {
-    base:      BaseElement;
-    same:      Same[];
+    base:      PokemonSettingBase;
+    same:      PokemonSettingSame[];
     different: Different[];
 }
 
-export interface BaseElement {
+export interface PokemonSettingBase {
     id:                  string;
     key:                 string;
     pokemonId:           string;
@@ -606,7 +606,7 @@ export interface BaseElement {
     isBattleOnly:        boolean;
     generation:          number;
     slug:                string;
-    imageId:             number;
+    imageId:             ImageId;
     image:               string;
     imageShiny:          string;
     hasOwnImage:         boolean;
@@ -627,9 +627,9 @@ export interface BaseElement {
     isDefault:           boolean;
     isCostume:           boolean;
     encounter:           Encounter;
-    mega?:               Mega[];
+    mega:                Mega[];
     parentPokemonId?:    string;
-    tempEvoOverrides?:   SameTempEvoOverride[];
+    tempEvoOverrides?:   PurpleTempEvoOverride[];
     variantNames?:       Names;
 }
 
@@ -642,6 +642,8 @@ export interface EvolutionId {
     form:      string;
 }
 
+export type ImageId = number | string;
+
 export interface Mega {
     name:        string;
     slug:        string;
@@ -652,14 +654,14 @@ export interface Mega {
     megaAttack?: AcidSpray;
 }
 
-export interface SameTempEvoOverride {
+export interface PurpleTempEvoOverride {
     tempEvoId?:              TempEvoId;
     stats?:                  Stats;
     averageHeightM?:         number;
     averageWeightKg?:        number;
     typeOverride1?:          string;
     typeOverride2?:          string;
-    camera?:                 Camera;
+    camera?:                 PurpleCamera;
     modelScaleV2?:           number;
     modelHeight?:            number;
     buddyOffsetMale?:        number[];
@@ -670,7 +672,7 @@ export interface SameTempEvoOverride {
     buddyPortraitRotation?:  number[];
 }
 
-export interface Camera {
+export interface PurpleCamera {
     cylinderRadiusM?: number;
     cylinderHeightM?: number;
     cylinderGroundM?: number;
@@ -684,11 +686,11 @@ export enum TempEvoId {
 }
 
 export interface Different {
-    base: PurpleBase;
-    same: BaseElement[];
+    base: DifferentBase;
+    same: DifferentSame[];
 }
 
-export interface PurpleBase {
+export interface DifferentBase {
     id:                  string;
     key:                 string;
     pokemonId:           string;
@@ -723,16 +725,88 @@ export interface PurpleBase {
     isCostume:           boolean;
     encounter:           Encounter;
     parentPokemonId?:    string;
-    tempEvoOverrides?:   PurpleTempEvoOverride[];
+    tempEvoOverrides?:   FluffyTempEvoOverride[];
 }
 
-export type ImageId = number | string;
-
-export interface PurpleTempEvoOverride {
+export interface FluffyTempEvoOverride {
     raidBossDistanceOffset: number;
 }
 
-export interface Same {
+export interface DifferentSame {
+    id:                  string;
+    key:                 string;
+    pokemonId:           PokemonId;
+    dexNumber:           number;
+    name:                Family;
+    names:               Names;
+    speciesNames:        Names;
+    formOrder:           number;
+    isBattleOnly:        boolean;
+    generation:          number;
+    slug:                string;
+    imageId:             number;
+    image:               string;
+    imageShiny:          string;
+    hasOwnImage:         boolean;
+    types:               PokemonTypeElement[];
+    stats:               Stats;
+    quickMoves:          QuickMove[];
+    cinematicMoves:      CinematicMove[];
+    eliteQuickMove:      string[];
+    eliteCinematicMove:  any[];
+    nonTmCinematicMoves: any[];
+    hasMega:             boolean;
+    evolutionIds:        EvolutionId[];
+    family:              Family;
+    isLegendary:         boolean;
+    isMythical:          boolean;
+    isUltraBeast:        boolean;
+    form:                string;
+    isDefault:           boolean;
+    isCostume:           boolean;
+    parentPokemonId?:    ParentPokemonId;
+    encounter:           Encounter;
+}
+
+export enum CinematicMove {
+    BodySlam = "BODY_SLAM",
+    Dig = "DIG",
+    Discharge = "DISCHARGE",
+    Fly = "FLY",
+    NightShade = "NIGHT_SHADE",
+    PowerGem = "POWER_GEM",
+    RockBlast = "ROCK_BLAST",
+    SludgeWave = "SLUDGE_WAVE",
+    Thunderbolt = "THUNDERBOLT",
+    WildCharge = "WILD_CHARGE",
+}
+
+export enum Family {
+    Axoloto = "Axoloto",
+    Corayon = "Corayon",
+    Pikachu = "Pikachu",
+}
+
+export enum ParentPokemonId {
+    Pichu = "PICHU",
+}
+
+export enum PokemonId {
+    Corsola = "CORSOLA",
+    Pikachu = "PIKACHU",
+    Wooper = "WOOPER",
+}
+
+export enum QuickMove {
+    AstonishFast = "ASTONISH_FAST",
+    MudShotFast = "MUD_SHOT_FAST",
+    PoisonJabFast = "POISON_JAB_FAST",
+    QuickAttackFast = "QUICK_ATTACK_FAST",
+    TackleFast = "TACKLE_FAST",
+    ThunderShockFast = "THUNDER_SHOCK_FAST",
+}
+
+export interface PokemonSettingSame {
     id:                  string;
     key:                 string;
     pokemonId:           string;
@@ -768,6 +842,29 @@ export interface Same {
     parentPokemonId?:    string;
     tempEvoOverrides?:   SameTempEvoOverride[];
     variantNames?:       Names;
+}
+
+export interface SameTempEvoOverride {
+    tempEvoId?:              TempEvoId;
+    stats?:                  Stats;
+    averageHeightM?:         number;
+    averageWeightKg?:        number;
+    typeOverride1?:          string;
+    typeOverride2?:          string;
+    camera?:                 FluffyCamera;
+    modelScaleV2?:           number;
+    modelHeight?:            number;
+    specialMove?:            string;
+    buddyPortraitOffset?:    number[];
+    raidBossDistanceOffset?: number;
+    buddyOffsetMale?:        number[];
+    buddyOffsetFemale?:      number[];
+    buddyPortraitRotation?:  number[];
+}
+
+export interface FluffyCamera {
+    cylinderRadiusM?: number;
+    cylinderHeightM?: number;
 }
 
 export interface Pokestop {

@@ -3,7 +3,7 @@
     "templateId": "MAP_DISPLAY_SETTINGS",
     "data": {
       "showEnhancedSky": true,
-      "eventThemeName": "winter"
+      "mapEffectName": "fx_map_fireworks"
     }
   }
 ]
