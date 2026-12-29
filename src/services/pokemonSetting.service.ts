@@ -285,7 +285,13 @@ async function enrichForm(
         !isDefault && hasOwnImage
             ? ((await fetchFormFrenchName(form.slugify())) ?? slug.titleCase())
             : speciesName;
-    const formData = isSpeciesForm ? null : await pokeApiClient.fetchPokemonForm(form.slugify());
+
+    const isCostume = isCostumeForm(pokemonId, entry.rawForm) || isCostumeForm(pokemonId, form);
+    const rawDataForm = await pokeApiClient.fetchPokemonForm(form.slugify());
+    if (!rawDataForm && !isSpeciesForm && !isCostume) {
+        console.log(form.slugify());
+    }
+    const formData = isSpeciesForm ? null : rawDataForm;
     const variantName = formData?.names?.find((n) => n.language.name === 'fr')?.name;
 
     return {
@@ -331,7 +337,7 @@ async function enrichForm(
         isUltraBeast: data.pokemonClass === 'POKEMON_CLASS_ULTRA_BEAST',
         form,
         isDefault,
-        isCostume: isCostumeForm(pokemonId, entry.rawForm) || isCostumeForm(pokemonId, form),
+        isCostume,
         parentPokemonId: data.parentPokemonId,
         encounter: {
             stardustCaptureReward: (data.encounter?.bonusStardustCaptureReward ?? 0) + 100,
@@ -370,7 +376,7 @@ export type SpeciesForms = FormGroup & { different: FormGroup[] };
 
 const compareId = (a: PokemonForm, b: PokemonForm) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
 const compareOrder = (a: PokemonForm, b: PokemonForm) =>
-    a.formOrder - b.formOrder || compareId(a, b);
+    a.formOrder < b.formOrder ? -1 : a.formOrder > b.formOrder ? 1 : compareId(a, b);
 const sorted = (values: readonly string[]) => [...values].sort();
 
 /** Deux formes avec la même signature ont les mêmes stats, types et attaques. */
@@ -412,7 +418,7 @@ export function groupSpeciesForms(forms: PokemonForm[]): SpeciesForms {
             const base = pickRepresentative(members);
             return { base, same: members.filter((member) => member !== base).sort(compareOrder) };
         })
-        .sort((a, b) => compareId(a.base, b.base));
+        .sort((a, b) => compareOrder(a.base, b.base));
 
     return {
         base: reference,
@@ -442,7 +448,25 @@ export const GLOBAL_FORM_RENAMES: [string, string][] = [
 ];
 
 /** Formes absentes de la sortie (noms après renommage). */
-export const EXCLUDED_FORMS = new Set(['ZYGARDE_10_POWER_CONSTRUCT', 'ZYGARDE_50_POWER_CONSTRUCT']);
+export const EXCLUDED_FORMS = new Set([
+    'ZYGARDE_10_POWER_CONSTRUCT',
+    'ZYGARDE_50_POWER_CONSTRUCT',
+    'MINIOR_METEOR_BLUE',
+    'MINIOR_METEOR_ORANGE',
+    'MINIOR_METEOR_GREEN',
+    'MINIOR_METEOR',
+    'MINIOR_METEOR_VIOLET',
+    'MINIOR_METEOR_INDIGO',
+    'MINIOR_METEOR_YELLOW',
+    'ROCKRUFF_DUSK',
+    'LATIAS_S',
+    'LATIOS_S',
+    'RAIKOU_S',
+    'ENTEI_S',
+    'SUICUNE_S',
+    'LUGIA_S',
+    'HO_OH_S',
+]);
 
 /** Seulement les espèces que PokeAPI ne résout pas, ou pas comme on le veut. */
 export const DEFAULT_FORMS: Record<string, string> = Object.fromEntries(
@@ -481,6 +505,16 @@ export const FORM_OVERRIDES: Record<string, FormOverride> = {
     // Nom attendu par PokeAPI pour l'image (le costume est détecté via rawForm)
     PIKACHU: { normalizeForm: (form) => form.replace('DOCTOR', 'PHD') },
     TAUROS: { normalizeForm: (form) => (form.includes('TAUROS_PALDEA') ? `${form}_BREED` : form) },
+    SQUAWKABILLY: { normalizeForm: (form) => `${form}_PLUMAGE` },
+    DUDUNSPARCE: { normalizeForm: (form) => `${form}_SEGMENT` },
+    CHERRIM: { normalizeForm: (form) => (form.includes('SUNNY') ? `CHERRIM_SUNSHINE` : form) },
+    SHELLOS: { normalizeForm: (form) => form.replace('_SEA', '') },
+    GASTRODON: { normalizeForm: (form) => form.replace('_SEA', '') },
+    MINIOR: {
+        normalizeForm: (form) => (form.includes('MINIOR_METEOR_RED') ? `MINIOR_RED_METEOR` : form),
+    },
+    minior: { normalizeForm: (form) => (form.includes('TAUROS_PALDEA') ? `${form}_BREED` : form) },
+    UNOWN: { normalizeForm: (form) => form.replace('_MARK', '').replace('_POINT', '') },
     CALYREX: { normalizeForm: (form) => form.replace('_RIDER', '') },
     ORICORIO: { normalizeForm: (form) => (form === 'ORICORIO_POMPOM' ? 'ORICORIO_POM_POM' : form) },
     ZACIAN: heroOrSwordShield('BEHEMOTH_BLADE'),
@@ -496,6 +530,19 @@ export const FORM_OVERRIDES: Record<string, FormOverride> = {
         patch: (entry) => {
             if (entry.form.includes('KELDEO_RESOLUTE'))
                 entry.data.nonTmCinematicMoves = ['SECRET_SWORD'];
+        },
+    },
+    ROCKRUFF: {
+        patch: (entry) => {
+            const data = entry.data.evolutionBranch ?? [];
+            data.push({
+                evolution: 'LYCANROC',
+                candyCost: 50,
+                form: 'LYCANROC_DUSK',
+                priority: 10,
+                onlyDuskPeriod: true,
+            });
+            return data;
         },
     },
     DIALGA: {
