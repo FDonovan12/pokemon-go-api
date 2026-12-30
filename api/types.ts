@@ -497,6 +497,9 @@ export interface Dynamax {
     image:                    string;
     imageShiny:               string;
     slug:                     string;
+    names:                    Names;
+    hasOwnImage:              boolean;
+    speciesNames:             Names;
     types:                    PokemonTypeElement[];
     stats:                    Stats;
     quickMoves:               { [key: string]: AcidSpray };
@@ -505,6 +508,7 @@ export interface Dynamax {
     hasOnlyPokemonBasedMoves: boolean;
     familyId:                 string;
     form:                     string;
+    variantNames?:            Names;
     isReleased?:              boolean;
 }
 

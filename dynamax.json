@@ -6,6 +6,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/3.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/3.png",
     "slug": "florizarre",
+    "names": {
+      "fr": "Florizarre"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Florizarre"
+    },
     "types": [
       "Plante",
       "Poison"
@@ -70,6 +77,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/6.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/6.png",
     "slug": "dracaufeu",
+    "names": {
+      "fr": "Dracaufeu"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Dracaufeu"
+    },
     "types": [
       "Feu",
       "Vol"
@@ -200,6 +214,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/9.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/9.png",
     "slug": "tortank",
+    "names": {
+      "fr": "Tortank"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Tortank"
+    },
     "types": [
       "Eau"
     ],
@@ -305,6 +326,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/12.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/12.png",
     "slug": "papilusion",
+    "names": {
+      "fr": "Papilusion"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Papilusion"
+    },
     "types": [
       "Insecte",
       "Vol"
@@ -396,6 +424,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/26.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/26.png",
     "slug": "raichu",
+    "names": {
+      "fr": "Raichu"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Raichu"
+    },
     "types": [
       "Électrik"
     ],
@@ -498,6 +533,16 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10102.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10102.png",
     "slug": "sablaireau-alola",
+    "names": {
+      "fr": "Sablaireau d’Alola"
+    },
+    "hasOwnImage": true,
+    "variantNames": {
+      "fr": "Sablaireau d’Alola"
+    },
+    "speciesNames": {
+      "fr": "Sablaireau"
+    },
     "types": [
       "Glace",
       "Acier"
@@ -604,6 +649,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/59.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/59.png",
     "slug": "arcanin",
+    "names": {
+      "fr": "Arcanin"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Arcanin"
+    },
     "types": [
       "Feu"
     ],
@@ -721,6 +773,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/65.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/65.png",
     "slug": "alakazam",
+    "names": {
+      "fr": "Alakazam"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Alakazam"
+    },
     "types": [
       "Psy"
     ],
@@ -811,6 +870,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/68.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/68.png",
     "slug": "mackogneur",
+    "names": {
+      "fr": "Mackogneur"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Mackogneur"
+    },
     "types": [
       "Combat"
     ],
@@ -901,6 +967,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/94.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/94.png",
     "slug": "ectoplasma",
+    "names": {
+      "fr": "Ectoplasma"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Ectoplasma"
+    },
     "types": [
       "Spectre",
       "Poison"
@@ -1004,6 +1077,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/99.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/99.png",
     "slug": "krabboss",
+    "names": {
+      "fr": "Krabboss"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Krabboss"
+    },
     "types": [
       "Eau"
     ],
@@ -1109,6 +1189,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/106.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/106.png",
     "slug": "kicklee",
+    "names": {
+      "fr": "Kicklee"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Kicklee"
+    },
     "types": [
       "Combat"
     ],
@@ -1184,6 +1271,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/107.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/107.png",
     "slug": "tygnon",
+    "names": {
+      "fr": "Tygnon"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Tygnon"
+    },
     "types": [
       "Combat"
     ],
@@ -1274,6 +1368,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/121.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/121.png",
     "slug": "staross",
+    "names": {
+      "fr": "Staross"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Staross"
+    },
     "types": [
       "Eau",
       "Psy"
@@ -1392,6 +1493,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/130.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/130.png",
     "slug": "leviator",
+    "names": {
+      "fr": "Léviator"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Léviator"
+    },
     "types": [
       "Eau",
       "Vol"
@@ -1510,6 +1618,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/134.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/134.png",
     "slug": "aquali",
+    "names": {
+      "fr": "Aquali"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Aquali"
+    },
     "types": [
       "Eau"
     ],
@@ -1561,6 +1676,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/135.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/135.png",
     "slug": "voltali",
+    "names": {
+      "fr": "Voltali"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Voltali"
+    },
     "types": [
       "Électrik"
     ],
@@ -1624,6 +1746,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/136.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/136.png",
     "slug": "pyroli",
+    "names": {
+      "fr": "Pyroli"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Pyroli"
+    },
     "types": [
       "Feu"
     ],
@@ -1687,6 +1816,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/139.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/139.png",
     "slug": "amonistar",
+    "names": {
+      "fr": "Amonistar"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Amonistar"
+    },
     "types": [
       "Roche",
       "Eau"
@@ -1793,6 +1929,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/141.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/141.png",
     "slug": "kabutops",
+    "names": {
+      "fr": "Kabutops"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Kabutops"
+    },
     "types": [
       "Roche",
       "Eau"
@@ -1926,6 +2069,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/143.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/143.png",
     "slug": "ronflex",
+    "names": {
+      "fr": "Ronflex"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Ronflex"
+    },
     "types": [
       "Normal"
     ],
@@ -2043,6 +2193,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/144.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/144.png",
     "slug": "artikodin",
+    "names": {
+      "fr": "Artikodin"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Artikodin"
+    },
     "types": [
       "Glace",
       "Vol"
@@ -2119,6 +2276,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/145.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/145.png",
     "slug": "electhor",
+    "names": {
+      "fr": "Électhor"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Électhor"
+    },
     "types": [
       "Électrik",
       "Vol"
@@ -2183,6 +2347,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/146.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/146.png",
     "slug": "sulfura",
+    "names": {
+      "fr": "Sulfura"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Sulfura"
+    },
     "types": [
       "Feu",
       "Vol"
@@ -2262,6 +2433,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/164.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/164.png",
     "slug": "noarfang",
+    "names": {
+      "fr": "Noarfang"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Noarfang"
+    },
     "types": [
       "Normal",
       "Vol"
@@ -2341,6 +2519,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/196.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/196.png",
     "slug": "mentali",
+    "names": {
+      "fr": "Mentali"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Mentali"
+    },
     "types": [
       "Psy"
     ],
@@ -2404,6 +2589,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/197.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/197.png",
     "slug": "noctali",
+    "names": {
+      "fr": "Noctali"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Noctali"
+    },
     "types": [
       "Ténèbres"
     ],
@@ -2467,6 +2659,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/213.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/213.png",
     "slug": "caratroc",
+    "names": {
+      "fr": "Caratroc"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Caratroc"
+    },
     "types": [
       "Insecte",
       "Roche"
@@ -2546,6 +2745,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/237.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/237.png",
     "slug": "kapoera",
+    "names": {
+      "fr": "Kapoera"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Kapoera"
+    },
     "types": [
       "Combat"
     ],
@@ -2609,6 +2815,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/242.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/242.png",
     "slug": "leuphorie",
+    "names": {
+      "fr": "Leuphorie"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Leuphorie"
+    },
     "types": [
       "Normal"
     ],
@@ -2687,6 +2900,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/243.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/243.png",
     "slug": "raikou",
+    "names": {
+      "fr": "Raikou"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Raikou"
+    },
     "types": [
       "Électrik"
     ],
@@ -2750,6 +2970,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/244.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/244.png",
     "slug": "entei",
+    "names": {
+      "fr": "Entei"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Entei"
+    },
     "types": [
       "Feu"
     ],
@@ -2813,6 +3040,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/245.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/245.png",
     "slug": "suicune",
+    "names": {
+      "fr": "Suicune"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Suicune"
+    },
     "types": [
       "Eau"
     ],
@@ -2972,6 +3206,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/249.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/249.png",
     "slug": "lugia",
+    "names": {
+      "fr": "Lugia"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Lugia"
+    },
     "types": [
       "Psy",
       "Vol"
@@ -3051,6 +3292,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/250.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/250.png",
     "slug": "ho-oh",
+    "names": {
+      "fr": "Ho-Oh"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Ho-Oh"
+    },
     "types": [
       "Feu",
       "Vol"
@@ -3184,6 +3432,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/282.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/282.png",
     "slug": "gardevoir",
+    "names": {
+      "fr": "Gardevoir"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Gardevoir"
+    },
     "types": [
       "Psy",
       "Fée"
@@ -3317,6 +3572,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/302.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/302.png",
     "slug": "tenefix",
+    "names": {
+      "fr": "Ténéfix"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Ténéfix"
+    },
     "types": [
       "Ténèbres",
       "Spectre"
@@ -3396,6 +3658,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/321.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/321.png",
     "slug": "wailord",
+    "names": {
+      "fr": "Wailord"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Wailord"
+    },
     "types": [
       "Eau"
     ],
@@ -3501,6 +3770,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/330.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/330.png",
     "slug": "libegon",
+    "names": {
+      "fr": "Libégon"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Libégon"
+    },
     "types": [
       "Sol",
       "Dragon"
@@ -3592,6 +3868,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/350.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/350.png",
     "slug": "milobellus",
+    "names": {
+      "fr": "Milobellus"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Milobellus"
+    },
     "types": [
       "Eau"
     ],
@@ -3670,6 +3953,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/365.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/365.png",
     "slug": "kaimorse",
+    "names": {
+      "fr": "Kaimorse"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Kaimorse"
+    },
     "types": [
       "Glace",
       "Eau"
@@ -3761,6 +4051,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/376.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/376.png",
     "slug": "metalosse",
+    "names": {
+      "fr": "Métalosse"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Métalosse"
+    },
     "types": [
       "Acier",
       "Psy"
@@ -3894,6 +4191,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/377.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/377.png",
     "slug": "regirock",
+    "names": {
+      "fr": "Regirock"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Regirock"
+    },
     "types": [
       "Roche"
     ],
@@ -3999,6 +4303,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/378.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/378.png",
     "slug": "regice",
+    "names": {
+      "fr": "Regice"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Regice"
+    },
     "types": [
       "Glace"
     ],
@@ -4104,6 +4415,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/379.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/379.png",
     "slug": "registeel",
+    "names": {
+      "fr": "Registeel"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Registeel"
+    },
     "types": [
       "Acier"
     ],
@@ -4209,6 +4527,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/380.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/380.png",
     "slug": "latias",
+    "names": {
+      "fr": "Latias"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Latias"
+    },
     "types": [
       "Dragon",
       "Psy"
@@ -4315,6 +4640,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/381.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/381.png",
     "slug": "latios",
+    "names": {
+      "fr": "Latios"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Latios"
+    },
     "types": [
       "Dragon",
       "Psy"
@@ -4394,6 +4726,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/416.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/416.png",
     "slug": "apireine",
+    "names": {
+      "fr": "Apireine"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Apireine"
+    },
     "types": [
       "Insecte",
       "Vol"
@@ -4512,6 +4851,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/461.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/461.png",
     "slug": "dimoret",
+    "names": {
+      "fr": "Dimoret"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Dimoret"
+    },
     "types": [
       "Ténèbres",
       "Glace"
@@ -4603,6 +4949,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/464.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/464.png",
     "slug": "rhinastoc",
+    "names": {
+      "fr": "Rhinastoc"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Rhinastoc"
+    },
     "types": [
       "Sol",
       "Roche"
@@ -4682,6 +5035,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/466.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/466.png",
     "slug": "elekable",
+    "names": {
+      "fr": "Élekable"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Élekable"
+    },
     "types": [
       "Électrik"
     ],
@@ -4760,6 +5120,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/467.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/467.png",
     "slug": "maganon",
+    "names": {
+      "fr": "Maganon"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Maganon"
+    },
     "types": [
       "Feu"
     ],
@@ -4838,6 +5205,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/470.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/470.png",
     "slug": "phyllali",
+    "names": {
+      "fr": "Phyllali"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Phyllali"
+    },
     "types": [
       "Plante"
     ],
@@ -4928,6 +5302,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/471.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/471.png",
     "slug": "givrali",
+    "names": {
+      "fr": "Givrali"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Givrali"
+    },
     "types": [
       "Glace"
     ],
@@ -4991,6 +5372,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/475.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/475.png",
     "slug": "gallame",
+    "names": {
+      "fr": "Gallame"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Gallame"
+    },
     "types": [
       "Psy",
       "Combat"
@@ -5109,6 +5497,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/480.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/480.png",
     "slug": "crehelf",
+    "names": {
+      "fr": "Créhelf"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Créhelf"
+    },
     "types": [
       "Psy"
     ],
@@ -5172,6 +5567,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/481.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/481.png",
     "slug": "crefollet",
+    "names": {
+      "fr": "Créfollet"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Créfollet"
+    },
     "types": [
       "Psy"
     ],
@@ -5235,6 +5637,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/482.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/482.png",
     "slug": "crefadet",
+    "names": {
+      "fr": "Créfadet"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Créfadet"
+    },
     "types": [
       "Psy"
     ],
@@ -5298,6 +5707,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/483.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/483.png",
     "slug": "dialga",
+    "names": {
+      "fr": "Dialga"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Dialga"
+    },
     "types": [
       "Acier",
       "Dragon"
@@ -5377,6 +5793,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/484.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/484.png",
     "slug": "palkia",
+    "names": {
+      "fr": "Palkia"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Palkia"
+    },
     "types": [
       "Eau",
       "Dragon"
@@ -5441,6 +5864,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/521.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/521.png",
     "slug": "deflaisan",
+    "names": {
+      "fr": "Déflaisan"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Déflaisan"
+    },
     "types": [
       "Normal",
       "Vol"
@@ -5520,6 +5950,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/526.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/526.png",
     "slug": "gigalithe",
+    "names": {
+      "fr": "Gigalithe"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Gigalithe"
+    },
     "types": [
       "Roche"
     ],
@@ -5625,6 +6062,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/528.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/528.png",
     "slug": "rhinolove",
+    "names": {
+      "fr": "Rhinolove"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Rhinolove"
+    },
     "types": [
       "Psy",
       "Vol"
@@ -5704,6 +6148,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/530.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/530.png",
     "slug": "minotaupe",
+    "names": {
+      "fr": "Minotaupe"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Minotaupe"
+    },
     "types": [
       "Sol",
       "Acier"
@@ -5795,6 +6246,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/547.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/547.png",
     "slug": "farfaduvet",
+    "names": {
+      "fr": "Farfaduvet"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Farfaduvet"
+    },
     "types": [
       "Plante",
       "Fée"
@@ -5886,6 +6344,16 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/555.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/555.png",
     "slug": "darumacho",
+    "names": {
+      "fr": "Darumacho"
+    },
+    "hasOwnImage": true,
+    "variantNames": {
+      "fr": "Darumacho Normal"
+    },
+    "speciesNames": {
+      "fr": "Darumacho"
+    },
     "types": [
       "Feu"
     ],
@@ -5976,6 +6444,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/569.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/569.png",
     "slug": "miasmax",
+    "names": {
+      "fr": "Miasmax"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Miasmax"
+    },
     "types": [
       "Poison"
     ],
@@ -6054,6 +6529,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/615.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/615.png",
     "slug": "hexagel",
+    "names": {
+      "fr": "Hexagel"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Hexagel"
+    },
     "types": [
       "Glace"
     ],
@@ -6117,6 +6599,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/635.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/635.png",
     "slug": "trioxhydre",
+    "names": {
+      "fr": "Trioxhydre"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Trioxhydre"
+    },
     "types": [
       "Ténèbres",
       "Dragon"
@@ -6196,6 +6685,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/678.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/678.png",
     "slug": "mistigrix",
+    "names": {
+      "fr": "Mistigrix"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Mistigrix"
+    },
     "types": [
       "Psy"
     ],
@@ -6274,6 +6770,16 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10025.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10025.png",
     "slug": "mistigrix-female",
+    "names": {
+      "fr": "Mistigrix Femelle"
+    },
+    "hasOwnImage": true,
+    "variantNames": {
+      "fr": "Mistigrix Femelle"
+    },
+    "speciesNames": {
+      "fr": "Mistigrix"
+    },
     "types": [
       "Psy"
     ],
@@ -6379,6 +6885,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/687.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/687.png",
     "slug": "sepiatroce",
+    "names": {
+      "fr": "Sepiatroce"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Sepiatroce"
+    },
     "types": [
       "Ténèbres",
       "Psy"
@@ -6470,6 +6983,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/700.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/700.png",
     "slug": "nymphali",
+    "names": {
+      "fr": "Nymphali"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Nymphali"
+    },
     "types": [
       "Fée"
     ],
@@ -6560,6 +7080,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/763.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/763.png",
     "slug": "sucreine",
+    "names": {
+      "fr": "Sucreine"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Sucreine"
+    },
     "types": [
       "Plante"
     ],
@@ -6650,6 +7177,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/766.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/766.png",
     "slug": "quartermac",
+    "names": {
+      "fr": "Quartermac"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Quartermac"
+    },
     "types": [
       "Combat"
     ],
@@ -6740,6 +7274,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/780.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/780.png",
     "slug": "draieul",
+    "names": {
+      "fr": "Draïeul"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Draïeul"
+    },
     "types": [
       "Normal",
       "Dragon"
@@ -6819,6 +7360,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/809.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/809.png",
     "slug": "melmetal",
+    "names": {
+      "fr": "Melmetal"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Melmetal"
+    },
     "types": [
       "Acier"
     ],
@@ -6870,6 +7418,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/812.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/812.png",
     "slug": "gorythmic",
+    "names": {
+      "fr": "Gorythmic"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Gorythmic"
+    },
     "types": [
       "Plante"
     ],
@@ -6948,6 +7503,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/815.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/815.png",
     "slug": "pyrobut",
+    "names": {
+      "fr": "Pyrobut"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Pyrobut"
+    },
     "types": [
       "Feu"
     ],
@@ -7026,6 +7588,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/818.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/818.png",
     "slug": "lezargus",
+    "names": {
+      "fr": "Lézargus"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Lézargus"
+    },
     "types": [
       "Eau"
     ],
@@ -7104,6 +7673,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/820.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/820.png",
     "slug": "rongrigou",
+    "names": {
+      "fr": "Rongrigou"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Rongrigou"
+    },
     "types": [
       "Normal"
     ],
@@ -7236,6 +7812,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/823.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/823.png",
     "slug": "corvaillus",
+    "names": {
+      "fr": "Corvaillus"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Corvaillus"
+    },
     "types": [
       "Vol",
       "Acier"
@@ -7342,6 +7925,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/832.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/832.png",
     "slug": "moumouflon",
+    "names": {
+      "fr": "Moumouflon"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Moumouflon"
+    },
     "types": [
       "Normal"
     ],
@@ -7432,6 +8022,16 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/849.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/849.png",
     "slug": "salarsen",
+    "names": {
+      "fr": "Salarsen"
+    },
+    "hasOwnImage": true,
+    "variantNames": {
+      "fr": "Salarsen Forme Aigüe"
+    },
+    "speciesNames": {
+      "fr": "Salarsen"
+    },
     "types": [
       "Électrik",
       "Poison"
@@ -7523,6 +8123,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/851.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/851.png",
     "slug": "scolocendre",
+    "names": {
+      "fr": "Scolocendre"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Scolocendre"
+    },
     "types": [
       "Feu",
       "Insecte"
@@ -7602,6 +8209,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/858.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/858.png",
     "slug": "sorcilence",
+    "names": {
+      "fr": "Sorcilence"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Sorcilence"
+    },
     "types": [
       "Psy",
       "Fée"
@@ -7693,6 +8307,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/861.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/861.png",
     "slug": "angoliath",
+    "names": {
+      "fr": "Angoliath"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Angoliath"
+    },
     "types": [
       "Ténèbres",
       "Fée"
@@ -7784,6 +8405,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/870.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/870.png",
     "slug": "hexadron",
+    "names": {
+      "fr": "Hexadron"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Hexadron"
+    },
     "types": [
       "Combat"
     ],
@@ -7847,6 +8475,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/884.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/884.png",
     "slug": "duralugon",
+    "names": {
+      "fr": "Duralugon"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Duralugon"
+    },
     "types": [
       "Acier",
       "Dragon"
@@ -7926,6 +8561,16 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10191.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10191.png",
     "slug": "shifours-rapid-strike",
+    "names": {
+      "fr": "Shifours Style Mille Poings"
+    },
+    "hasOwnImage": true,
+    "variantNames": {
+      "fr": "Shifours Style Mille Poings"
+    },
+    "speciesNames": {
+      "fr": "Shifours"
+    },
     "types": [
       "Combat",
       "Eau"
@@ -8017,6 +8662,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/895.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/895.png",
     "slug": "regidrago",
+    "names": {
+      "fr": "Regidrago"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Regidrago"
+    },
     "types": [
       "Dragon"
     ],
@@ -8095,6 +8747,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/3.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/3.png",
     "slug": "florizarre",
+    "names": {
+      "fr": "Florizarre"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Florizarre"
+    },
     "types": [
       "Plante",
       "Poison"
@@ -8160,6 +8819,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/6.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/6.png",
     "slug": "dracaufeu",
+    "names": {
+      "fr": "Dracaufeu"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Dracaufeu"
+    },
     "types": [
       "Feu",
       "Vol"
@@ -8261,6 +8927,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/9.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/9.png",
     "slug": "tortank",
+    "names": {
+      "fr": "Tortank"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Tortank"
+    },
     "types": [
       "Eau"
     ],
@@ -8337,6 +9010,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/12.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/12.png",
     "slug": "papilusion",
+    "names": {
+      "fr": "Papilusion"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Papilusion"
+    },
     "types": [
       "Insecte",
       "Vol"
@@ -8414,6 +9094,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/25.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/25.png",
     "slug": "pikachu",
+    "names": {
+      "fr": "Pikachu"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Pikachu"
+    },
     "types": [
       "Électrik"
     ],
@@ -8490,6 +9177,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/52.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/52.png",
     "slug": "miaouss",
+    "names": {
+      "fr": "Miaouss"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Miaouss"
+    },
     "types": [
       "Normal"
     ],
@@ -8554,6 +9248,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/68.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/68.png",
     "slug": "mackogneur",
+    "names": {
+      "fr": "Mackogneur"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Mackogneur"
+    },
     "types": [
       "Combat"
     ],
@@ -8630,6 +9331,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/94.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/94.png",
     "slug": "ectoplasma",
+    "names": {
+      "fr": "Ectoplasma"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Ectoplasma"
+    },
     "types": [
       "Spectre",
       "Poison"
@@ -8719,6 +9427,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/99.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/99.png",
     "slug": "krabboss",
+    "names": {
+      "fr": "Krabboss"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Krabboss"
+    },
     "types": [
       "Eau"
     ],
@@ -8795,6 +9510,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/131.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/131.png",
     "slug": "lokhlass",
+    "names": {
+      "fr": "Lokhlass"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Lokhlass"
+    },
     "types": [
       "Eau",
       "Glace"
@@ -8884,6 +9606,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/143.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/143.png",
     "slug": "ronflex",
+    "names": {
+      "fr": "Ronflex"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Ronflex"
+    },
     "types": [
       "Normal"
     ],
@@ -8972,6 +9701,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/569.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/569.png",
     "slug": "miasmax",
+    "names": {
+      "fr": "Miasmax"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Miasmax"
+    },
     "types": [
       "Poison"
     ],
@@ -9036,6 +9772,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/812.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/812.png",
     "slug": "gorythmic",
+    "names": {
+      "fr": "Gorythmic"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Gorythmic"
+    },
     "types": [
       "Plante"
     ],
@@ -9100,6 +9843,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/815.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/815.png",
     "slug": "pyrobut",
+    "names": {
+      "fr": "Pyrobut"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Pyrobut"
+    },
     "types": [
       "Feu"
     ],
@@ -9164,6 +9914,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/818.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/818.png",
     "slug": "lezargus",
+    "names": {
+      "fr": "Lézargus"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Lézargus"
+    },
     "types": [
       "Eau"
     ],
@@ -9228,6 +9985,16 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10219.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10219.png",
     "slug": "salarsen",
+    "names": {
+      "fr": "Salarsen"
+    },
+    "hasOwnImage": true,
+    "variantNames": {
+      "fr": "Salarsen Forme Aigüe"
+    },
+    "speciesNames": {
+      "fr": "Salarsen"
+    },
     "types": [
       "Électrik",
       "Poison"
@@ -9305,6 +10072,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/861.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/861.png",
     "slug": "angoliath",
+    "names": {
+      "fr": "Angoliath"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Angoliath"
+    },
     "types": [
       "Ténèbres",
       "Fée"
@@ -9382,6 +10156,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/884.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/884.png",
     "slug": "duralugon",
+    "names": {
+      "fr": "Duralugon"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Duralugon"
+    },
     "types": [
       "Acier",
       "Dragon"
@@ -9447,6 +10228,16 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10188.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10188.png",
     "slug": "zacian-crowned",
+    "names": {
+      "fr": "Zacian Épée Suprême"
+    },
+    "hasOwnImage": true,
+    "variantNames": {
+      "fr": "Zacian Épée Suprême"
+    },
+    "speciesNames": {
+      "fr": "Zacian"
+    },
     "types": [
       "Fée",
       "Acier"
@@ -9512,6 +10303,16 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10189.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10189.png",
     "slug": "zamazenta-crowned",
+    "names": {
+      "fr": "Zamazenta Bouclier Suprême"
+    },
+    "hasOwnImage": true,
+    "variantNames": {
+      "fr": "Zamazenta Bouclier Suprême"
+    },
+    "speciesNames": {
+      "fr": "Zamazenta"
+    },
     "types": [
       "Combat",
       "Acier"
@@ -9577,6 +10378,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/890.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/890.png",
     "slug": "ethernatos",
+    "names": {
+      "fr": "Éthernatos"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Éthernatos"
+    },
     "types": [
       "Poison",
       "Dragon"
@@ -9642,6 +10450,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/809.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/809.png",
     "slug": "melmetal",
+    "names": {
+      "fr": "Melmetal"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Melmetal"
+    },
     "types": [
       "Acier"
     ],
@@ -9694,6 +10509,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/823.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/823.png",
     "slug": "corvaillus",
+    "names": {
+      "fr": "Corvaillus"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Corvaillus"
+    },
     "types": [
       "Vol",
       "Acier"
@@ -9771,6 +10593,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/826.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/826.png",
     "slug": "astronelle",
+    "names": {
+      "fr": "Astronelle"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Astronelle"
+    },
     "types": [
       "Insecte",
       "Psy"
@@ -9848,6 +10677,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/834.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/834.png",
     "slug": "torgamord",
+    "names": {
+      "fr": "Torgamord"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Torgamord"
+    },
     "types": [
       "Eau",
       "Roche"
@@ -9913,6 +10749,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/839.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/839.png",
     "slug": "monthracite",
+    "names": {
+      "fr": "Monthracite"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Monthracite"
+    },
     "types": [
       "Roche",
       "Feu"
@@ -9978,6 +10821,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/841.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/841.png",
     "slug": "pomdrapi",
+    "names": {
+      "fr": "Pomdrapi"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Pomdrapi"
+    },
     "types": [
       "Plante",
       "Dragon"
@@ -10043,6 +10893,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/842.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/842.png",
     "slug": "dratatin",
+    "names": {
+      "fr": "Dratatin"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Dratatin"
+    },
     "types": [
       "Plante",
       "Dragon"
@@ -10108,6 +10965,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/844.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/844.png",
     "slug": "dunaconda",
+    "names": {
+      "fr": "Dunaconda"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Dunaconda"
+    },
     "types": [
       "Sol"
     ],
@@ -10172,6 +11036,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/851.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/851.png",
     "slug": "scolocendre",
+    "names": {
+      "fr": "Scolocendre"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Scolocendre"
+    },
     "types": [
       "Feu",
       "Insecte"
@@ -10237,6 +11108,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/858.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/858.png",
     "slug": "sorcilence",
+    "names": {
+      "fr": "Sorcilence"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Sorcilence"
+    },
     "types": [
       "Psy",
       "Fée"
@@ -10314,6 +11192,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/869.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/869.png",
     "slug": "charmilly",
+    "names": {
+      "fr": "Charmilly"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Charmilly"
+    },
     "types": [
       "Fée"
     ],
@@ -10378,6 +11263,13 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/879.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/879.png",
     "slug": "pachyradjah",
+    "names": {
+      "fr": "Pachyradjah"
+    },
+    "hasOwnImage": true,
+    "speciesNames": {
+      "fr": "Pachyradjah"
+    },
     "types": [
       "Acier"
     ],
@@ -10442,6 +11334,16 @@
     "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10227.png",
     "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10227.png",
     "slug": "shifours-rapid-strike",
+    "names": {
+      "fr": "Shifours Style Mille Poings"
+    },
+    "hasOwnImage": true,
+    "variantNames": {
+      "fr": "Shifours Style Mille Poings"
+    },
+    "speciesNames": {
+      "fr": "Shifours"
+    },
     "types": [
       "Combat",
       "Eau"
