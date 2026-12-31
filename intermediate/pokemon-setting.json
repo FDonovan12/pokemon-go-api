@@ -33287,6 +33287,9 @@
       "speciesNames": {
         "fr": "Spinda"
       },
+      "variantNames": {
+        "fr": "Spinda 0"
+      },
       "formOrder": 1,
       "isBattleOnly": false,
       "generation": 3,
@@ -33335,12 +33338,15 @@
         "key": "SPINDA:SPINDA_01",
         "pokemonId": "SPINDA",
         "dexNumber": 327,
-        "name": "Spinda",
+        "name": "Spinda 1",
         "names": {
-          "fr": "Spinda"
+          "fr": "Spinda 1"
         },
         "speciesNames": {
           "fr": "Spinda"
+        },
+        "variantNames": {
+          "fr": "Spinda 1"
         },
         "formOrder": 1,
         "isBattleOnly": false,
@@ -33388,12 +33394,15 @@
         "key": "SPINDA:SPINDA_02",
         "pokemonId": "SPINDA",
         "dexNumber": 327,
-        "name": "Spinda",
+        "name": "Spinda 2",
         "names": {
-          "fr": "Spinda"
+          "fr": "Spinda 2"
         },
         "speciesNames": {
           "fr": "Spinda"
+        },
+        "variantNames": {
+          "fr": "Spinda 2"
         },
         "formOrder": 1,
         "isBattleOnly": false,
@@ -33441,12 +33450,15 @@
         "key": "SPINDA:SPINDA_03",
         "pokemonId": "SPINDA",
         "dexNumber": 327,
-        "name": "Spinda",
+        "name": "Spinda 3",
         "names": {
-          "fr": "Spinda"
+          "fr": "Spinda 3"
         },
         "speciesNames": {
           "fr": "Spinda"
+        },
+        "variantNames": {
+          "fr": "Spinda 3"
         },
         "formOrder": 1,
         "isBattleOnly": false,
@@ -33494,12 +33506,15 @@
         "key": "SPINDA:SPINDA_04",
         "pokemonId": "SPINDA",
         "dexNumber": 327,
-        "name": "Spinda",
+        "name": "Spinda 4",
         "names": {
-          "fr": "Spinda"
+          "fr": "Spinda 4"
         },
         "speciesNames": {
           "fr": "Spinda"
+        },
+        "variantNames": {
+          "fr": "Spinda 4"
         },
         "formOrder": 1,
         "isBattleOnly": false,
@@ -33547,12 +33562,15 @@
         "key": "SPINDA:SPINDA_05",
         "pokemonId": "SPINDA",
         "dexNumber": 327,
-        "name": "Spinda",
+        "name": "Spinda 5",
         "names": {
-          "fr": "Spinda"
+          "fr": "Spinda 5"
         },
         "speciesNames": {
           "fr": "Spinda"
+        },
+        "variantNames": {
+          "fr": "Spinda 5"
         },
         "formOrder": 1,
         "isBattleOnly": false,
@@ -33600,12 +33618,15 @@
         "key": "SPINDA:SPINDA_06",
         "pokemonId": "SPINDA",
         "dexNumber": 327,
-        "name": "Spinda",
+        "name": "Spinda 6",
         "names": {
-          "fr": "Spinda"
+          "fr": "Spinda 6"
         },
         "speciesNames": {
           "fr": "Spinda"
+        },
+        "variantNames": {
+          "fr": "Spinda 6"
         },
         "formOrder": 1,
         "isBattleOnly": false,
@@ -33653,12 +33674,15 @@
         "key": "SPINDA:SPINDA_07",
         "pokemonId": "SPINDA",
         "dexNumber": 327,
-        "name": "Spinda",
+        "name": "Spinda 7",
         "names": {
-          "fr": "Spinda"
+          "fr": "Spinda 7"
         },
         "speciesNames": {
           "fr": "Spinda"
+        },
+        "variantNames": {
+          "fr": "Spinda 7"
         },
         "formOrder": 1,
         "isBattleOnly": false,
@@ -33706,12 +33730,15 @@
         "key": "SPINDA:SPINDA_08",
         "pokemonId": "SPINDA",
         "dexNumber": 327,
-        "name": "Spinda",
+        "name": "Spinda 8",
         "names": {
-          "fr": "Spinda"
+          "fr": "Spinda 8"
         },
         "speciesNames": {
           "fr": "Spinda"
+        },
+        "variantNames": {
+          "fr": "Spinda 8"
         },
         "formOrder": 1,
         "isBattleOnly": false,
@@ -33759,12 +33786,15 @@
         "key": "SPINDA:SPINDA_09",
         "pokemonId": "SPINDA",
         "dexNumber": 327,
-        "name": "Spinda",
+        "name": "Spinda 9",
         "names": {
-          "fr": "Spinda"
+          "fr": "Spinda 9"
         },
         "speciesNames": {
           "fr": "Spinda"
+        },
+        "variantNames": {
+          "fr": "Spinda 9"
         },
         "formOrder": 1,
         "isBattleOnly": false,
@@ -33812,12 +33842,15 @@
         "key": "SPINDA:SPINDA_10",
         "pokemonId": "SPINDA",
         "dexNumber": 327,
-        "name": "Spinda",
+        "name": "Spinda 10",
         "names": {
-          "fr": "Spinda"
+          "fr": "Spinda 10"
         },
         "speciesNames": {
           "fr": "Spinda"
+        },
+        "variantNames": {
+          "fr": "Spinda 10"
         },
         "formOrder": 1,
         "isBattleOnly": false,
@@ -33865,12 +33898,15 @@
         "key": "SPINDA:SPINDA_11",
         "pokemonId": "SPINDA",
         "dexNumber": 327,
-        "name": "Spinda",
+        "name": "Spinda 11",
         "names": {
-          "fr": "Spinda"
+          "fr": "Spinda 11"
         },
         "speciesNames": {
           "fr": "Spinda"
+        },
+        "variantNames": {
+          "fr": "Spinda 11"
         },
         "formOrder": 1,
         "isBattleOnly": false,
@@ -33918,12 +33954,15 @@
         "key": "SPINDA:SPINDA_12",
         "pokemonId": "SPINDA",
         "dexNumber": 327,
-        "name": "Spinda",
+        "name": "Spinda 12",
         "names": {
-          "fr": "Spinda"
+          "fr": "Spinda 12"
         },
         "speciesNames": {
           "fr": "Spinda"
+        },
+        "variantNames": {
+          "fr": "Spinda 12"
         },
         "formOrder": 1,
         "isBattleOnly": false,
@@ -33971,12 +34010,15 @@
         "key": "SPINDA:SPINDA_13",
         "pokemonId": "SPINDA",
         "dexNumber": 327,
-        "name": "Spinda",
+        "name": "Spinda 13",
         "names": {
-          "fr": "Spinda"
+          "fr": "Spinda 13"
         },
         "speciesNames": {
           "fr": "Spinda"
+        },
+        "variantNames": {
+          "fr": "Spinda 13"
         },
         "formOrder": 1,
         "isBattleOnly": false,
@@ -34024,12 +34066,15 @@
         "key": "SPINDA:SPINDA_14",
         "pokemonId": "SPINDA",
         "dexNumber": 327,
-        "name": "Spinda",
+        "name": "Spinda 14",
         "names": {
-          "fr": "Spinda"
+          "fr": "Spinda 14"
         },
         "speciesNames": {
           "fr": "Spinda"
+        },
+        "variantNames": {
+          "fr": "Spinda 14"
         },
         "formOrder": 1,
         "isBattleOnly": false,
@@ -34077,12 +34122,15 @@
         "key": "SPINDA:SPINDA_15",
         "pokemonId": "SPINDA",
         "dexNumber": 327,
-        "name": "Spinda",
+        "name": "Spinda 15",
         "names": {
-          "fr": "Spinda"
+          "fr": "Spinda 15"
         },
         "speciesNames": {
           "fr": "Spinda"
+        },
+        "variantNames": {
+          "fr": "Spinda 15"
         },
         "formOrder": 1,
         "isBattleOnly": false,
@@ -34130,12 +34178,15 @@
         "key": "SPINDA:SPINDA_16",
         "pokemonId": "SPINDA",
         "dexNumber": 327,
-        "name": "Spinda",
+        "name": "Spinda 16",
         "names": {
-          "fr": "Spinda"
+          "fr": "Spinda 16"
         },
         "speciesNames": {
           "fr": "Spinda"
+        },
+        "variantNames": {
+          "fr": "Spinda 16"
         },
         "formOrder": 1,
         "isBattleOnly": false,
@@ -34183,12 +34234,15 @@
         "key": "SPINDA:SPINDA_17",
         "pokemonId": "SPINDA",
         "dexNumber": 327,
-        "name": "Spinda",
+        "name": "Spinda 17",
         "names": {
-          "fr": "Spinda"
+          "fr": "Spinda 17"
         },
         "speciesNames": {
           "fr": "Spinda"
+        },
+        "variantNames": {
+          "fr": "Spinda 17"
         },
         "formOrder": 1,
         "isBattleOnly": false,
@@ -34236,12 +34290,15 @@
         "key": "SPINDA:SPINDA_18",
         "pokemonId": "SPINDA",
         "dexNumber": 327,
-        "name": "Spinda",
+        "name": "Spinda 18",
         "names": {
-          "fr": "Spinda"
+          "fr": "Spinda 18"
         },
         "speciesNames": {
           "fr": "Spinda"
+        },
+        "variantNames": {
+          "fr": "Spinda 18"
         },
         "formOrder": 1,
         "isBattleOnly": false,
@@ -34289,12 +34346,15 @@
         "key": "SPINDA:SPINDA_19",
         "pokemonId": "SPINDA",
         "dexNumber": 327,
-        "name": "Spinda",
+        "name": "Spinda 19",
         "names": {
-          "fr": "Spinda"
+          "fr": "Spinda 19"
         },
         "speciesNames": {
           "fr": "Spinda"
+        },
+        "variantNames": {
+          "fr": "Spinda 19"
         },
         "formOrder": 1,
         "isBattleOnly": false,
@@ -41437,8 +41497,8 @@
   },
   {
     "base": {
-      "id": "V0422_POKEMON_SHELLOS_EAST_SEA",
-      "key": "SHELLOS:SHELLOS_EAST_SEA",
+      "id": "V0422_POKEMON_SHELLOS_WEST_SEA",
+      "key": "SHELLOS:SHELLOS_WEST_SEA",
       "pokemonId": "SHELLOS",
       "dexNumber": 422,
       "name": "Sancoki",
@@ -41449,15 +41509,15 @@
         "fr": "Sancoki"
       },
       "variantNames": {
-        "fr": "Sancoki Orient"
+        "fr": "Sancoki Occident"
       },
-      "formOrder": 2,
+      "formOrder": 1,
       "isBattleOnly": false,
       "generation": 4,
       "slug": "sancoki",
-      "imageId": "422-east",
-      "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/422-east.png",
-      "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/422-east.png",
+      "imageId": 422,
+      "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/422.png",
+      "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/422.png",
       "hasOwnImage": true,
       "types": [
         "Eau"
@@ -41483,14 +41543,14 @@
       "evolutionIds": [
         {
           "pokemonId": "GASTRODON",
-          "form": "GASTRODON_EAST"
+          "form": "GASTRODON_WEST"
         }
       ],
       "family": "Sancoki",
       "isLegendary": false,
       "isMythical": false,
       "isUltraBeast": false,
-      "form": "SHELLOS_EAST",
+      "form": "SHELLOS_WEST",
       "isDefault": true,
       "isCostume": false,
       "encounter": {
@@ -41500,28 +41560,28 @@
     },
     "same": [
       {
-        "id": "V0422_POKEMON_SHELLOS_WEST_SEA",
-        "key": "SHELLOS:SHELLOS_WEST_SEA",
+        "id": "V0422_POKEMON_SHELLOS_EAST_SEA",
+        "key": "SHELLOS:SHELLOS_EAST_SEA",
         "pokemonId": "SHELLOS",
         "dexNumber": 422,
-        "name": "Sancoki",
+        "name": "Sancoki Orient",
         "names": {
-          "fr": "Sancoki"
+          "fr": "Sancoki Orient"
         },
         "speciesNames": {
           "fr": "Sancoki"
         },
         "variantNames": {
-          "fr": "Sancoki Occident"
+          "fr": "Sancoki Orient"
         },
-        "formOrder": 1,
+        "formOrder": 2,
         "isBattleOnly": false,
         "generation": 4,
-        "slug": "sancoki-west",
-        "imageId": 422,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/422.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/422.png",
-        "hasOwnImage": false,
+        "slug": "sancoki-east",
+        "imageId": "422-east",
+        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/422-east.png",
+        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/422-east.png",
+        "hasOwnImage": true,
         "types": [
           "Eau"
         ],
@@ -41546,14 +41606,14 @@
         "evolutionIds": [
           {
             "pokemonId": "GASTRODON",
-            "form": "GASTRODON_WEST"
+            "form": "GASTRODON_EAST"
           }
         ],
         "family": "Sancoki",
         "isLegendary": false,
         "isMythical": false,
         "isUltraBeast": false,
-        "form": "SHELLOS_WEST",
+        "form": "SHELLOS_EAST",
         "isDefault": false,
         "isCostume": false,
         "encounter": {
@@ -41565,8 +41625,8 @@
   },
   {
     "base": {
-      "id": "V0423_POKEMON_GASTRODON_EAST_SEA",
-      "key": "GASTRODON:GASTRODON_EAST_SEA",
+      "id": "V0423_POKEMON_GASTRODON_WEST_SEA",
+      "key": "GASTRODON:GASTRODON_WEST_SEA",
       "pokemonId": "GASTRODON",
       "dexNumber": 423,
       "name": "Tritosor",
@@ -41577,15 +41637,15 @@
         "fr": "Tritosor"
       },
       "variantNames": {
-        "fr": "Tritosor Orient"
+        "fr": "Tritosor Occident"
       },
-      "formOrder": 2,
+      "formOrder": 1,
       "isBattleOnly": false,
       "generation": 4,
       "slug": "tritosor",
-      "imageId": "423-east",
-      "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/423-east.png",
-      "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/423-east.png",
+      "imageId": 423,
+      "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/423.png",
+      "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/423.png",
       "hasOwnImage": true,
       "types": [
         "Eau",
@@ -41615,7 +41675,7 @@
       "isLegendary": false,
       "isMythical": false,
       "isUltraBeast": false,
-      "form": "GASTRODON_EAST",
+      "form": "GASTRODON_WEST",
       "isDefault": true,
       "isCostume": false,
       "parentPokemonId": "SHELLOS",
@@ -41626,28 +41686,28 @@
     },
     "same": [
       {
-        "id": "V0423_POKEMON_GASTRODON_WEST_SEA",
-        "key": "GASTRODON:GASTRODON_WEST_SEA",
+        "id": "V0423_POKEMON_GASTRODON_EAST_SEA",
+        "key": "GASTRODON:GASTRODON_EAST_SEA",
         "pokemonId": "GASTRODON",
         "dexNumber": 423,
-        "name": "Tritosor",
+        "name": "Tritosor Orient",
         "names": {
-          "fr": "Tritosor"
+          "fr": "Tritosor Orient"
         },
         "speciesNames": {
           "fr": "Tritosor"
         },
         "variantNames": {
-          "fr": "Tritosor Occident"
+          "fr": "Tritosor Orient"
         },
-        "formOrder": 1,
+        "formOrder": 2,
         "isBattleOnly": false,
         "generation": 4,
-        "slug": "tritosor-west",
-        "imageId": 423,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/423.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/423.png",
-        "hasOwnImage": false,
+        "slug": "tritosor-east",
+        "imageId": "423-east",
+        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/423-east.png",
+        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/423-east.png",
+        "hasOwnImage": true,
         "types": [
           "Eau",
           "Sol"
@@ -41676,7 +41736,7 @@
         "isLegendary": false,
         "isMythical": false,
         "isUltraBeast": false,
-        "form": "GASTRODON_WEST",
+        "form": "GASTRODON_EAST",
         "isDefault": false,
         "isCostume": false,
         "parentPokemonId": "SHELLOS",
@@ -60901,8 +60961,8 @@
   },
   {
     "base": {
-      "id": "V0664_POKEMON_SCATTERBUG_ICY_SNOW",
-      "key": "SCATTERBUG:SCATTERBUG_ICY_SNOW",
+      "id": "V0664_POKEMON_SCATTERBUG_MEADOW",
+      "key": "SCATTERBUG:SCATTERBUG_MEADOW",
       "pokemonId": "SCATTERBUG",
       "dexNumber": 664,
       "name": "Lépidonille",
@@ -60912,7 +60972,7 @@
       "speciesNames": {
         "fr": "Lépidonille"
       },
-      "formOrder": 1,
+      "formOrder": 7,
       "isBattleOnly": false,
       "generation": 6,
       "slug": "lepidonille",
@@ -60942,14 +61002,14 @@
       "evolutionIds": [
         {
           "pokemonId": "SPEWPA",
-          "form": "SPEWPA_ICY_SNOW"
+          "form": "SPEWPA_MEADOW"
         }
       ],
       "family": "Lépidonille",
       "isLegendary": false,
       "isMythical": false,
       "isUltraBeast": false,
-      "form": "SCATTERBUG_ICY_SNOW",
+      "form": "SCATTERBUG_MEADOW",
       "isDefault": true,
       "isCostume": false,
       "encounter": {
@@ -60957,1078 +61017,13 @@
       },
       "mega": []
     },
-    "same": [
-      {
-        "id": "V0664_POKEMON_SCATTERBUG_POKEBALL",
-        "key": "SCATTERBUG:SCATTERBUG_POKEBALL",
-        "pokemonId": "SCATTERBUG",
-        "dexNumber": 664,
-        "name": "Lépidonille",
-        "names": {
-          "fr": "Lépidonille"
-        },
-        "speciesNames": {
-          "fr": "Lépidonille"
-        },
-        "formOrder": 1,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "lepidonille-pokeball",
-        "imageId": 664,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/664.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/664.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 116,
-          "baseAttack": 63,
-          "baseDefense": 63
-        },
-        "quickMoves": [
-          "BUG_BITE_FAST",
-          "TACKLE_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "SPEWPA",
-            "form": "SPEWPA_POKEBALL"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SCATTERBUG_POKEBALL",
-        "isDefault": false,
-        "isCostume": false,
-        "encounter": {
-          "stardustCaptureReward": 100
-        }
-      },
-      {
-        "id": "V0664_POKEMON_SCATTERBUG_POLAR",
-        "key": "SCATTERBUG:SCATTERBUG_POLAR",
-        "pokemonId": "SCATTERBUG",
-        "dexNumber": 664,
-        "name": "Lépidonille",
-        "names": {
-          "fr": "Lépidonille"
-        },
-        "speciesNames": {
-          "fr": "Lépidonille"
-        },
-        "formOrder": 2,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "lepidonille-polar",
-        "imageId": 664,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/664.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/664.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 116,
-          "baseAttack": 63,
-          "baseDefense": 63
-        },
-        "quickMoves": [
-          "BUG_BITE_FAST",
-          "TACKLE_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "SPEWPA",
-            "form": "SPEWPA_POLAR"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SCATTERBUG_POLAR",
-        "isDefault": false,
-        "isCostume": false,
-        "encounter": {
-          "stardustCaptureReward": 100
-        }
-      },
-      {
-        "id": "V0664_POKEMON_SCATTERBUG_TUNDRA",
-        "key": "SCATTERBUG:SCATTERBUG_TUNDRA",
-        "pokemonId": "SCATTERBUG",
-        "dexNumber": 664,
-        "name": "Lépidonille",
-        "names": {
-          "fr": "Lépidonille"
-        },
-        "speciesNames": {
-          "fr": "Lépidonille"
-        },
-        "formOrder": 3,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "lepidonille-tundra",
-        "imageId": 664,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/664.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/664.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 116,
-          "baseAttack": 63,
-          "baseDefense": 63
-        },
-        "quickMoves": [
-          "BUG_BITE_FAST",
-          "TACKLE_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "SPEWPA",
-            "form": "SPEWPA_TUNDRA"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SCATTERBUG_TUNDRA",
-        "isDefault": false,
-        "isCostume": false,
-        "encounter": {
-          "stardustCaptureReward": 100
-        }
-      },
-      {
-        "id": "V0664_POKEMON_SCATTERBUG_CONTINENTAL",
-        "key": "SCATTERBUG:SCATTERBUG_CONTINENTAL",
-        "pokemonId": "SCATTERBUG",
-        "dexNumber": 664,
-        "name": "Lépidonille",
-        "names": {
-          "fr": "Lépidonille"
-        },
-        "speciesNames": {
-          "fr": "Lépidonille"
-        },
-        "formOrder": 4,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "lepidonille-continental",
-        "imageId": 664,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/664.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/664.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 116,
-          "baseAttack": 63,
-          "baseDefense": 63
-        },
-        "quickMoves": [
-          "BUG_BITE_FAST",
-          "TACKLE_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "SPEWPA",
-            "form": "SPEWPA_CONTINENTAL"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SCATTERBUG_CONTINENTAL",
-        "isDefault": false,
-        "isCostume": false,
-        "encounter": {
-          "stardustCaptureReward": 100
-        }
-      },
-      {
-        "id": "V0664_POKEMON_SCATTERBUG_GARDEN",
-        "key": "SCATTERBUG:SCATTERBUG_GARDEN",
-        "pokemonId": "SCATTERBUG",
-        "dexNumber": 664,
-        "name": "Lépidonille",
-        "names": {
-          "fr": "Lépidonille"
-        },
-        "speciesNames": {
-          "fr": "Lépidonille"
-        },
-        "formOrder": 5,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "lepidonille-garden",
-        "imageId": 664,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/664.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/664.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 116,
-          "baseAttack": 63,
-          "baseDefense": 63
-        },
-        "quickMoves": [
-          "BUG_BITE_FAST",
-          "TACKLE_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "SPEWPA",
-            "form": "SPEWPA_GARDEN"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SCATTERBUG_GARDEN",
-        "isDefault": false,
-        "isCostume": false,
-        "encounter": {
-          "stardustCaptureReward": 100
-        }
-      },
-      {
-        "id": "V0664_POKEMON_SCATTERBUG_ELEGANT",
-        "key": "SCATTERBUG:SCATTERBUG_ELEGANT",
-        "pokemonId": "SCATTERBUG",
-        "dexNumber": 664,
-        "name": "Lépidonille",
-        "names": {
-          "fr": "Lépidonille"
-        },
-        "speciesNames": {
-          "fr": "Lépidonille"
-        },
-        "formOrder": 6,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "lepidonille-elegant",
-        "imageId": 664,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/664.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/664.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 116,
-          "baseAttack": 63,
-          "baseDefense": 63
-        },
-        "quickMoves": [
-          "BUG_BITE_FAST",
-          "TACKLE_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "SPEWPA",
-            "form": "SPEWPA_ELEGANT"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SCATTERBUG_ELEGANT",
-        "isDefault": false,
-        "isCostume": false,
-        "encounter": {
-          "stardustCaptureReward": 100
-        }
-      },
-      {
-        "id": "V0664_POKEMON_SCATTERBUG_MEADOW",
-        "key": "SCATTERBUG:SCATTERBUG_MEADOW",
-        "pokemonId": "SCATTERBUG",
-        "dexNumber": 664,
-        "name": "Lépidonille",
-        "names": {
-          "fr": "Lépidonille"
-        },
-        "speciesNames": {
-          "fr": "Lépidonille"
-        },
-        "formOrder": 7,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "lepidonille-meadow",
-        "imageId": 664,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/664.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/664.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 116,
-          "baseAttack": 63,
-          "baseDefense": 63
-        },
-        "quickMoves": [
-          "BUG_BITE_FAST",
-          "TACKLE_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "SPEWPA",
-            "form": "SPEWPA_MEADOW"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SCATTERBUG_MEADOW",
-        "isDefault": false,
-        "isCostume": false,
-        "encounter": {
-          "stardustCaptureReward": 100
-        }
-      },
-      {
-        "id": "V0664_POKEMON_SCATTERBUG_MODERN",
-        "key": "SCATTERBUG:SCATTERBUG_MODERN",
-        "pokemonId": "SCATTERBUG",
-        "dexNumber": 664,
-        "name": "Lépidonille",
-        "names": {
-          "fr": "Lépidonille"
-        },
-        "speciesNames": {
-          "fr": "Lépidonille"
-        },
-        "formOrder": 8,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "lepidonille-modern",
-        "imageId": 664,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/664.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/664.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 116,
-          "baseAttack": 63,
-          "baseDefense": 63
-        },
-        "quickMoves": [
-          "BUG_BITE_FAST",
-          "TACKLE_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "SPEWPA",
-            "form": "SPEWPA_MODERN"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SCATTERBUG_MODERN",
-        "isDefault": false,
-        "isCostume": false,
-        "encounter": {
-          "stardustCaptureReward": 100
-        }
-      },
-      {
-        "id": "V0664_POKEMON_SCATTERBUG_MARINE",
-        "key": "SCATTERBUG:SCATTERBUG_MARINE",
-        "pokemonId": "SCATTERBUG",
-        "dexNumber": 664,
-        "name": "Lépidonille",
-        "names": {
-          "fr": "Lépidonille"
-        },
-        "speciesNames": {
-          "fr": "Lépidonille"
-        },
-        "formOrder": 9,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "lepidonille-marine",
-        "imageId": 664,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/664.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/664.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 116,
-          "baseAttack": 63,
-          "baseDefense": 63
-        },
-        "quickMoves": [
-          "BUG_BITE_FAST",
-          "TACKLE_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "SPEWPA",
-            "form": "SPEWPA_MARINE"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SCATTERBUG_MARINE",
-        "isDefault": false,
-        "isCostume": false,
-        "encounter": {
-          "stardustCaptureReward": 100
-        }
-      },
-      {
-        "id": "V0664_POKEMON_SCATTERBUG_ARCHIPELAGO",
-        "key": "SCATTERBUG:SCATTERBUG_ARCHIPELAGO",
-        "pokemonId": "SCATTERBUG",
-        "dexNumber": 664,
-        "name": "Lépidonille",
-        "names": {
-          "fr": "Lépidonille"
-        },
-        "speciesNames": {
-          "fr": "Lépidonille"
-        },
-        "formOrder": 10,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "lepidonille-archipelago",
-        "imageId": 664,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/664.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/664.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 116,
-          "baseAttack": 63,
-          "baseDefense": 63
-        },
-        "quickMoves": [
-          "BUG_BITE_FAST",
-          "TACKLE_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "SPEWPA",
-            "form": "SPEWPA_ARCHIPELAGO"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SCATTERBUG_ARCHIPELAGO",
-        "isDefault": false,
-        "isCostume": false,
-        "encounter": {
-          "stardustCaptureReward": 100
-        }
-      },
-      {
-        "id": "V0664_POKEMON_SCATTERBUG_HIGH_PLAINS",
-        "key": "SCATTERBUG:SCATTERBUG_HIGH_PLAINS",
-        "pokemonId": "SCATTERBUG",
-        "dexNumber": 664,
-        "name": "Lépidonille",
-        "names": {
-          "fr": "Lépidonille"
-        },
-        "speciesNames": {
-          "fr": "Lépidonille"
-        },
-        "formOrder": 11,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "lepidonille-high-plains",
-        "imageId": 664,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/664.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/664.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 116,
-          "baseAttack": 63,
-          "baseDefense": 63
-        },
-        "quickMoves": [
-          "BUG_BITE_FAST",
-          "TACKLE_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "SPEWPA",
-            "form": "SPEWPA_HIGH_PLAINS"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SCATTERBUG_HIGH_PLAINS",
-        "isDefault": false,
-        "isCostume": false,
-        "encounter": {
-          "stardustCaptureReward": 100
-        }
-      },
-      {
-        "id": "V0664_POKEMON_SCATTERBUG_SANDSTORM",
-        "key": "SCATTERBUG:SCATTERBUG_SANDSTORM",
-        "pokemonId": "SCATTERBUG",
-        "dexNumber": 664,
-        "name": "Lépidonille",
-        "names": {
-          "fr": "Lépidonille"
-        },
-        "speciesNames": {
-          "fr": "Lépidonille"
-        },
-        "formOrder": 12,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "lepidonille-sandstorm",
-        "imageId": 664,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/664.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/664.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 116,
-          "baseAttack": 63,
-          "baseDefense": 63
-        },
-        "quickMoves": [
-          "BUG_BITE_FAST",
-          "TACKLE_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "SPEWPA",
-            "form": "SPEWPA_SANDSTORM"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SCATTERBUG_SANDSTORM",
-        "isDefault": false,
-        "isCostume": false,
-        "encounter": {
-          "stardustCaptureReward": 100
-        }
-      },
-      {
-        "id": "V0664_POKEMON_SCATTERBUG_RIVER",
-        "key": "SCATTERBUG:SCATTERBUG_RIVER",
-        "pokemonId": "SCATTERBUG",
-        "dexNumber": 664,
-        "name": "Lépidonille",
-        "names": {
-          "fr": "Lépidonille"
-        },
-        "speciesNames": {
-          "fr": "Lépidonille"
-        },
-        "formOrder": 13,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "lepidonille-river",
-        "imageId": 664,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/664.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/664.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 116,
-          "baseAttack": 63,
-          "baseDefense": 63
-        },
-        "quickMoves": [
-          "BUG_BITE_FAST",
-          "TACKLE_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "SPEWPA",
-            "form": "SPEWPA_RIVER"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SCATTERBUG_RIVER",
-        "isDefault": false,
-        "isCostume": false,
-        "encounter": {
-          "stardustCaptureReward": 100
-        }
-      },
-      {
-        "id": "V0664_POKEMON_SCATTERBUG_MONSOON",
-        "key": "SCATTERBUG:SCATTERBUG_MONSOON",
-        "pokemonId": "SCATTERBUG",
-        "dexNumber": 664,
-        "name": "Lépidonille",
-        "names": {
-          "fr": "Lépidonille"
-        },
-        "speciesNames": {
-          "fr": "Lépidonille"
-        },
-        "formOrder": 14,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "lepidonille-monsoon",
-        "imageId": 664,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/664.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/664.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 116,
-          "baseAttack": 63,
-          "baseDefense": 63
-        },
-        "quickMoves": [
-          "BUG_BITE_FAST",
-          "TACKLE_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "SPEWPA",
-            "form": "SPEWPA_MONSOON"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SCATTERBUG_MONSOON",
-        "isDefault": false,
-        "isCostume": false,
-        "encounter": {
-          "stardustCaptureReward": 100
-        }
-      },
-      {
-        "id": "V0664_POKEMON_SCATTERBUG_SAVANNA",
-        "key": "SCATTERBUG:SCATTERBUG_SAVANNA",
-        "pokemonId": "SCATTERBUG",
-        "dexNumber": 664,
-        "name": "Lépidonille",
-        "names": {
-          "fr": "Lépidonille"
-        },
-        "speciesNames": {
-          "fr": "Lépidonille"
-        },
-        "formOrder": 15,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "lepidonille-savanna",
-        "imageId": 664,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/664.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/664.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 116,
-          "baseAttack": 63,
-          "baseDefense": 63
-        },
-        "quickMoves": [
-          "BUG_BITE_FAST",
-          "TACKLE_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "SPEWPA",
-            "form": "SPEWPA_SAVANNA"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SCATTERBUG_SAVANNA",
-        "isDefault": false,
-        "isCostume": false,
-        "encounter": {
-          "stardustCaptureReward": 100
-        }
-      },
-      {
-        "id": "V0664_POKEMON_SCATTERBUG_SUN",
-        "key": "SCATTERBUG:SCATTERBUG_SUN",
-        "pokemonId": "SCATTERBUG",
-        "dexNumber": 664,
-        "name": "Lépidonille",
-        "names": {
-          "fr": "Lépidonille"
-        },
-        "speciesNames": {
-          "fr": "Lépidonille"
-        },
-        "formOrder": 16,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "lepidonille-sun",
-        "imageId": 664,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/664.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/664.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 116,
-          "baseAttack": 63,
-          "baseDefense": 63
-        },
-        "quickMoves": [
-          "BUG_BITE_FAST",
-          "TACKLE_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "SPEWPA",
-            "form": "SPEWPA_SUN"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SCATTERBUG_SUN",
-        "isDefault": false,
-        "isCostume": false,
-        "encounter": {
-          "stardustCaptureReward": 100
-        }
-      },
-      {
-        "id": "V0664_POKEMON_SCATTERBUG_OCEAN",
-        "key": "SCATTERBUG:SCATTERBUG_OCEAN",
-        "pokemonId": "SCATTERBUG",
-        "dexNumber": 664,
-        "name": "Lépidonille",
-        "names": {
-          "fr": "Lépidonille"
-        },
-        "speciesNames": {
-          "fr": "Lépidonille"
-        },
-        "formOrder": 17,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "lepidonille-ocean",
-        "imageId": 664,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/664.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/664.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 116,
-          "baseAttack": 63,
-          "baseDefense": 63
-        },
-        "quickMoves": [
-          "BUG_BITE_FAST",
-          "TACKLE_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "SPEWPA",
-            "form": "SPEWPA_OCEAN"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SCATTERBUG_OCEAN",
-        "isDefault": false,
-        "isCostume": false,
-        "encounter": {
-          "stardustCaptureReward": 100
-        }
-      },
-      {
-        "id": "V0664_POKEMON_SCATTERBUG_JUNGLE",
-        "key": "SCATTERBUG:SCATTERBUG_JUNGLE",
-        "pokemonId": "SCATTERBUG",
-        "dexNumber": 664,
-        "name": "Lépidonille",
-        "names": {
-          "fr": "Lépidonille"
-        },
-        "speciesNames": {
-          "fr": "Lépidonille"
-        },
-        "formOrder": 18,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "lepidonille-jungle",
-        "imageId": 664,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/664.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/664.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 116,
-          "baseAttack": 63,
-          "baseDefense": 63
-        },
-        "quickMoves": [
-          "BUG_BITE_FAST",
-          "TACKLE_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "SPEWPA",
-            "form": "SPEWPA_JUNGLE"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SCATTERBUG_JUNGLE",
-        "isDefault": false,
-        "isCostume": false,
-        "encounter": {
-          "stardustCaptureReward": 100
-        }
-      },
-      {
-        "id": "V0664_POKEMON_SCATTERBUG_FANCY",
-        "key": "SCATTERBUG:SCATTERBUG_FANCY",
-        "pokemonId": "SCATTERBUG",
-        "dexNumber": 664,
-        "name": "Lépidonille",
-        "names": {
-          "fr": "Lépidonille"
-        },
-        "speciesNames": {
-          "fr": "Lépidonille"
-        },
-        "formOrder": 19,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "lepidonille-fancy",
-        "imageId": 664,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/664.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/664.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 116,
-          "baseAttack": 63,
-          "baseDefense": 63
-        },
-        "quickMoves": [
-          "BUG_BITE_FAST",
-          "TACKLE_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "SPEWPA",
-            "form": "SPEWPA_FANCY"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SCATTERBUG_FANCY",
-        "isDefault": false,
-        "isCostume": false,
-        "encounter": {
-          "stardustCaptureReward": 100
-        }
-      }
-    ],
+    "same": [],
     "different": []
   },
   {
     "base": {
-      "id": "V0665_POKEMON_SPEWPA_ICY_SNOW",
-      "key": "SPEWPA:SPEWPA_ICY_SNOW",
+      "id": "V0665_POKEMON_SPEWPA_MEADOW",
+      "key": "SPEWPA:SPEWPA_MEADOW",
       "pokemonId": "SPEWPA",
       "dexNumber": 665,
       "name": "Pérégrain",
@@ -62038,7 +61033,7 @@
       "speciesNames": {
         "fr": "Pérégrain"
       },
-      "formOrder": 1,
+      "formOrder": 7,
       "isBattleOnly": false,
       "generation": 6,
       "slug": "peregrain",
@@ -62067,14 +61062,14 @@
       "evolutionIds": [
         {
           "pokemonId": "VIVILLON",
-          "form": "VIVILLON_ICY_SNOW"
+          "form": "VIVILLON_MEADOW"
         }
       ],
       "family": "Lépidonille",
       "isLegendary": false,
       "isMythical": false,
       "isUltraBeast": false,
-      "form": "SPEWPA_ICY_SNOW",
+      "form": "SPEWPA_MEADOW",
       "isDefault": true,
       "isCostume": false,
       "parentPokemonId": "SCATTERBUG",
@@ -62083,1072 +61078,7 @@
       },
       "mega": []
     },
-    "same": [
-      {
-        "id": "V0665_POKEMON_SPEWPA_POKEBALL",
-        "key": "SPEWPA:SPEWPA_POKEBALL",
-        "pokemonId": "SPEWPA",
-        "dexNumber": 665,
-        "name": "Pérégrain",
-        "names": {
-          "fr": "Pérégrain"
-        },
-        "speciesNames": {
-          "fr": "Pérégrain"
-        },
-        "formOrder": 1,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "peregrain-pokeball",
-        "imageId": 665,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/665.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/665.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 128,
-          "baseAttack": 48,
-          "baseDefense": 89
-        },
-        "quickMoves": [
-          "STRUGGLE_BUG_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "VIVILLON",
-            "form": "VIVILLON_POKEBALL"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SPEWPA_POKEBALL",
-        "isDefault": false,
-        "isCostume": false,
-        "parentPokemonId": "SCATTERBUG",
-        "encounter": {
-          "stardustCaptureReward": 300
-        }
-      },
-      {
-        "id": "V0665_POKEMON_SPEWPA_POLAR",
-        "key": "SPEWPA:SPEWPA_POLAR",
-        "pokemonId": "SPEWPA",
-        "dexNumber": 665,
-        "name": "Pérégrain",
-        "names": {
-          "fr": "Pérégrain"
-        },
-        "speciesNames": {
-          "fr": "Pérégrain"
-        },
-        "formOrder": 2,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "peregrain-polar",
-        "imageId": 665,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/665.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/665.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 128,
-          "baseAttack": 48,
-          "baseDefense": 89
-        },
-        "quickMoves": [
-          "STRUGGLE_BUG_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "VIVILLON",
-            "form": "VIVILLON_POLAR"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SPEWPA_POLAR",
-        "isDefault": false,
-        "isCostume": false,
-        "parentPokemonId": "SCATTERBUG",
-        "encounter": {
-          "stardustCaptureReward": 300
-        }
-      },
-      {
-        "id": "V0665_POKEMON_SPEWPA_TUNDRA",
-        "key": "SPEWPA:SPEWPA_TUNDRA",
-        "pokemonId": "SPEWPA",
-        "dexNumber": 665,
-        "name": "Pérégrain",
-        "names": {
-          "fr": "Pérégrain"
-        },
-        "speciesNames": {
-          "fr": "Pérégrain"
-        },
-        "formOrder": 3,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "peregrain-tundra",
-        "imageId": 665,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/665.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/665.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 128,
-          "baseAttack": 48,
-          "baseDefense": 89
-        },
-        "quickMoves": [
-          "STRUGGLE_BUG_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "VIVILLON",
-            "form": "VIVILLON_TUNDRA"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SPEWPA_TUNDRA",
-        "isDefault": false,
-        "isCostume": false,
-        "parentPokemonId": "SCATTERBUG",
-        "encounter": {
-          "stardustCaptureReward": 300
-        }
-      },
-      {
-        "id": "V0665_POKEMON_SPEWPA_CONTINENTAL",
-        "key": "SPEWPA:SPEWPA_CONTINENTAL",
-        "pokemonId": "SPEWPA",
-        "dexNumber": 665,
-        "name": "Pérégrain",
-        "names": {
-          "fr": "Pérégrain"
-        },
-        "speciesNames": {
-          "fr": "Pérégrain"
-        },
-        "formOrder": 4,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "peregrain-continental",
-        "imageId": 665,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/665.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/665.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 128,
-          "baseAttack": 48,
-          "baseDefense": 89
-        },
-        "quickMoves": [
-          "STRUGGLE_BUG_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "VIVILLON",
-            "form": "VIVILLON_CONTINENTAL"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SPEWPA_CONTINENTAL",
-        "isDefault": false,
-        "isCostume": false,
-        "parentPokemonId": "SCATTERBUG",
-        "encounter": {
-          "stardustCaptureReward": 300
-        }
-      },
-      {
-        "id": "V0665_POKEMON_SPEWPA_GARDEN",
-        "key": "SPEWPA:SPEWPA_GARDEN",
-        "pokemonId": "SPEWPA",
-        "dexNumber": 665,
-        "name": "Pérégrain",
-        "names": {
-          "fr": "Pérégrain"
-        },
-        "speciesNames": {
-          "fr": "Pérégrain"
-        },
-        "formOrder": 5,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "peregrain-garden",
-        "imageId": 665,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/665.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/665.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 128,
-          "baseAttack": 48,
-          "baseDefense": 89
-        },
-        "quickMoves": [
-          "STRUGGLE_BUG_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "VIVILLON",
-            "form": "VIVILLON_GARDEN"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SPEWPA_GARDEN",
-        "isDefault": false,
-        "isCostume": false,
-        "parentPokemonId": "SCATTERBUG",
-        "encounter": {
-          "stardustCaptureReward": 300
-        }
-      },
-      {
-        "id": "V0665_POKEMON_SPEWPA_ELEGANT",
-        "key": "SPEWPA:SPEWPA_ELEGANT",
-        "pokemonId": "SPEWPA",
-        "dexNumber": 665,
-        "name": "Pérégrain",
-        "names": {
-          "fr": "Pérégrain"
-        },
-        "speciesNames": {
-          "fr": "Pérégrain"
-        },
-        "formOrder": 6,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "peregrain-elegant",
-        "imageId": 665,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/665.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/665.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 128,
-          "baseAttack": 48,
-          "baseDefense": 89
-        },
-        "quickMoves": [
-          "STRUGGLE_BUG_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "VIVILLON",
-            "form": "VIVILLON_ELEGANT"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SPEWPA_ELEGANT",
-        "isDefault": false,
-        "isCostume": false,
-        "parentPokemonId": "SCATTERBUG",
-        "encounter": {
-          "stardustCaptureReward": 300
-        }
-      },
-      {
-        "id": "V0665_POKEMON_SPEWPA_MEADOW",
-        "key": "SPEWPA:SPEWPA_MEADOW",
-        "pokemonId": "SPEWPA",
-        "dexNumber": 665,
-        "name": "Pérégrain",
-        "names": {
-          "fr": "Pérégrain"
-        },
-        "speciesNames": {
-          "fr": "Pérégrain"
-        },
-        "formOrder": 7,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "peregrain-meadow",
-        "imageId": 665,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/665.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/665.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 128,
-          "baseAttack": 48,
-          "baseDefense": 89
-        },
-        "quickMoves": [
-          "STRUGGLE_BUG_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "VIVILLON",
-            "form": "VIVILLON_MEADOW"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SPEWPA_MEADOW",
-        "isDefault": false,
-        "isCostume": false,
-        "parentPokemonId": "SCATTERBUG",
-        "encounter": {
-          "stardustCaptureReward": 300
-        }
-      },
-      {
-        "id": "V0665_POKEMON_SPEWPA_MODERN",
-        "key": "SPEWPA:SPEWPA_MODERN",
-        "pokemonId": "SPEWPA",
-        "dexNumber": 665,
-        "name": "Pérégrain",
-        "names": {
-          "fr": "Pérégrain"
-        },
-        "speciesNames": {
-          "fr": "Pérégrain"
-        },
-        "formOrder": 8,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "peregrain-modern",
-        "imageId": 665,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/665.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/665.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 128,
-          "baseAttack": 48,
-          "baseDefense": 89
-        },
-        "quickMoves": [
-          "STRUGGLE_BUG_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "VIVILLON",
-            "form": "VIVILLON_MODERN"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SPEWPA_MODERN",
-        "isDefault": false,
-        "isCostume": false,
-        "parentPokemonId": "SCATTERBUG",
-        "encounter": {
-          "stardustCaptureReward": 300
-        }
-      },
-      {
-        "id": "V0665_POKEMON_SPEWPA_MARINE",
-        "key": "SPEWPA:SPEWPA_MARINE",
-        "pokemonId": "SPEWPA",
-        "dexNumber": 665,
-        "name": "Pérégrain",
-        "names": {
-          "fr": "Pérégrain"
-        },
-        "speciesNames": {
-          "fr": "Pérégrain"
-        },
-        "formOrder": 9,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "peregrain-marine",
-        "imageId": 665,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/665.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/665.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 128,
-          "baseAttack": 48,
-          "baseDefense": 89
-        },
-        "quickMoves": [
-          "STRUGGLE_BUG_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "VIVILLON",
-            "form": "VIVILLON_MARINE"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SPEWPA_MARINE",
-        "isDefault": false,
-        "isCostume": false,
-        "parentPokemonId": "SCATTERBUG",
-        "encounter": {
-          "stardustCaptureReward": 300
-        }
-      },
-      {
-        "id": "V0665_POKEMON_SPEWPA_ARCHIPELAGO",
-        "key": "SPEWPA:SPEWPA_ARCHIPELAGO",
-        "pokemonId": "SPEWPA",
-        "dexNumber": 665,
-        "name": "Pérégrain",
-        "names": {
-          "fr": "Pérégrain"
-        },
-        "speciesNames": {
-          "fr": "Pérégrain"
-        },
-        "formOrder": 10,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "peregrain-archipelago",
-        "imageId": 665,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/665.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/665.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 128,
-          "baseAttack": 48,
-          "baseDefense": 89
-        },
-        "quickMoves": [
-          "STRUGGLE_BUG_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "VIVILLON",
-            "form": "VIVILLON_ARCHIPELAGO"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SPEWPA_ARCHIPELAGO",
-        "isDefault": false,
-        "isCostume": false,
-        "parentPokemonId": "SCATTERBUG",
-        "encounter": {
-          "stardustCaptureReward": 300
-        }
-      },
-      {
-        "id": "V0665_POKEMON_SPEWPA_HIGH_PLAINS",
-        "key": "SPEWPA:SPEWPA_HIGH_PLAINS",
-        "pokemonId": "SPEWPA",
-        "dexNumber": 665,
-        "name": "Pérégrain",
-        "names": {
-          "fr": "Pérégrain"
-        },
-        "speciesNames": {
-          "fr": "Pérégrain"
-        },
-        "formOrder": 11,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "peregrain-high-plains",
-        "imageId": 665,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/665.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/665.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 128,
-          "baseAttack": 48,
-          "baseDefense": 89
-        },
-        "quickMoves": [
-          "STRUGGLE_BUG_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "VIVILLON",
-            "form": "VIVILLON_HIGH_PLAINS"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SPEWPA_HIGH_PLAINS",
-        "isDefault": false,
-        "isCostume": false,
-        "parentPokemonId": "SCATTERBUG",
-        "encounter": {
-          "stardustCaptureReward": 300
-        }
-      },
-      {
-        "id": "V0665_POKEMON_SPEWPA_SANDSTORM",
-        "key": "SPEWPA:SPEWPA_SANDSTORM",
-        "pokemonId": "SPEWPA",
-        "dexNumber": 665,
-        "name": "Pérégrain",
-        "names": {
-          "fr": "Pérégrain"
-        },
-        "speciesNames": {
-          "fr": "Pérégrain"
-        },
-        "formOrder": 12,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "peregrain-sandstorm",
-        "imageId": 665,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/665.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/665.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 128,
-          "baseAttack": 48,
-          "baseDefense": 89
-        },
-        "quickMoves": [
-          "STRUGGLE_BUG_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "VIVILLON",
-            "form": "VIVILLON_SANDSTORM"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SPEWPA_SANDSTORM",
-        "isDefault": false,
-        "isCostume": false,
-        "parentPokemonId": "SCATTERBUG",
-        "encounter": {
-          "stardustCaptureReward": 300
-        }
-      },
-      {
-        "id": "V0665_POKEMON_SPEWPA_RIVER",
-        "key": "SPEWPA:SPEWPA_RIVER",
-        "pokemonId": "SPEWPA",
-        "dexNumber": 665,
-        "name": "Pérégrain",
-        "names": {
-          "fr": "Pérégrain"
-        },
-        "speciesNames": {
-          "fr": "Pérégrain"
-        },
-        "formOrder": 13,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "peregrain-river",
-        "imageId": 665,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/665.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/665.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 128,
-          "baseAttack": 48,
-          "baseDefense": 89
-        },
-        "quickMoves": [
-          "STRUGGLE_BUG_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "VIVILLON",
-            "form": "VIVILLON_RIVER"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SPEWPA_RIVER",
-        "isDefault": false,
-        "isCostume": false,
-        "parentPokemonId": "SCATTERBUG",
-        "encounter": {
-          "stardustCaptureReward": 300
-        }
-      },
-      {
-        "id": "V0665_POKEMON_SPEWPA_MONSOON",
-        "key": "SPEWPA:SPEWPA_MONSOON",
-        "pokemonId": "SPEWPA",
-        "dexNumber": 665,
-        "name": "Pérégrain",
-        "names": {
-          "fr": "Pérégrain"
-        },
-        "speciesNames": {
-          "fr": "Pérégrain"
-        },
-        "formOrder": 14,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "peregrain-monsoon",
-        "imageId": 665,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/665.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/665.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 128,
-          "baseAttack": 48,
-          "baseDefense": 89
-        },
-        "quickMoves": [
-          "STRUGGLE_BUG_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "VIVILLON",
-            "form": "VIVILLON_MONSOON"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SPEWPA_MONSOON",
-        "isDefault": false,
-        "isCostume": false,
-        "parentPokemonId": "SCATTERBUG",
-        "encounter": {
-          "stardustCaptureReward": 300
-        }
-      },
-      {
-        "id": "V0665_POKEMON_SPEWPA_SAVANNA",
-        "key": "SPEWPA:SPEWPA_SAVANNA",
-        "pokemonId": "SPEWPA",
-        "dexNumber": 665,
-        "name": "Pérégrain",
-        "names": {
-          "fr": "Pérégrain"
-        },
-        "speciesNames": {
-          "fr": "Pérégrain"
-        },
-        "formOrder": 15,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "peregrain-savanna",
-        "imageId": 665,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/665.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/665.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 128,
-          "baseAttack": 48,
-          "baseDefense": 89
-        },
-        "quickMoves": [
-          "STRUGGLE_BUG_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "VIVILLON",
-            "form": "VIVILLON_SAVANNA"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SPEWPA_SAVANNA",
-        "isDefault": false,
-        "isCostume": false,
-        "parentPokemonId": "SCATTERBUG",
-        "encounter": {
-          "stardustCaptureReward": 300
-        }
-      },
-      {
-        "id": "V0665_POKEMON_SPEWPA_SUN",
-        "key": "SPEWPA:SPEWPA_SUN",
-        "pokemonId": "SPEWPA",
-        "dexNumber": 665,
-        "name": "Pérégrain",
-        "names": {
-          "fr": "Pérégrain"
-        },
-        "speciesNames": {
-          "fr": "Pérégrain"
-        },
-        "formOrder": 16,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "peregrain-sun",
-        "imageId": 665,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/665.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/665.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 128,
-          "baseAttack": 48,
-          "baseDefense": 89
-        },
-        "quickMoves": [
-          "STRUGGLE_BUG_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "VIVILLON",
-            "form": "VIVILLON_SUN"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SPEWPA_SUN",
-        "isDefault": false,
-        "isCostume": false,
-        "parentPokemonId": "SCATTERBUG",
-        "encounter": {
-          "stardustCaptureReward": 300
-        }
-      },
-      {
-        "id": "V0665_POKEMON_SPEWPA_OCEAN",
-        "key": "SPEWPA:SPEWPA_OCEAN",
-        "pokemonId": "SPEWPA",
-        "dexNumber": 665,
-        "name": "Pérégrain",
-        "names": {
-          "fr": "Pérégrain"
-        },
-        "speciesNames": {
-          "fr": "Pérégrain"
-        },
-        "formOrder": 17,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "peregrain-ocean",
-        "imageId": 665,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/665.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/665.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 128,
-          "baseAttack": 48,
-          "baseDefense": 89
-        },
-        "quickMoves": [
-          "STRUGGLE_BUG_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "VIVILLON",
-            "form": "VIVILLON_OCEAN"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SPEWPA_OCEAN",
-        "isDefault": false,
-        "isCostume": false,
-        "parentPokemonId": "SCATTERBUG",
-        "encounter": {
-          "stardustCaptureReward": 300
-        }
-      },
-      {
-        "id": "V0665_POKEMON_SPEWPA_JUNGLE",
-        "key": "SPEWPA:SPEWPA_JUNGLE",
-        "pokemonId": "SPEWPA",
-        "dexNumber": 665,
-        "name": "Pérégrain",
-        "names": {
-          "fr": "Pérégrain"
-        },
-        "speciesNames": {
-          "fr": "Pérégrain"
-        },
-        "formOrder": 18,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "peregrain-jungle",
-        "imageId": 665,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/665.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/665.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 128,
-          "baseAttack": 48,
-          "baseDefense": 89
-        },
-        "quickMoves": [
-          "STRUGGLE_BUG_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "VIVILLON",
-            "form": "VIVILLON_JUNGLE"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SPEWPA_JUNGLE",
-        "isDefault": false,
-        "isCostume": false,
-        "parentPokemonId": "SCATTERBUG",
-        "encounter": {
-          "stardustCaptureReward": 300
-        }
-      },
-      {
-        "id": "V0665_POKEMON_SPEWPA_FANCY",
-        "key": "SPEWPA:SPEWPA_FANCY",
-        "pokemonId": "SPEWPA",
-        "dexNumber": 665,
-        "name": "Pérégrain",
-        "names": {
-          "fr": "Pérégrain"
-        },
-        "speciesNames": {
-          "fr": "Pérégrain"
-        },
-        "formOrder": 19,
-        "isBattleOnly": false,
-        "generation": 6,
-        "slug": "peregrain-fancy",
-        "imageId": 665,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/665.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/665.png",
-        "hasOwnImage": false,
-        "types": [
-          "Insecte"
-        ],
-        "stats": {
-          "baseStamina": 128,
-          "baseAttack": 48,
-          "baseDefense": 89
-        },
-        "quickMoves": [
-          "STRUGGLE_BUG_FAST"
-        ],
-        "cinematicMoves": [
-          "STRUGGLE"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [
-          {
-            "pokemonId": "VIVILLON",
-            "form": "VIVILLON_FANCY"
-          }
-        ],
-        "family": "Lépidonille",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "SPEWPA_FANCY",
-        "isDefault": false,
-        "isCostume": false,
-        "parentPokemonId": "SCATTERBUG",
-        "encounter": {
-          "stardustCaptureReward": 300
-        }
-      }
-    ],
+    "same": [],
     "different": []
   },
   {
@@ -75311,8 +73241,8 @@
   },
   {
     "base": {
-      "id": "V0774_POKEMON_MINIOR_BLUE",
-      "key": "MINIOR:MINIOR_BLUE",
+      "id": "V0774_POKEMON_MINIOR_METEOR_RED",
+      "key": "MINIOR:MINIOR_METEOR_RED",
       "pokemonId": "MINIOR",
       "dexNumber": 774,
       "name": "Météno",
@@ -75323,15 +73253,15 @@
         "fr": "Météno"
       },
       "variantNames": {
-        "fr": "Météno Noyeau Bleu"
+        "fr": "Météno Forme Météore Noyeau Rouge"
       },
-      "formOrder": 12,
+      "formOrder": 1,
       "isBattleOnly": false,
       "generation": 7,
       "slug": "meteno",
-      "imageId": 10140,
-      "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10140.png",
-      "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10140.png",
+      "imageId": 774,
+      "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/774.png",
+      "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/774.png",
       "hasOwnImage": true,
       "types": [
         "Roche",
@@ -75339,8 +73269,8 @@
       ],
       "stats": {
         "baseStamina": 155,
-        "baseAttack": 218,
-        "baseDefense": 131
+        "baseAttack": 116,
+        "baseDefense": 194
       },
       "quickMoves": [
         "ROLLOUT_FAST",
@@ -75360,7 +73290,7 @@
       "isLegendary": false,
       "isMythical": false,
       "isUltraBeast": false,
-      "form": "MINIOR_BLUE",
+      "form": "MINIOR_RED_METEOR",
       "isDefault": true,
       "isCostume": false,
       "encounter": {
@@ -75368,383 +73298,40 @@
       },
       "mega": []
     },
-    "same": [
-      {
-        "id": "V0774_POKEMON_MINIOR_RED",
-        "key": "MINIOR:MINIOR_RED",
-        "pokemonId": "MINIOR",
-        "dexNumber": 774,
-        "name": "Météno Noyeau Rouge",
-        "names": {
-          "fr": "Météno Noyeau Rouge"
-        },
-        "speciesNames": {
-          "fr": "Météno"
-        },
-        "variantNames": {
-          "fr": "Météno Noyeau Rouge"
-        },
-        "formOrder": 8,
-        "isBattleOnly": false,
-        "generation": 7,
-        "slug": "meteno-red",
-        "imageId": 10136,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10136.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10136.png",
-        "hasOwnImage": true,
-        "types": [
-          "Roche",
-          "Vol"
-        ],
-        "stats": {
-          "baseStamina": 155,
-          "baseAttack": 218,
-          "baseDefense": 131
-        },
-        "quickMoves": [
-          "ROLLOUT_FAST",
-          "TAKE_DOWN_FAST"
-        ],
-        "cinematicMoves": [
-          "POWER_GEM",
-          "ANCIENT_POWER",
-          "ACROBATICS"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [],
-        "family": "Météno",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "MINIOR_RED",
-        "isDefault": false,
-        "isCostume": false,
-        "encounter": {
-          "stardustCaptureReward": 1000
-        }
-      },
-      {
-        "id": "V0774_POKEMON_MINIOR_ORANGE",
-        "key": "MINIOR:MINIOR_ORANGE",
-        "pokemonId": "MINIOR",
-        "dexNumber": 774,
-        "name": "Météno Noyeau Orange",
-        "names": {
-          "fr": "Météno Noyeau Orange"
-        },
-        "speciesNames": {
-          "fr": "Météno"
-        },
-        "variantNames": {
-          "fr": "Météno Noyeau Orange"
-        },
-        "formOrder": 9,
-        "isBattleOnly": false,
-        "generation": 7,
-        "slug": "meteno-orange",
-        "imageId": 10137,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10137.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10137.png",
-        "hasOwnImage": true,
-        "types": [
-          "Roche",
-          "Vol"
-        ],
-        "stats": {
-          "baseStamina": 155,
-          "baseAttack": 218,
-          "baseDefense": 131
-        },
-        "quickMoves": [
-          "ROLLOUT_FAST",
-          "TAKE_DOWN_FAST"
-        ],
-        "cinematicMoves": [
-          "POWER_GEM",
-          "ANCIENT_POWER",
-          "ACROBATICS"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [],
-        "family": "Météno",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "MINIOR_ORANGE",
-        "isDefault": false,
-        "isCostume": false,
-        "encounter": {
-          "stardustCaptureReward": 1000
-        }
-      },
-      {
-        "id": "V0774_POKEMON_MINIOR_YELLOW",
-        "key": "MINIOR:MINIOR_YELLOW",
-        "pokemonId": "MINIOR",
-        "dexNumber": 774,
-        "name": "Météno Noyeau Jaune",
-        "names": {
-          "fr": "Météno Noyeau Jaune"
-        },
-        "speciesNames": {
-          "fr": "Météno"
-        },
-        "variantNames": {
-          "fr": "Météno Noyeau Jaune"
-        },
-        "formOrder": 10,
-        "isBattleOnly": false,
-        "generation": 7,
-        "slug": "meteno-yellow",
-        "imageId": 10138,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10138.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10138.png",
-        "hasOwnImage": true,
-        "types": [
-          "Roche",
-          "Vol"
-        ],
-        "stats": {
-          "baseStamina": 155,
-          "baseAttack": 218,
-          "baseDefense": 131
-        },
-        "quickMoves": [
-          "ROLLOUT_FAST",
-          "TAKE_DOWN_FAST"
-        ],
-        "cinematicMoves": [
-          "POWER_GEM",
-          "ANCIENT_POWER",
-          "ACROBATICS"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [],
-        "family": "Météno",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "MINIOR_YELLOW",
-        "isDefault": false,
-        "isCostume": false,
-        "encounter": {
-          "stardustCaptureReward": 1000
-        }
-      },
-      {
-        "id": "V0774_POKEMON_MINIOR_GREEN",
-        "key": "MINIOR:MINIOR_GREEN",
-        "pokemonId": "MINIOR",
-        "dexNumber": 774,
-        "name": "Météno Noyeau Vert",
-        "names": {
-          "fr": "Météno Noyeau Vert"
-        },
-        "speciesNames": {
-          "fr": "Météno"
-        },
-        "variantNames": {
-          "fr": "Météno Noyeau Vert"
-        },
-        "formOrder": 11,
-        "isBattleOnly": false,
-        "generation": 7,
-        "slug": "meteno-green",
-        "imageId": 10139,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10139.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10139.png",
-        "hasOwnImage": true,
-        "types": [
-          "Roche",
-          "Vol"
-        ],
-        "stats": {
-          "baseStamina": 155,
-          "baseAttack": 218,
-          "baseDefense": 131
-        },
-        "quickMoves": [
-          "ROLLOUT_FAST",
-          "TAKE_DOWN_FAST"
-        ],
-        "cinematicMoves": [
-          "POWER_GEM",
-          "ANCIENT_POWER",
-          "ACROBATICS"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [],
-        "family": "Météno",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "MINIOR_GREEN",
-        "isDefault": false,
-        "isCostume": false,
-        "encounter": {
-          "stardustCaptureReward": 1000
-        }
-      },
-      {
-        "id": "V0774_POKEMON_MINIOR_INDIGO",
-        "key": "MINIOR:MINIOR_INDIGO",
-        "pokemonId": "MINIOR",
-        "dexNumber": 774,
-        "name": "Météno Noyeau Indigo",
-        "names": {
-          "fr": "Météno Noyeau Indigo"
-        },
-        "speciesNames": {
-          "fr": "Météno"
-        },
-        "variantNames": {
-          "fr": "Météno Noyeau Indigo"
-        },
-        "formOrder": 13,
-        "isBattleOnly": false,
-        "generation": 7,
-        "slug": "meteno-indigo",
-        "imageId": 10141,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10141.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10141.png",
-        "hasOwnImage": true,
-        "types": [
-          "Roche",
-          "Vol"
-        ],
-        "stats": {
-          "baseStamina": 155,
-          "baseAttack": 218,
-          "baseDefense": 131
-        },
-        "quickMoves": [
-          "ROLLOUT_FAST",
-          "TAKE_DOWN_FAST"
-        ],
-        "cinematicMoves": [
-          "POWER_GEM",
-          "ANCIENT_POWER",
-          "ACROBATICS"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [],
-        "family": "Météno",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "MINIOR_INDIGO",
-        "isDefault": false,
-        "isCostume": false,
-        "encounter": {
-          "stardustCaptureReward": 1000
-        }
-      },
-      {
-        "id": "V0774_POKEMON_MINIOR_VIOLET",
-        "key": "MINIOR:MINIOR_VIOLET",
-        "pokemonId": "MINIOR",
-        "dexNumber": 774,
-        "name": "Météno Noyeau Violet",
-        "names": {
-          "fr": "Météno Noyeau Violet"
-        },
-        "speciesNames": {
-          "fr": "Météno"
-        },
-        "variantNames": {
-          "fr": "Météno Noyeau Violet"
-        },
-        "formOrder": 14,
-        "isBattleOnly": false,
-        "generation": 7,
-        "slug": "meteno-violet",
-        "imageId": 10142,
-        "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10142.png",
-        "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10142.png",
-        "hasOwnImage": true,
-        "types": [
-          "Roche",
-          "Vol"
-        ],
-        "stats": {
-          "baseStamina": 155,
-          "baseAttack": 218,
-          "baseDefense": 131
-        },
-        "quickMoves": [
-          "ROLLOUT_FAST",
-          "TAKE_DOWN_FAST"
-        ],
-        "cinematicMoves": [
-          "POWER_GEM",
-          "ANCIENT_POWER",
-          "ACROBATICS"
-        ],
-        "eliteQuickMove": [],
-        "eliteCinematicMove": [],
-        "nonTmCinematicMoves": [],
-        "hasMega": false,
-        "evolutionIds": [],
-        "family": "Météno",
-        "isLegendary": false,
-        "isMythical": false,
-        "isUltraBeast": false,
-        "form": "MINIOR_VIOLET",
-        "isDefault": false,
-        "isCostume": false,
-        "encounter": {
-          "stardustCaptureReward": 1000
-        }
-      }
-    ],
+    "same": [],
     "different": [
       {
         "base": {
-          "id": "V0774_POKEMON_MINIOR_METEOR_RED",
-          "key": "MINIOR:MINIOR_METEOR_RED",
+          "id": "V0774_POKEMON_MINIOR_BLUE",
+          "key": "MINIOR:MINIOR_BLUE",
           "pokemonId": "MINIOR",
           "dexNumber": 774,
-          "name": "Météno",
+          "name": "Météno Noyeau Bleu",
           "names": {
-            "fr": "Météno"
+            "fr": "Météno Noyeau Bleu"
           },
           "speciesNames": {
             "fr": "Météno"
           },
           "variantNames": {
-            "fr": "Météno Forme Météore Noyeau Rouge"
+            "fr": "Météno Noyeau Bleu"
           },
-          "formOrder": 1,
+          "formOrder": 12,
           "isBattleOnly": false,
           "generation": 7,
-          "slug": "meteno-red-meteor",
-          "imageId": 774,
-          "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/774.png",
-          "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/774.png",
-          "hasOwnImage": false,
+          "slug": "meteno-blue",
+          "imageId": 10140,
+          "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10140.png",
+          "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10140.png",
+          "hasOwnImage": true,
           "types": [
             "Roche",
             "Vol"
           ],
           "stats": {
             "baseStamina": 155,
-            "baseAttack": 116,
-            "baseDefense": 194
+            "baseAttack": 218,
+            "baseDefense": 131
           },
           "quickMoves": [
             "ROLLOUT_FAST",
@@ -75764,14 +73351,357 @@
           "isLegendary": false,
           "isMythical": false,
           "isUltraBeast": false,
-          "form": "MINIOR_RED_METEOR",
+          "form": "MINIOR_BLUE",
           "isDefault": false,
           "isCostume": false,
           "encounter": {
             "stardustCaptureReward": 1000
           }
         },
-        "same": []
+        "same": [
+          {
+            "id": "V0774_POKEMON_MINIOR_RED",
+            "key": "MINIOR:MINIOR_RED",
+            "pokemonId": "MINIOR",
+            "dexNumber": 774,
+            "name": "Météno Noyeau Rouge",
+            "names": {
+              "fr": "Météno Noyeau Rouge"
+            },
+            "speciesNames": {
+              "fr": "Météno"
+            },
+            "variantNames": {
+              "fr": "Météno Noyeau Rouge"
+            },
+            "formOrder": 8,
+            "isBattleOnly": false,
+            "generation": 7,
+            "slug": "meteno-red",
+            "imageId": 10136,
+            "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10136.png",
+            "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10136.png",
+            "hasOwnImage": true,
+            "types": [
+              "Roche",
+              "Vol"
+            ],
+            "stats": {
+              "baseStamina": 155,
+              "baseAttack": 218,
+              "baseDefense": 131
+            },
+            "quickMoves": [
+              "ROLLOUT_FAST",
+              "TAKE_DOWN_FAST"
+            ],
+            "cinematicMoves": [
+              "POWER_GEM",
+              "ANCIENT_POWER",
+              "ACROBATICS"
+            ],
+            "eliteQuickMove": [],
+            "eliteCinematicMove": [],
+            "nonTmCinematicMoves": [],
+            "hasMega": false,
+            "evolutionIds": [],
+            "family": "Météno",
+            "isLegendary": false,
+            "isMythical": false,
+            "isUltraBeast": false,
+            "form": "MINIOR_RED",
+            "isDefault": false,
+            "isCostume": false,
+            "encounter": {
+              "stardustCaptureReward": 1000
+            }
+          },
+          {
+            "id": "V0774_POKEMON_MINIOR_ORANGE",
+            "key": "MINIOR:MINIOR_ORANGE",
+            "pokemonId": "MINIOR",
+            "dexNumber": 774,
+            "name": "Météno Noyeau Orange",
+            "names": {
+              "fr": "Météno Noyeau Orange"
+            },
+            "speciesNames": {
+              "fr": "Météno"
+            },
+            "variantNames": {
+              "fr": "Météno Noyeau Orange"
+            },
+            "formOrder": 9,
+            "isBattleOnly": false,
+            "generation": 7,
+            "slug": "meteno-orange",
+            "imageId": 10137,
+            "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10137.png",
+            "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10137.png",
+            "hasOwnImage": true,
+            "types": [
+              "Roche",
+              "Vol"
+            ],
+            "stats": {
+              "baseStamina": 155,
+              "baseAttack": 218,
+              "baseDefense": 131
+            },
+            "quickMoves": [
+              "ROLLOUT_FAST",
+              "TAKE_DOWN_FAST"
+            ],
+            "cinematicMoves": [
+              "POWER_GEM",
+              "ANCIENT_POWER",
+              "ACROBATICS"
+            ],
+            "eliteQuickMove": [],
+            "eliteCinematicMove": [],
+            "nonTmCinematicMoves": [],
+            "hasMega": false,
+            "evolutionIds": [],
+            "family": "Météno",
+            "isLegendary": false,
+            "isMythical": false,
+            "isUltraBeast": false,
+            "form": "MINIOR_ORANGE",
+            "isDefault": false,
+            "isCostume": false,
+            "encounter": {
+              "stardustCaptureReward": 1000
+            }
+          },
+          {
+            "id": "V0774_POKEMON_MINIOR_YELLOW",
+            "key": "MINIOR:MINIOR_YELLOW",
+            "pokemonId": "MINIOR",
+            "dexNumber": 774,
+            "name": "Météno Noyeau Jaune",
+            "names": {
+              "fr": "Météno Noyeau Jaune"
+            },
+            "speciesNames": {
+              "fr": "Météno"
+            },
+            "variantNames": {
+              "fr": "Météno Noyeau Jaune"
+            },
+            "formOrder": 10,
+            "isBattleOnly": false,
+            "generation": 7,
+            "slug": "meteno-yellow",
+            "imageId": 10138,
+            "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10138.png",
+            "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10138.png",
+            "hasOwnImage": true,
+            "types": [
+              "Roche",
+              "Vol"
+            ],
+            "stats": {
+              "baseStamina": 155,
+              "baseAttack": 218,
+              "baseDefense": 131
+            },
+            "quickMoves": [
+              "ROLLOUT_FAST",
+              "TAKE_DOWN_FAST"
+            ],
+            "cinematicMoves": [
+              "POWER_GEM",
+              "ANCIENT_POWER",
+              "ACROBATICS"
+            ],
+            "eliteQuickMove": [],
+            "eliteCinematicMove": [],
+            "nonTmCinematicMoves": [],
+            "hasMega": false,
+            "evolutionIds": [],
+            "family": "Météno",
+            "isLegendary": false,
+            "isMythical": false,
+            "isUltraBeast": false,
+            "form": "MINIOR_YELLOW",
+            "isDefault": false,
+            "isCostume": false,
+            "encounter": {
+              "stardustCaptureReward": 1000
+            }
+          },
+          {
+            "id": "V0774_POKEMON_MINIOR_GREEN",
+            "key": "MINIOR:MINIOR_GREEN",
+            "pokemonId": "MINIOR",
+            "dexNumber": 774,
+            "name": "Météno Noyeau Vert",
+            "names": {
+              "fr": "Météno Noyeau Vert"
+            },
+            "speciesNames": {
+              "fr": "Météno"
+            },
+            "variantNames": {
+              "fr": "Météno Noyeau Vert"
+            },
+            "formOrder": 11,
+            "isBattleOnly": false,
+            "generation": 7,
+            "slug": "meteno-green",
+            "imageId": 10139,
+            "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10139.png",
+            "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10139.png",
+            "hasOwnImage": true,
+            "types": [
+              "Roche",
+              "Vol"
+            ],
+            "stats": {
+              "baseStamina": 155,
+              "baseAttack": 218,
+              "baseDefense": 131
+            },
+            "quickMoves": [
+              "ROLLOUT_FAST",
+              "TAKE_DOWN_FAST"
+            ],
+            "cinematicMoves": [
+              "POWER_GEM",
+              "ANCIENT_POWER",
+              "ACROBATICS"
+            ],
+            "eliteQuickMove": [],
+            "eliteCinematicMove": [],
+            "nonTmCinematicMoves": [],
+            "hasMega": false,
+            "evolutionIds": [],
+            "family": "Météno",
+            "isLegendary": false,
+            "isMythical": false,
+            "isUltraBeast": false,
+            "form": "MINIOR_GREEN",
+            "isDefault": false,
+            "isCostume": false,
+            "encounter": {
+              "stardustCaptureReward": 1000
+            }
+          },
+          {
+            "id": "V0774_POKEMON_MINIOR_INDIGO",
+            "key": "MINIOR:MINIOR_INDIGO",
+            "pokemonId": "MINIOR",
+            "dexNumber": 774,
+            "name": "Météno Noyeau Indigo",
+            "names": {
+              "fr": "Météno Noyeau Indigo"
+            },
+            "speciesNames": {
+              "fr": "Météno"
+            },
+            "variantNames": {
+              "fr": "Météno Noyeau Indigo"
+            },
+            "formOrder": 13,
+            "isBattleOnly": false,
+            "generation": 7,
+            "slug": "meteno-indigo",
+            "imageId": 10141,
+            "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10141.png",
+            "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10141.png",
+            "hasOwnImage": true,
+            "types": [
+              "Roche",
+              "Vol"
+            ],
+            "stats": {
+              "baseStamina": 155,
+              "baseAttack": 218,
+              "baseDefense": 131
+            },
+            "quickMoves": [
+              "ROLLOUT_FAST",
+              "TAKE_DOWN_FAST"
+            ],
+            "cinematicMoves": [
+              "POWER_GEM",
+              "ANCIENT_POWER",
+              "ACROBATICS"
+            ],
+            "eliteQuickMove": [],
+            "eliteCinematicMove": [],
+            "nonTmCinematicMoves": [],
+            "hasMega": false,
+            "evolutionIds": [],
+            "family": "Météno",
+            "isLegendary": false,
+            "isMythical": false,
+            "isUltraBeast": false,
+            "form": "MINIOR_INDIGO",
+            "isDefault": false,
+            "isCostume": false,
+            "encounter": {
+              "stardustCaptureReward": 1000
+            }
+          },
+          {
+            "id": "V0774_POKEMON_MINIOR_VIOLET",
+            "key": "MINIOR:MINIOR_VIOLET",
+            "pokemonId": "MINIOR",
+            "dexNumber": 774,
+            "name": "Météno Noyeau Violet",
+            "names": {
+              "fr": "Météno Noyeau Violet"
+            },
+            "speciesNames": {
+              "fr": "Météno"
+            },
+            "variantNames": {
+              "fr": "Météno Noyeau Violet"
+            },
+            "formOrder": 14,
+            "isBattleOnly": false,
+            "generation": 7,
+            "slug": "meteno-violet",
+            "imageId": 10142,
+            "image": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/10142.png",
+            "imageShiny": "https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/other/official-artwork/shiny/10142.png",
+            "hasOwnImage": true,
+            "types": [
+              "Roche",
+              "Vol"
+            ],
+            "stats": {
+              "baseStamina": 155,
+              "baseAttack": 218,
+              "baseDefense": 131
+            },
+            "quickMoves": [
+              "ROLLOUT_FAST",
+              "TAKE_DOWN_FAST"
+            ],
+            "cinematicMoves": [
+              "POWER_GEM",
+              "ANCIENT_POWER",
+              "ACROBATICS"
+            ],
+            "eliteQuickMove": [],
+            "eliteCinematicMove": [],
+            "nonTmCinematicMoves": [],
+            "hasMega": false,
+            "evolutionIds": [],
+            "family": "Météno",
+            "isLegendary": false,
+            "isMythical": false,
+            "isUltraBeast": false,
+            "form": "MINIOR_VIOLET",
+            "isDefault": false,
+            "isCostume": false,
+            "encounter": {
+              "stardustCaptureReward": 1000
+            }
+          }
+        ]
       }
     ]
   },
