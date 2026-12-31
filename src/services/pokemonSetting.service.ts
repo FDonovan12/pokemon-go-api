@@ -1,8 +1,4 @@
-import {
-    PokemonSetting,
-    RaidMove,
-    SameTempEvoOverride,
-} from '#generated/data/api/intermediate.type.js';
+import { PokemonSetting, RaidMove } from '#generated/data/api/intermediate.type.js';
 import { FormSettings, PokemonSettings } from '#generated/data/api/raw.type.js';
 import { RawGameMaster } from '#generated/raw.index.js';
 import { pokeApiClient } from '../utils/pokeApiClient.js';
@@ -11,6 +7,7 @@ import { getRaidMove } from './raidMove.service.js';
 
 let cachedResult: Promise<any> | null = null;
 type ChargedMove = RaidMove['chargedMove'];
+type SameTempEvoOverride = NonNullable<PokemonSetting['base']['tempEvoOverrides']>[number];
 
 export function getPokemonSetting() {
     if (!cachedResult) {
@@ -252,7 +249,7 @@ async function fetchFormImageId(formSlug: string): Promise<number | string | nul
     }
 }
 
-const customeCostumeFormList = [
+const customeCostumeFormList = new Set<string>([
     'charmander-goggles-2026',
     'venusaur-copy-2019',
     'charizard-copy-2019',
@@ -261,12 +258,12 @@ const customeCostumeFormList = [
     'charizard-goggles-2026',
     'pikachu-copy-2019',
     'psyduck-swim-2025',
-];
+]);
 function indexCostumes(rawForms: FormSettings[]) {
     const costumes = new Set<string>();
     for (const settings of rawForms) {
         for (const form of settings.data.forms ?? []) {
-            if (form.isCostume || customeCostumeFormList.slugifyIncludes(form.form))
+            if (form.isCostume || customeCostumeFormList.has(form.form.slugify()))
                 costumes.add(`${settings.data.pokemon}|${form.form}`);
         }
     }
@@ -293,19 +290,26 @@ async function enrichForm(
 
     const slug = isDefault ? speciesName.slugify() : form.replace(pokemonId, speciesName).slugify();
     const isCostume = isCostumeForm(pokemonId, entry.rawForm) || isCostumeForm(pokemonId, form);
+
+    const spindaNumber = pokemonId === 'SPINDA' ? form.split('_')[1] : undefined;
+
     const formName =
-        !isDefault && hasOwnImage
-            ? ((await fetchFormFrenchName(form.slugify())) ?? slug.titleCase())
-            : isCostume
-              ? slug.titleCase()
-              : speciesName;
+        spindaNumber && !isDefault
+            ? `${speciesName} ${+spindaNumber}`
+            : !isDefault && hasOwnImage
+              ? ((await fetchFormFrenchName(form.slugify())) ?? slug.titleCase())
+              : isCostume
+                ? slug.titleCase()
+                : speciesName;
 
     const rawDataForm = await pokeApiClient.fetchPokemonForm(form.slugify());
     if (!rawDataForm && !isSpeciesForm && !isCostume) {
         console.log(form.slugify());
     }
     const formData = isSpeciesForm ? null : rawDataForm;
-    const variantName = formData?.names?.find((n) => n.language.name === 'fr')?.name;
+    const variantName = spindaNumber
+        ? `${speciesName} ${+spindaNumber}`
+        : formData?.names?.find((n) => n.language.name === 'fr')?.name;
 
     return {
         id: entry.templateId,
@@ -464,6 +468,7 @@ export const GLOBAL_FORM_RENAMES: [string, string][] = [
 export const EXCLUDED_FORMS = new Set([
     'ZYGARDE_10_POWER_CONSTRUCT',
     'ZYGARDE_50_POWER_CONSTRUCT',
+
     'MINIOR_METEOR_BLUE',
     'MINIOR_METEOR_ORANGE',
     'MINIOR_METEOR_GREEN',
@@ -471,6 +476,49 @@ export const EXCLUDED_FORMS = new Set([
     'MINIOR_METEOR_VIOLET',
     'MINIOR_METEOR_INDIGO',
     'MINIOR_METEOR_YELLOW',
+
+    'SCATTERBUG_ICY_SNOW',
+    'SCATTERBUG_POKEBALL',
+    'SCATTERBUG_POLAR',
+    'SCATTERBUG_TUNDRA',
+    'SCATTERBUG_CONTINENTAL',
+    'SCATTERBUG_GARDEN',
+    'SCATTERBUG_ELEGANT',
+    'SCATTERBUG_MODERN',
+    'SCATTERBUG_MARINE',
+    'SCATTERBUG_ARCHIPELAGO',
+    'SCATTERBUG_HIGH_PLAINS',
+    'SCATTERBUG_SANDSTORM',
+    'SCATTERBUG_RIVER',
+    'SCATTERBUG_MONSOON',
+    'SCATTERBUG_SAVANNA',
+    'SCATTERBUG_SUN',
+    'SCATTERBUG_OCEAN',
+    'SCATTERBUG_JUNGLE',
+    'SCATTERBUG_FANCY',
+    'SCATTERBUG_FANCY',
+
+    'SPEWPA_ICY_SNOW',
+    'SPEWPA_POKEBALL',
+    'SPEWPA_POLAR',
+    'SPEWPA_TUNDRA',
+    'SPEWPA_CONTINENTAL',
+    'SPEWPA_GARDEN',
+    'SPEWPA_ELEGANT',
+    'SPEWPA_MODERN',
+    'SPEWPA_MARINE',
+    'SPEWPA_ARCHIPELAGO',
+    'SPEWPA_HIGH_PLAINS',
+    'SPEWPA_SANDSTORM',
+    'SPEWPA_RIVER',
+    'SPEWPA_MONSOON',
+    'SPEWPA_SAVANNA',
+    'SPEWPA_SUN',
+    'SPEWPA_OCEAN',
+    'SPEWPA_JUNGLE',
+    'SPEWPA_FANCY',
+    'SPEWPA_FANCY',
+
     'ROCKRUFF_DUSK',
     'LATIAS_S',
     'LATIOS_S',
@@ -492,10 +540,10 @@ export const DEFAULT_FORMS: Record<string, string> = Object.fromEntries(
         // 'MAUSHOLD_FAMILY_OF_THREE',
         // Nom absent de PokeAPI
         'SPINDA_00',
-        'SHELLOS_EAST_SEA',
-        'GASTRODON_EAST_SEA',
+        // 'SHELLOS_EAST_SEA',
+        // 'GASTRODON_EAST_SEA',
         'HOOPA_CONFINED',
-        'MINIOR_BLUE',
+        // 'MINIOR_BLUE',
         'ZACIAN_HERO',
         'ZAMAZENTA_HERO',
         'SQUAWKABILLY_GREEN',
